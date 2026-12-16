@@ -1,0 +1,12 @@
+GDS hierarchy PASS. Top wearable_ptat_core, 10 structures, 112104 bytes.
+JNWATR_NCH_4C5F0 (leaf)
+JNWATR_PCH_4C5F0 (leaf)
+JNWTR_CAPX1 (leaf)
+JNWTR_RES16 (leaf)
+JNWTR_RPPO16 JNWTR_RES16 x 1
+amplifier_rev2 JNWATR_NCH_4C5F0 x 4, JNWATR_PCH_4C5F0 x 17, JNWTR_RPPO16 x 2
+sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 (leaf)
+wearable_ptat_core JNWATR_PCH_4C5F0 x 3, JNWTR_CAPX1 x 1, amplifier_rev2 x 1, sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 x 9, wearable_ptat_res_pair x 1
+wearable_ptat_res_body (leaf)
+wearable_ptat_res_pair wearable_ptat_res_body x 1
+SHA-256 d62f54bbd3b422bf0fdb7b5f9382585aa5c74eadcc7f88487265393aaa03fd01

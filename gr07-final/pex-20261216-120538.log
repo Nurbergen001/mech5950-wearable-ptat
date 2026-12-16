@@ -1,0 +1,4 @@
+Running pex_tt
+FAILED pex_tt: Command '['ngspice', '-b', '/work/gr07-final/pex-20261216-120538/pex_tt.spi']' returned non-zero exit status 1.
+
+PEX_EXIT=1

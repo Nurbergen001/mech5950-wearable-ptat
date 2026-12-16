@@ -1,0 +1,58 @@
+xschem -q -x -b -s -n ../design/JNW_GR07_SKY130A/wearable_ptat_core.sch -l xsch/xsch_wearable_ptat_core.log
+cp xsch/wearable_ptat_core.spice xsch/wearable_ptat_core.spice.bak
+cat xsch/wearable_ptat_core.spice.bak | perl ../tech/script/fixsubckt > xsch/wearable_ptat_core.spice
+rm xsch/wearable_ptat_core.spice.bak
+test -d lpe || mkdir lpe
+rm lpe/wearable_ptat_core_lpe.spi
+rm: cannot remove 'lpe/wearable_ptat_core_lpe.spi': No such file or directory
+make: [../tech/make/core.make:333: lpe] Error 1 (ignored)
+cat ../tech/magic/lpe.tcl |perl -pe 's#{PATH}#../design/JNW_GR07_SKY130A#ig;s#{CELL}#wearable_ptat_core#ig;'  > lpe/wearable_ptat_core_lpe.tcl
+magic -noconsole -dnull lpe/wearable_ptat_core_lpe.tcl 2>&1 | tee lpe/wearable_ptat_core_magic_lpe.log
+
+Magic 8.3 revision 505 - Compiled on Mon Dec  9 12:09:47 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Load AICEX tech setup...
+DRC style is now "drc(full)"
+Loading "lpe/wearable_ptat_core_lpe.tcl" from command line.
+Cell wearable_ptat_core read from path ../design/JNW_GR07_SKY130A
+Processing timestamp mismatches.
+Cell wearable_ptat_res_pair read from path ../design/JNW_GR07_SKY130A
+Scaled magic input cell wearable_ptat_res_pair geometry by factor of 2
+Cell wearable_ptat_res_body read from path ../design/JNW_GR07_SKY130A
+Timestamp mismatches found in these cells: wearable_ptat_res_body, wearable_ptat_res_pair.
+Cell sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/mag
+Cell JNWTR_CAPX1 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_CAPX1 geometry by factor of 2
+Cell JNWATR_PCH_4C5F0 read from path ../design/JNW_GR07_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_4C5F0 geometry by factor of 2
+Cell amplifier_rev2 read from path ../design/JNW_GR07_SKY130A
+Cell JNWATR_NCH_4C5F0 read from path ../design/JNW_GR07_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_4C5F0 geometry by factor of 2
+Cell JNWTR_RPPO16 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RPPO16 geometry by factor of 2
+Cell JNWTR_RES16 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RES16 geometry by factor of 2
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: sky130_fd_pr__rf_pnp_05v5_W3p40L3p40, JNWTR_CAPX1, JNWATR_PCH_4C5F0, JNWATR_NCH_4C5F0, JNWTR_RPPO16, JNWTR_RES16.
+Extracting wearable_ptat_core_flat into lpe/ext/wearable_ptat_core_flat.ext:
+exttospice finished.
+perl -pi -e "s/_flat//ig;" lpe/wearable_ptat_core_lpe.spi
+../tech/script/fixlpe lpe/wearable_ptat_core_lpe.spi xsch/wearable_ptat_core.spice wearable_ptat_core
+Replacing port list: *.subckt wearable_ptat_core I_OUT VSS VDD
+               with: .subckt wearable_ptat_core VDD I_OUT VSS
+echo "Running LVS on the extracted netlist to confirm it's the same"
+Running LVS on the extracted netlist to confirm it's the same
+cat lpe/wearable_ptat_core_lpe.spi |egrep -v "^C" > lpe/wearable_ptat_core_lpe_noc.spi
+netgen -batch lvs "lpe/wearable_ptat_core_lpe_noc.spi wearable_ptat_core"  "cdl/wearable_ptat_core.spice wearable_ptat_core" /opt/pdk/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl lpe/wearable_ptat_core_lvs.log > lpe/wearable_ptat_core_netgen_lvs.log
+cat lpe/wearable_ptat_core_lvs.log | ../tech/script/checklvs wearable_ptat_core --short
+wearable_ptat_core                      	[ [32mLVS OK  [0m ]

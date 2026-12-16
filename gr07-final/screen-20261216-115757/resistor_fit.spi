@@ -1,0 +1,21 @@
+GR07 two-segment resistor characterization
+.lib "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+Vprobe0 p0 0 0.05
+XR0_1 p0 mid0 0 sky130_fd_pr__res_high_po W=0.36 L=5.000 mult=1 m=1
+XR0_2 mid0 0 0 sky130_fd_pr__res_high_po W=0.36 L=5.000 mult=1 m=1
+
+Vprobe1 p1 0 0.05
+XR1_1 p1 mid1 0 sky130_fd_pr__res_high_po W=0.36 L=10.000 mult=1 m=1
+XR1_2 mid1 0 0 sky130_fd_pr__res_high_po W=0.36 L=10.000 mult=1 m=1
+
+.control
+set numdgt=12
+op
+let r0 = -0.05/i(vprobe0)
+print r0
+let r1 = -0.05/i(vprobe1)
+print r1
+quit
+.endc
+.end

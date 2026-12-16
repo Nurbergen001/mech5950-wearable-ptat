@@ -1,0 +1,16 @@
+xschem -q -x -b -s -n ../design/JNW_GR07_SKY130A/wearable_ptat_core.sch -l xsch/xsch_wearable_ptat_core.log
+cp xsch/wearable_ptat_core.spice xsch/wearable_ptat_core.spice.bak
+cat xsch/wearable_ptat_core.spice.bak | perl ../tech/script/fixsubckt > xsch/wearable_ptat_core.spice
+rm xsch/wearable_ptat_core.spice.bak
+.subckt wearable_ptat_core VDD I_OUT VSS
+XQ1 VSS VSS VINN sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2 VSS VSS V_diode sky130_fd_pr__pnp_05v5_W3p40L3p40 m=8 mult=8
+XRPTAT1 net1 VINP VSS sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+XRPTAT2 V_diode net1 VSS sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+Running schematic_tt
+Running schematic_ss
+  1.17980 mV/C, 0.03746 C, 24.88780 uW, settle 0.01 nA
+Running schematic_ff
+  1.20250 mV/C, 0.05858 C, 28.06699 uW, settle 0.001 nA
+  1.23760 mV/C, 0.05232 C, 31.45269 uW, settle 0.01 nA
+EXIT_STATUS=0

@@ -1,0 +1,481 @@
+
+Circuit 1 cell sky130_fd_pr__res_high_po and Circuit 2 cell sky130_fd_pr__res_high_po are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__res_high_po       |Circuit 2: sky130_fd_pr__res_high_po       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__res_high_po and sky130_fd_pr__res_high_po are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 and Circuit 2 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pnp_05v5_W3p40L3p40 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pnp_05v5_W3p40L3p40 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pnp_05v5_W3p40L3p |Circuit 2: sky130_fd_pr__pnp_05v5_W3p40L3p 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pnp_05v5_W3p40L3p40 and sky130_fd_pr__pnp_05v5_W3p40L3p40 are equivalent.
+Flattening unmatched subcell JNWATR_PCH_4C5F0 in circuit wearable_ptat_core (1)(3 instances)
+Flattening unmatched subcell JNWTR_CAPX1 in circuit wearable_ptat_core (1)(1 instance)
+Flattening unmatched subcell amplifier_rev2 in circuit wearable_ptat_core (1)(1 instance)
+Flattening unmatched subcell JNWATR_NCH_4C5F0 in circuit wearable_ptat_core (1)(4 instances)
+Flattening unmatched subcell JNWATR_PCH_4C5F0 in circuit wearable_ptat_core (1)(17 instances)
+Flattening unmatched subcell JNWTR_RPPO16 in circuit wearable_ptat_core (1)(2 instances)
+Flattening unmatched subcell JNWTR_RES16 in circuit wearable_ptat_core (1)(2 instances)
+
+Class wearable_ptat_core (0):  Merged 46 parallel devices.
+Class wearable_ptat_core (0):  Merged 40 series devices.
+Class wearable_ptat_core (1):  Merged 15 parallel devices.
+Class wearable_ptat_core (1):  Merged 32 series devices.
+Subcircuit summary:
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (40->7)            |sky130_fd_pr__pfet_01v8 (20->7)            
+sky130_fd_pr__pnp_05v5_W3p40L3p40 (9->2)   |sky130_fd_pr__pnp_05v5_W3p40L3p40 (9->2)   
+sky130_fd_pr__cap_mim_m3_1 (1)             |sky130_fd_pr__cap_mim_m3_1 (1)             
+sky130_fd_pr__res_high_po (34->2)          |sky130_fd_pr__res_high_po (34->2)          
+sky130_fd_pr__nfet_01v8 (8->2)             |sky130_fd_pr__nfet_01v8 (4->2)             
+r (96->88)                                 |(no matching element)                      
+Number of devices: 102 **Mismatch**        |Number of devices: 14 **Mismatch**         
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+
+---------------------------------------------------------------------------------------
+Net: ptat_res_pair.N                       |Net: VINN                                  
+  sky130_fd_pr__pnp_05v5_W3p40L3p40/3 = 1  |  sky130_fd_pr__pfet_01v8/(1|3) = 1        
+  sky130_fd_pr__res_high_po/(1|2) = 1      |  sky130_fd_pr__pnp_05v5_W3p40L3p40/3 = 1  
+  r/(end_a|end_b) = 16                     |  sky130_fd_pr__pfet_01v8/2 = 1            
+                                           |                                           
+Net: sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_ |Net: V_diode                               
+  sky130_fd_pr__pfet_01v8/2 = 1            |  sky130_fd_pr__pnp_05v5_W3p40L3p40/3 = 1  
+  sky130_fd_pr__pfet_01v8/(1|3) = 1        |  sky130_fd_pr__res_high_po/(1|2) = 1      
+  sky130_fd_pr__pnp_05v5_W3p40L3p40/3 = 1  |                                           
+  r/(end_a|end_b) = 160                    |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+
+---------------------------------------------------------------------------------------
+Instance: r:3676                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3713                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3714                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3715                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3716                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3717                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3718                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3719                           |(no matching instance)                     
+  (end_a,end_b) = (18,18)                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3917                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3918                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3919                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3920                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3921                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3922                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3923                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3924                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3925                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3926                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3927                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3928                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3929                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3930                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3931                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3932                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3933                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3934                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3935                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3936                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3937                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3938                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3939                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3940                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3941                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3942                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3943                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3944                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3945                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3946                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3947                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3948                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3949                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3950                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3951                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3952                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3953                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3954                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3955                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3956                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3957                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3958                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3959                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3960                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3961                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3962                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3963                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3964                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3965                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3966                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3967                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3968                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3969                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3970                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3971                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3972                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3973                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3974                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3975                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3976                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3977                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3978                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3979                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3980                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3981                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3982                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3983                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3984                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3985                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3986                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3987                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3988                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3989                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3990                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3991                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3992                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3993                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3994                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3995                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+                                           |                                           
+Instance: r:3996                           |(no matching instance)                     
+  (end_a,end_b) = (163,163)                |                                           
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+-------------------------------------------|-------------------------------------------
+I_OUT                                      |I_OUT                                      
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes wearable_ptat_core and wearable_ptat_core are equivalent.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.

@@ -1,0 +1,51 @@
+Running ideal_original_x6
+Running rev2_original
+GR07 baseline agrees with original YAML at 30, 40 °C.
+  0.98820 mV/C, 0.06695 C, 25.71057 uW, settle 0.01 nA
+Running rev2_ideal_10k
+  0.04939 mV/C, 0.05595 C, 7.57855 uW, settle 0.002 nA
+Running ideal_n4_r10k
+  2.07310 mV/C, 0.00527 C, 38.68898 uW, settle 0 nA
+Running ideal_n4_r11k
+  1.05920 mV/C, 0.07337 C, 26.92726 uW, settle 0.01 nA
+Running ideal_n4_r12k
+  0.95840 mV/C, 0.07182 C, 24.49391 uW, settle 0.01 nA
+Running ideal_n4_r13p3k
+  0.87440 mV/C, 0.07052 C, 22.44550 uW, settle 0.01 nA
+Running ideal_n8_r13p5k
+  0.78560 mV/C, 0.06905 C, 20.25983 uW, settle 0.01 nA
+Running ideal_n8_r14k
+  1.15780 mV/C, 0.06884 C, 29.91355 uW, settle 0.01 nA
+Running ideal_n8_r15k
+  1.11490 mV/C, 0.06830 C, 28.85503 uW, settle 0.01 nA
+Running ideal_n8_r16p5k
+  1.03780 mV/C, 0.06752 C, 26.94654 uW, settle 0.01 nA
+Running ideal_n8_r18k
+  0.93980 mV/C, 0.06644 C, 24.49892 uW, settle 0.01 nA
+Running ideal_n8_r20k
+  0.85910 mV/C, 0.06553 C, 22.46967 uW, settle 0 nA
+Running ideal_n16_r20k
+  0.77040 mV/C, 0.06445 C, 20.22487 uW, settle 0.01 nA
+Running ideal_n16_r22k
+  1.02590 mV/C, 0.06452 C, 26.94173 uW, settle 0.01 nA
+Running ideal_n16_r24k
+  0.93020 mV/C, 0.06368 C, 24.51080 uW, settle 0.01 nA
+Running ideal_n16_r26p7k
+  0.85040 mV/C, 0.06300 C, 22.47253 uW, settle 0.01 nA
+Running rev2_n4_r10k
+  0.76240 mV/C, 0.06219 C, 20.20766 uW, settle 0.01 nA
+Running rev2_n4_r11k
+  1.30440 mV/C, 0.05997 C, 28.56496 uW, settle 0.001 nA
+Running rev2_n8_r13p5k
+  1.18430 mV/C, 0.05891 C, 26.62679 uW, settle 0 nA
+Running rev2_n8_r14k
+  1.33800 mV/C, 0.05960 C, 30.39491 uW, settle 0.001 nA
+Running rev2_n8_r15k
+  1.28960 mV/C, 0.05925 C, 29.56421 uW, settle 0.001 nA
+Running rev2_n8_r16p5k
+  1.20250 mV/C, 0.05858 C, 28.06699 uW, settle 0.001 nA
+Running rev2_n16_r20k
+  1.09150 mV/C, 0.05774 C, 26.14667 uW, settle 0 nA
+Running rev2_n16_r22k
+  1.14980 mV/C, 0.05787 C, 27.80321 uW, settle 0.01 nA
+  1.04430 mV/C, 0.05716 C, 25.91087 uW, settle 0.01 nA

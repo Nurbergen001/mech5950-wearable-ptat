@@ -1,0 +1,143 @@
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_GR07_SKY130A/temperature_to_current_tord.sch
+.subckt temperature_to_current_tord VDD_1V8 I_PTAT V_REF VSS
+*.ipin VDD_1V8
+*.ipin VSS
+*.opin I_PTAT
+*.opin V_REF
+x1 net2 net1 VDD_1V8 VDD_1V8 JNWATR_PCH_4C5F0
+x2 net3 net1 VDD_1V8 VDD_1V8 JNWATR_PCH_4C5F0
+x3 VDD_1V8 net2 net1 net3 VSS JNWBIAS_OTA
+XQ2<0> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<1> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<2> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<3> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<4> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<5> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<6> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2<7> VSS VSS net4 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ1 VSS VSS net2 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+x4 V_REF net1 VDD_1V8 VDD_1V8 JNWATR_PCH_4C5F0
+x5 I_PTAT net1 VDD_1V8 VDD_1V8 JNWATR_PCH_4C5F0
+XQ3 VSS VSS net5 sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XRPTAT1 net4 PTAT_TAP VSS sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+XRPTAT2 PTAT_TAP net3 VSS sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+x7 net5 net6 VSS JNWTR_RPPO16
+x8 net6 V_REF VSS JNWTR_RPPO4
+.ends
+
+* expanding   symbol:  JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sym # of pins=4
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sch
+.subckt JNWATR_PCH_4C5F0 D G S B
+*.iopin D
+*.iopin G
+*.iopin S
+*.iopin B
+XM1 D G S B sky130_fd_pr__pfet_01v8 L=0.94 W=3.2 nf=2 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_BIAS_SKY130A/JNWBIAS_OTA.sym # of pins=5
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_BIAS_SKY130A/JNWBIAS_OTA.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_BIAS_SKY130A/JNWBIAS_OTA.sch
+.subckt JNWBIAS_OTA VDD_1V8 VIP VO VIN VSS
+*.opin VO
+*.ipin VIP
+*.ipin VIN
+*.ipin VDD_1V8
+*.ipin VSS
+**** begin user architecture code
+
+XOTA VIP VIN VO_INT VDD_1V8 VSS cpdk_ideal_ota GAIN=1000 UGBW=8e7
+
+**** end user architecture code
+R1 VO VO_INT 0 m=1
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RPPO2.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO2.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO2.sch
+.subckt JNWTR_RPPO2 N P B
+*.iopin P
+*.iopin N
+*.iopin B
+XXA1 N P B JNWTR_RES2
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RPPO16.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO16.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO16.sch
+.subckt JNWTR_RPPO16 N P B
+*.iopin P
+*.iopin N
+*.iopin B
+XXA1 N P B JNWTR_RES16
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RPPO4.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO4.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RPPO4.sch
+.subckt JNWTR_RPPO4 N P B
+*.iopin P
+*.iopin N
+*.iopin B
+XXA1 N P B JNWTR_RES4
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RES2.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES2.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES2.sch
+.subckt JNWTR_RES2 N P B
+*.iopin N
+*.iopin P
+*.iopin B
+XR1_0 INT_0 N B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_1 P INT_0 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RES16.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES16.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES16.sch
+.subckt JNWTR_RES16 N P B
+*.iopin N
+*.iopin P
+*.iopin B
+XR1_0 INT_0 N B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_1 INT_1 INT_0 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_2 INT_2 INT_1 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_3 INT_3 INT_2 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_4 INT_4 INT_3 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_5 INT_5 INT_4 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_6 INT_6 INT_5 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_7 INT_7 INT_6 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_8 INT_8 INT_7 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_9 INT_9 INT_8 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_10 INT_10 INT_9 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_11 INT_11 INT_10 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_12 INT_12 INT_11 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_13 INT_13 INT_12 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_14 INT_14 INT_13 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_15 P INT_14 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RES4.sym # of pins=3
+** sym_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES4.sym
+** sch_path: /work/jnw_gr07_sky130a/design/JNW_TR_SKY130A/JNWTR_RES4.sch
+.subckt JNWTR_RES4 N P B
+*.iopin N
+*.iopin P
+*.iopin B
+XR1_0 INT_0 N B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_1 INT_1 INT_0 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_2 INT_2 INT_1 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_3 P INT_2 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+.ends
+
+.end

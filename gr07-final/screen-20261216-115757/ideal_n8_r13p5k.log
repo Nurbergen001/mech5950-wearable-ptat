@@ -1,0 +1,1611 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+Warning: Value of resistor r.xdut.x3.r1 is too small, set to 1.000000e-12
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: wearable ptat ideal_n8_r13p5k
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Warning: Model issue on line 45 :
+  .model xdut.xrptat1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583120000 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.xrptat1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738850000 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.xrptat2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583120000 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.xrptat2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738850000 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x7.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x7.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x8.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x8.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x8.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x8.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x8.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x8.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 45 :
+  .model xdut.x8.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 50 :
+  .model xdut.x8.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Note: Transient op started
+Note: Transient op finished successfully
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.720308
+xdut.net1                             0.653774
+xdut.net3                             0.719501
+xdut.x3.xota.p1                       0.719533
+xdut.x3.xota.n1                        0.71929
+xdut.x3.xota.out_int                  0.665155
+xdut.x3.xota.out_rc                   0.653774
+xdut.x3.vo_int                        0.653774
+xdut.net4                             0.665366
+ref                                    1.33173
+xdut.net5                             0.718897
+xdut.xrptat1.rb                       0.668179
+xdut.ptat_tap                         0.692325
+xdut.xrptat2.rb                       0.695161
+xdut.x7.xxa1.int_0                    0.749528
+xdut.x7.xxa1.xr1_0.rb                 0.746783
+xdut.x7.xxa1.int_1                    0.780159
+xdut.x7.xxa1.xr1_1.rb                 0.777414
+xdut.x7.xxa1.int_2                     0.81079
+xdut.x7.xxa1.xr1_2.rb                 0.808045
+xdut.x7.xxa1.int_3                    0.841421
+xdut.x7.xxa1.xr1_3.rb                 0.838676
+xdut.x7.xxa1.int_4                    0.872052
+xdut.x7.xxa1.xr1_4.rb                 0.869307
+xdut.x7.xxa1.int_5                    0.902683
+xdut.x7.xxa1.xr1_5.rb                 0.899938
+xdut.x7.xxa1.int_6                    0.933313
+xdut.x7.xxa1.xr1_6.rb                 0.930569
+xdut.x7.xxa1.int_7                    0.963944
+xdut.x7.xxa1.xr1_7.rb                   0.9612
+xdut.x7.xxa1.int_8                    0.994575
+xdut.x7.xxa1.xr1_8.rb                 0.991831
+xdut.x7.xxa1.int_9                     1.02521
+xdut.x7.xxa1.xr1_9.rb                  1.02246
+xdut.x7.xxa1.int_10                    1.05584
+xdut.x7.xxa1.xr1_10.rb                 1.05309
+xdut.x7.xxa1.int_11                    1.08647
+xdut.x7.xxa1.xr1_11.rb                 1.08372
+xdut.x7.xxa1.int_12                     1.1171
+xdut.x7.xxa1.xr1_12.rb                 1.11435
+xdut.x7.xxa1.int_13                    1.14773
+xdut.x7.xxa1.xr1_13.rb                 1.14499
+xdut.x7.xxa1.int_14                    1.17836
+xdut.x7.xxa1.xr1_14.rb                 1.17562
+xdut.net6                              1.20899
+xdut.x7.xxa1.xr1_15.rb                 1.20625
+xdut.x8.xxa1.int_0                     1.23962
+xdut.x8.xxa1.xr1_0.rb                  1.23688
+xdut.x8.xxa1.int_1                     1.27025
+xdut.x8.xxa1.xr1_1.rb                  1.26751
+xdut.x8.xxa1.int_2                     1.30089
+xdut.x8.xxa1.xr1_2.rb                  1.29814
+xdut.x8.xxa1.xr1_3.rb                  1.32897
+b.xdut.x3.xota.bout#branch        -0.000666134
+b.xdut.x3.xota.bota#branch        -1.13813e-07
+vclamp#branch                      2.56527e-05
+vdd#branch                         0.000188448
+
+ Reference value :  0.00000e+00 Reference value :  3.81628e-06 Reference value :  7.43928e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_25             =  4.019876e-06
+supply_25           =  -1.591461e-05
+volts_25            =  1.800000e+00
+early_25            =  4.019876e-06
+earlys_25           =  -1.591462e-05
+Doing analysis at TEMP = 26.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.717827
+xdut.net1                             0.654845
+xdut.net3                             0.717572
+xdut.x3.xota.p1                       0.717827
+xdut.x3.xota.n1                       0.717573
+xdut.x3.xota.out_int                   0.65478
+xdut.x3.xota.out_rc                   0.654845
+xdut.x3.vo_int                        0.654845
+xdut.net4                             0.663469
+ref                                    1.33186
+xdut.net5                              0.71718
+xdut.xrptat1.rb                       0.666289
+xdut.ptat_tap                         0.690521
+xdut.xrptat2.rb                       0.693341
+xdut.x7.xxa1.int_0                    0.747913
+xdut.x7.xxa1.xr1_0.rb                 0.745162
+xdut.x7.xxa1.int_1                    0.778647
+xdut.x7.xxa1.xr1_1.rb                 0.775896
+xdut.x7.xxa1.int_2                    0.809381
+xdut.x7.xxa1.xr1_2.rb                  0.80663
+xdut.x7.xxa1.int_3                    0.840115
+xdut.x7.xxa1.xr1_3.rb                 0.837364
+xdut.x7.xxa1.int_4                    0.870849
+xdut.x7.xxa1.xr1_4.rb                 0.868098
+xdut.x7.xxa1.int_5                    0.901584
+xdut.x7.xxa1.xr1_5.rb                 0.898832
+xdut.x7.xxa1.int_6                    0.932318
+xdut.x7.xxa1.xr1_6.rb                 0.929566
+xdut.x7.xxa1.int_7                    0.963052
+xdut.x7.xxa1.xr1_7.rb                   0.9603
+xdut.x7.xxa1.int_8                    0.993786
+xdut.x7.xxa1.xr1_8.rb                 0.991034
+xdut.x7.xxa1.int_9                     1.02452
+xdut.x7.xxa1.xr1_9.rb                  1.02177
+xdut.x7.xxa1.int_10                    1.05525
+xdut.x7.xxa1.xr1_10.rb                  1.0525
+xdut.x7.xxa1.int_11                    1.08599
+xdut.x7.xxa1.xr1_11.rb                 1.08324
+xdut.x7.xxa1.int_12                    1.11672
+xdut.x7.xxa1.xr1_12.rb                 1.11397
+xdut.x7.xxa1.int_13                    1.14746
+xdut.x7.xxa1.xr1_13.rb                  1.1447
+xdut.x7.xxa1.int_14                    1.17819
+xdut.x7.xxa1.xr1_14.rb                 1.17544
+xdut.net6                              1.20892
+xdut.x7.xxa1.xr1_15.rb                 1.20617
+xdut.x8.xxa1.int_0                     1.23966
+xdut.x8.xxa1.xr1_0.rb                  1.23691
+xdut.x8.xxa1.int_1                     1.27039
+xdut.x8.xxa1.xr1_1.rb                  1.26764
+xdut.x8.xxa1.int_2                     1.30113
+xdut.x8.xxa1.xr1_2.rb                  1.29838
+xdut.x8.xxa1.xr1_3.rb                  1.32911
+b.xdut.x3.xota.bout#branch                   0
+b.xdut.x3.xota.bota#branch         6.48552e-10
+vclamp#branch                      4.03147e-06
+vdd#branch                        -1.59889e-05
+
+ Reference value :  3.65280e-07 Reference value :  4.14128e-06 Reference value :  7.88028e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_26             =  4.031859e-06
+supply_26           =  -1.596232e-05
+volts_26            =  1.800000e+00
+early_26            =  4.031859e-06
+earlys_26           =  -1.596232e-05
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.716112
+xdut.net1                             0.655916
+xdut.net3                             0.715859
+xdut.x3.xota.p1                       0.716112
+xdut.x3.xota.n1                       0.715859
+xdut.x3.xota.out_int                  0.655847
+xdut.x3.xota.out_rc                   0.655916
+xdut.x3.vo_int                        0.655916
+xdut.net4                              0.66157
+ref                                     1.3322
+xdut.net5                              0.71546
+xdut.xrptat1.rb                       0.664397
+xdut.ptat_tap                         0.688715
+xdut.xrptat2.rb                       0.691542
+xdut.x7.xxa1.int_0                    0.746297
+xdut.x7.xxa1.xr1_0.rb                 0.743539
+xdut.x7.xxa1.int_1                    0.777134
+xdut.x7.xxa1.xr1_1.rb                 0.774376
+xdut.x7.xxa1.int_2                    0.807971
+xdut.x7.xxa1.xr1_2.rb                 0.805213
+xdut.x7.xxa1.int_3                    0.838809
+xdut.x7.xxa1.xr1_3.rb                  0.83605
+xdut.x7.xxa1.int_4                    0.869646
+xdut.x7.xxa1.xr1_4.rb                 0.866888
+xdut.x7.xxa1.int_5                    0.900483
+xdut.x7.xxa1.xr1_5.rb                 0.897725
+xdut.x7.xxa1.int_6                     0.93132
+xdut.x7.xxa1.xr1_6.rb                 0.928562
+xdut.x7.xxa1.int_7                    0.962157
+xdut.x7.xxa1.xr1_7.rb                 0.959399
+xdut.x7.xxa1.int_8                    0.992994
+xdut.x7.xxa1.xr1_8.rb                 0.990236
+xdut.x7.xxa1.int_9                     1.02383
+xdut.x7.xxa1.xr1_9.rb                  1.02107
+xdut.x7.xxa1.int_10                    1.05467
+xdut.x7.xxa1.xr1_10.rb                 1.05191
+xdut.x7.xxa1.int_11                    1.08551
+xdut.x7.xxa1.xr1_11.rb                 1.08275
+xdut.x7.xxa1.int_12                    1.11634
+xdut.x7.xxa1.xr1_12.rb                 1.11358
+xdut.x7.xxa1.int_13                    1.14718
+xdut.x7.xxa1.xr1_13.rb                 1.14442
+xdut.x7.xxa1.int_14                    1.17802
+xdut.x7.xxa1.xr1_14.rb                 1.17526
+xdut.net6                              1.20885
+xdut.x7.xxa1.xr1_15.rb                  1.2061
+xdut.x8.xxa1.int_0                     1.23969
+xdut.x8.xxa1.xr1_0.rb                  1.23693
+xdut.x8.xxa1.int_1                     1.27053
+xdut.x8.xxa1.xr1_1.rb                  1.26777
+xdut.x8.xxa1.int_2                     1.30137
+xdut.x8.xxa1.xr1_2.rb                  1.29861
+xdut.x8.xxa1.xr1_3.rb                  1.32944
+b.xdut.x3.xota.bout#branch         0.000333067
+b.xdut.x3.xota.bota#branch         6.95963e-10
+vclamp#branch                      4.04381e-06
+vdd#branch                        -1.60062e-05
+
+ Reference value :  7.60280e-07 Reference value :  4.31928e-06 Reference value :  8.00728e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_27             =  4.043815e-06
+supply_27           =  -1.600994e-05
+volts_27            =  1.800000e+00
+early_27            =  4.043815e-06
+earlys_27           =  -1.600994e-05
+Doing analysis at TEMP = 28.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.714395
+xdut.net1                             0.656989
+xdut.net3                             0.714143
+xdut.x3.xota.p1                       0.714396
+xdut.x3.xota.n1                       0.714144
+xdut.x3.xota.out_int                  0.656787
+xdut.x3.xota.out_rc                   0.656989
+xdut.x3.vo_int                        0.656989
+xdut.net4                              0.65967
+ref                                    1.33254
+xdut.net5                              0.71374
+xdut.xrptat1.rb                       0.662505
+xdut.ptat_tap                         0.686907
+xdut.xrptat2.rb                       0.689741
+xdut.x7.xxa1.int_0                     0.74468
+xdut.x7.xxa1.xr1_0.rb                 0.741915
+xdut.x7.xxa1.int_1                     0.77562
+xdut.x7.xxa1.xr1_1.rb                 0.772855
+xdut.x7.xxa1.int_2                     0.80656
+xdut.x7.xxa1.xr1_2.rb                 0.803795
+xdut.x7.xxa1.int_3                      0.8375
+xdut.x7.xxa1.xr1_3.rb                 0.834735
+xdut.x7.xxa1.int_4                     0.86844
+xdut.x7.xxa1.xr1_4.rb                 0.865676
+xdut.x7.xxa1.int_5                    0.899381
+xdut.x7.xxa1.xr1_5.rb                 0.896616
+xdut.x7.xxa1.int_6                    0.930321
+xdut.x7.xxa1.xr1_6.rb                 0.927556
+xdut.x7.xxa1.int_7                    0.961261
+xdut.x7.xxa1.xr1_7.rb                 0.958496
+xdut.x7.xxa1.int_8                    0.992201
+xdut.x7.xxa1.xr1_8.rb                 0.989436
+xdut.x7.xxa1.int_9                     1.02314
+xdut.x7.xxa1.xr1_9.rb                  1.02038
+xdut.x7.xxa1.int_10                    1.05408
+xdut.x7.xxa1.xr1_10.rb                 1.05132
+xdut.x7.xxa1.int_11                    1.08502
+xdut.x7.xxa1.xr1_11.rb                 1.08226
+xdut.x7.xxa1.int_12                    1.11596
+xdut.x7.xxa1.xr1_12.rb                  1.1132
+xdut.x7.xxa1.int_13                     1.1469
+xdut.x7.xxa1.xr1_13.rb                 1.14414
+xdut.x7.xxa1.int_14                    1.17784
+xdut.x7.xxa1.xr1_14.rb                 1.17508
+xdut.net6                              1.20878
+xdut.x7.xxa1.xr1_15.rb                 1.20602
+xdut.x8.xxa1.int_0                     1.23972
+xdut.x8.xxa1.xr1_0.rb                  1.23696
+xdut.x8.xxa1.int_1                     1.27066
+xdut.x8.xxa1.xr1_1.rb                   1.2679
+xdut.x8.xxa1.int_2                      1.3016
+xdut.x8.xxa1.xr1_2.rb                  1.29884
+xdut.x8.xxa1.xr1_3.rb                  1.32978
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch         2.01784e-09
+vclamp#branch                      4.05475e-06
+vdd#branch                        -1.61194e-05
+
+ Reference value :  9.39280e-07 Reference value :  4.68628e-06 Reference value :  8.41828e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_28             =  4.055742e-06
+supply_28           =  -1.605744e-05
+volts_28            =  1.800000e+00
+early_28            =  4.055742e-06
+earlys_28           =  -1.605744e-05
+Doing analysis at TEMP = 29.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.712678
+xdut.net1                             0.658063
+xdut.net3                             0.712426
+xdut.x3.xota.p1                       0.712677
+xdut.x3.xota.n1                       0.712427
+xdut.x3.xota.out_int                  0.658654
+xdut.x3.xota.out_rc                   0.658063
+xdut.x3.vo_int                        0.658063
+xdut.net4                             0.657769
+ref                                    1.33288
+xdut.net5                             0.712019
+xdut.xrptat1.rb                        0.66061
+xdut.ptat_tap                         0.685098
+xdut.xrptat2.rb                       0.687939
+xdut.x7.xxa1.int_0                     0.74306
+xdut.x7.xxa1.xr1_0.rb                 0.740289
+xdut.x7.xxa1.int_1                    0.774104
+xdut.x7.xxa1.xr1_1.rb                 0.771332
+xdut.x7.xxa1.int_2                    0.805147
+xdut.x7.xxa1.xr1_2.rb                 0.802375
+xdut.x7.xxa1.int_3                     0.83619
+xdut.x7.xxa1.xr1_3.rb                 0.833419
+xdut.x7.xxa1.int_4                    0.867233
+xdut.x7.xxa1.xr1_4.rb                 0.864462
+xdut.x7.xxa1.int_5                    0.898277
+xdut.x7.xxa1.xr1_5.rb                 0.895505
+xdut.x7.xxa1.int_6                     0.92932
+xdut.x7.xxa1.xr1_6.rb                 0.926548
+xdut.x7.xxa1.int_7                    0.960363
+xdut.x7.xxa1.xr1_7.rb                 0.957592
+xdut.x7.xxa1.int_8                    0.991406
+xdut.x7.xxa1.xr1_8.rb                 0.988635
+xdut.x7.xxa1.int_9                     1.02245
+xdut.x7.xxa1.xr1_9.rb                  1.01968
+xdut.x7.xxa1.int_10                    1.05349
+xdut.x7.xxa1.xr1_10.rb                 1.05072
+xdut.x7.xxa1.int_11                    1.08454
+xdut.x7.xxa1.xr1_11.rb                 1.08176
+xdut.x7.xxa1.int_12                    1.11558
+xdut.x7.xxa1.xr1_12.rb                 1.11281
+xdut.x7.xxa1.int_13                    1.14662
+xdut.x7.xxa1.xr1_13.rb                 1.14385
+xdut.x7.xxa1.int_14                    1.17767
+xdut.x7.xxa1.xr1_14.rb                 1.17489
+xdut.net6                              1.20871
+xdut.x7.xxa1.xr1_15.rb                 1.20594
+xdut.x8.xxa1.int_0                     1.23975
+xdut.x8.xxa1.xr1_0.rb                  1.23698
+xdut.x8.xxa1.int_1                      1.2708
+xdut.x8.xxa1.xr1_1.rb                  1.26802
+xdut.x8.xxa1.int_2                     1.30184
+xdut.x8.xxa1.xr1_2.rb                  1.29907
+xdut.x8.xxa1.xr1_3.rb                  1.33011
+b.xdut.x3.xota.bout#branch         0.000111022
+b.xdut.x3.xota.bota#branch        -5.91571e-09
+vclamp#branch                      4.06474e-06
+vdd#branch                        -1.61235e-05
+
+ Reference value :  1.48628e-06 Reference value :  5.24328e-06 Reference value :  8.72728e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_29             =  4.067640e-06
+supply_29           =  -1.610483e-05
+volts_29            =  1.800000e+00
+early_29            =  4.067640e-06
+earlys_29           =  -1.610483e-05
+Doing analysis at TEMP = 30.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.711734
+xdut.net1                             0.659137
+xdut.net3                             0.710926
+xdut.x3.xota.p1                       0.710952
+xdut.x3.xota.n1                       0.710714
+xdut.x3.xota.out_int                  0.669544
+xdut.x3.xota.out_rc                   0.659137
+xdut.x3.vo_int                        0.659137
+xdut.net4                             0.655866
+ref                                    1.33344
+xdut.net5                             0.710293
+xdut.xrptat1.rb                       0.658714
+xdut.ptat_tap                         0.683287
+xdut.xrptat2.rb                       0.686158
+xdut.x7.xxa1.int_0                     0.74144
+xdut.x7.xxa1.xr1_0.rb                 0.738661
+xdut.x7.xxa1.int_1                    0.772586
+xdut.x7.xxa1.xr1_1.rb                 0.769808
+xdut.x7.xxa1.int_2                    0.803732
+xdut.x7.xxa1.xr1_2.rb                 0.800954
+xdut.x7.xxa1.int_3                    0.834878
+xdut.x7.xxa1.xr1_3.rb                   0.8321
+xdut.x7.xxa1.int_4                    0.866025
+xdut.x7.xxa1.xr1_4.rb                 0.863246
+xdut.x7.xxa1.int_5                    0.897171
+xdut.x7.xxa1.xr1_5.rb                 0.894393
+xdut.x7.xxa1.int_6                    0.928317
+xdut.x7.xxa1.xr1_6.rb                 0.925539
+xdut.x7.xxa1.int_7                    0.959463
+xdut.x7.xxa1.xr1_7.rb                 0.956685
+xdut.x7.xxa1.int_8                     0.99061
+xdut.x7.xxa1.xr1_8.rb                 0.987831
+xdut.x7.xxa1.int_9                     1.02176
+xdut.x7.xxa1.xr1_9.rb                  1.01898
+xdut.x7.xxa1.int_10                     1.0529
+xdut.x7.xxa1.xr1_10.rb                 1.05012
+xdut.x7.xxa1.int_11                    1.08405
+xdut.x7.xxa1.xr1_11.rb                 1.08127
+xdut.x7.xxa1.int_12                    1.11519
+xdut.x7.xxa1.xr1_12.rb                 1.11242
+xdut.x7.xxa1.int_13                    1.14634
+xdut.x7.xxa1.xr1_13.rb                 1.14356
+xdut.x7.xxa1.int_14                    1.17749
+xdut.x7.xxa1.xr1_14.rb                 1.17471
+xdut.net6                              1.20863
+xdut.x7.xxa1.xr1_15.rb                 1.20586
+xdut.x8.xxa1.int_0                     1.23978
+xdut.x8.xxa1.xr1_0.rb                    1.237
+xdut.x8.xxa1.int_1                     1.27092
+xdut.x8.xxa1.xr1_1.rb                  1.26815
+xdut.x8.xxa1.int_2                     1.30207
+xdut.x8.xxa1.xr1_2.rb                   1.2993
+xdut.x8.xxa1.xr1_3.rb                  1.33064
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch         -1.0407e-07
+vclamp#branch                      2.57594e-05
+vdd#branch                         0.000188994
+
+ Reference value :  1.46028e-06 Reference value :  4.48128e-06 Reference value :  7.78328e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_30             =  4.079511e-06
+supply_30           =  -1.615213e-05
+volts_30            =  1.800000e+00
+early_30            =  4.079511e-06
+earlys_30           =  -1.615213e-05
+Doing analysis at TEMP = 31.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.710014
+xdut.net1                             0.660212
+xdut.net3                             0.709206
+xdut.x3.xota.p1                       0.709231
+xdut.x3.xota.n1                       0.708994
+xdut.x3.xota.out_int                  0.670415
+xdut.x3.xota.out_rc                   0.660212
+xdut.x3.vo_int                        0.660212
+xdut.net4                             0.653961
+ref                                    1.33377
+xdut.net5                             0.708568
+xdut.xrptat1.rb                       0.656817
+xdut.ptat_tap                         0.681475
+xdut.xrptat2.rb                       0.684353
+xdut.x7.xxa1.int_0                    0.739818
+xdut.x7.xxa1.xr1_0.rb                 0.737032
+xdut.x7.xxa1.int_1                    0.771067
+xdut.x7.xxa1.xr1_1.rb                 0.768282
+xdut.x7.xxa1.int_2                    0.802316
+xdut.x7.xxa1.xr1_2.rb                 0.799531
+xdut.x7.xxa1.int_3                    0.833565
+xdut.x7.xxa1.xr1_3.rb                  0.83078
+xdut.x7.xxa1.int_4                    0.864815
+xdut.x7.xxa1.xr1_4.rb                  0.86203
+xdut.x7.xxa1.int_5                    0.896064
+xdut.x7.xxa1.xr1_5.rb                 0.893279
+xdut.x7.xxa1.int_6                    0.927313
+xdut.x7.xxa1.xr1_6.rb                 0.924528
+xdut.x7.xxa1.int_7                    0.958562
+xdut.x7.xxa1.xr1_7.rb                 0.955777
+xdut.x7.xxa1.int_8                    0.989812
+xdut.x7.xxa1.xr1_8.rb                 0.987027
+xdut.x7.xxa1.int_9                     1.02106
+xdut.x7.xxa1.xr1_9.rb                  1.01828
+xdut.x7.xxa1.int_10                    1.05231
+xdut.x7.xxa1.xr1_10.rb                 1.04953
+xdut.x7.xxa1.int_11                    1.08356
+xdut.x7.xxa1.xr1_11.rb                 1.08077
+xdut.x7.xxa1.int_12                    1.11481
+xdut.x7.xxa1.xr1_12.rb                 1.11202
+xdut.x7.xxa1.int_13                    1.14606
+xdut.x7.xxa1.xr1_13.rb                 1.14327
+xdut.x7.xxa1.int_14                    1.17731
+xdut.x7.xxa1.xr1_14.rb                 1.17452
+xdut.net6                              1.20856
+xdut.x7.xxa1.xr1_15.rb                 1.20577
+xdut.x8.xxa1.int_0                     1.23981
+xdut.x8.xxa1.xr1_0.rb                  1.23702
+xdut.x8.xxa1.int_1                     1.27105
+xdut.x8.xxa1.xr1_1.rb                  1.26827
+xdut.x8.xxa1.int_2                     1.30231
+xdut.x8.xxa1.xr1_2.rb                  1.29952
+xdut.x8.xxa1.xr1_3.rb                  1.33097
+b.xdut.x3.xota.bout#branch        -0.000444089
+b.xdut.x3.xota.bota#branch        -1.02026e-07
+vclamp#branch                      2.57808e-05
+vdd#branch                         0.000189104
+
+ Reference value :  8.34280e-07 Reference value :  4.27128e-06 Reference value :  6.82028e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_31             =  4.091352e-06
+supply_31           =  -1.619930e-05
+volts_31            =  1.800000e+00
+early_31            =  4.091352e-06
+earlys_31           =  -1.619930e-05
+Doing analysis at TEMP = 32.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.708294
+xdut.net1                             0.661288
+xdut.net3                             0.707485
+xdut.x3.xota.p1                       0.707509
+xdut.x3.xota.n1                       0.707273
+xdut.x3.xota.out_int                  0.671285
+xdut.x3.xota.out_rc                   0.661288
+xdut.x3.vo_int                        0.661288
+xdut.net4                             0.652055
+ref                                    1.33411
+xdut.net5                             0.706841
+xdut.xrptat1.rb                       0.654918
+xdut.ptat_tap                         0.679661
+xdut.xrptat2.rb                       0.682547
+xdut.x7.xxa1.int_0                    0.738194
+xdut.x7.xxa1.xr1_0.rb                 0.735402
+xdut.x7.xxa1.int_1                    0.769546
+xdut.x7.xxa1.xr1_1.rb                 0.766754
+xdut.x7.xxa1.int_2                    0.800899
+xdut.x7.xxa1.xr1_2.rb                 0.798107
+xdut.x7.xxa1.int_3                    0.832251
+xdut.x7.xxa1.xr1_3.rb                 0.829459
+xdut.x7.xxa1.int_4                    0.863603
+xdut.x7.xxa1.xr1_4.rb                 0.860811
+xdut.x7.xxa1.int_5                    0.894955
+xdut.x7.xxa1.xr1_5.rb                 0.892163
+xdut.x7.xxa1.int_6                    0.926308
+xdut.x7.xxa1.xr1_6.rb                 0.923516
+xdut.x7.xxa1.int_7                     0.95766
+xdut.x7.xxa1.xr1_7.rb                 0.954868
+xdut.x7.xxa1.int_8                    0.989012
+xdut.x7.xxa1.xr1_8.rb                  0.98622
+xdut.x7.xxa1.int_9                     1.02036
+xdut.x7.xxa1.xr1_9.rb                  1.01757
+xdut.x7.xxa1.int_10                    1.05172
+xdut.x7.xxa1.xr1_10.rb                 1.04892
+xdut.x7.xxa1.int_11                    1.08307
+xdut.x7.xxa1.xr1_11.rb                 1.08028
+xdut.x7.xxa1.int_12                    1.11442
+xdut.x7.xxa1.xr1_12.rb                 1.11163
+xdut.x7.xxa1.int_13                    1.14577
+xdut.x7.xxa1.xr1_13.rb                 1.14298
+xdut.x7.xxa1.int_14                    1.17713
+xdut.x7.xxa1.xr1_14.rb                 1.17433
+xdut.net6                              1.20848
+xdut.x7.xxa1.xr1_15.rb                 1.20569
+xdut.x8.xxa1.int_0                     1.23983
+xdut.x8.xxa1.xr1_0.rb                  1.23704
+xdut.x8.xxa1.int_1                     1.27118
+xdut.x8.xxa1.xr1_1.rb                  1.26839
+xdut.x8.xxa1.int_2                     1.30254
+xdut.x8.xxa1.xr1_2.rb                  1.29974
+xdut.x8.xxa1.xr1_3.rb                   1.3313
+b.xdut.x3.xota.bout#branch        -0.000333067
+b.xdut.x3.xota.bota#branch        -9.99642e-08
+vclamp#branch                      2.58021e-05
+vdd#branch                         0.000189214
+
+ Reference value :  0.00000e+00 Reference value :  3.05528e-06 Reference value :  6.62028e-06 Reference value :  9.92328e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_32             =  4.103165e-06
+supply_32           =  -1.624635e-05
+volts_32            =  1.800000e+00
+early_32            =  4.103165e-06
+earlys_32           =  -1.624636e-05
+Doing analysis at TEMP = 33.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.706571
+xdut.net1                             0.662365
+xdut.net3                             0.705763
+xdut.x3.xota.p1                       0.705786
+xdut.x3.xota.n1                        0.70555
+xdut.x3.xota.out_int                  0.672182
+xdut.x3.xota.out_rc                   0.662365
+xdut.x3.vo_int                        0.662365
+xdut.net4                             0.650147
+ref                                    1.33444
+xdut.net5                             0.705113
+xdut.xrptat1.rb                       0.653018
+xdut.ptat_tap                         0.677846
+xdut.xrptat2.rb                       0.680739
+xdut.x7.xxa1.int_0                    0.736569
+xdut.x7.xxa1.xr1_0.rb                  0.73377
+xdut.x7.xxa1.int_1                    0.768024
+xdut.x7.xxa1.xr1_1.rb                 0.765225
+xdut.x7.xxa1.int_2                    0.799479
+xdut.x7.xxa1.xr1_2.rb                  0.79668
+xdut.x7.xxa1.int_3                    0.830935
+xdut.x7.xxa1.xr1_3.rb                 0.828136
+xdut.x7.xxa1.int_4                     0.86239
+xdut.x7.xxa1.xr1_4.rb                 0.859591
+xdut.x7.xxa1.int_5                    0.893845
+xdut.x7.xxa1.xr1_5.rb                 0.891046
+xdut.x7.xxa1.int_6                      0.9253
+xdut.x7.xxa1.xr1_6.rb                 0.922501
+xdut.x7.xxa1.int_7                    0.956756
+xdut.x7.xxa1.xr1_7.rb                 0.953957
+xdut.x7.xxa1.int_8                    0.988211
+xdut.x7.xxa1.xr1_8.rb                 0.985412
+xdut.x7.xxa1.int_9                     1.01967
+xdut.x7.xxa1.xr1_9.rb                  1.01687
+xdut.x7.xxa1.int_10                    1.05112
+xdut.x7.xxa1.xr1_10.rb                 1.04832
+xdut.x7.xxa1.int_11                    1.08258
+xdut.x7.xxa1.xr1_11.rb                 1.07978
+xdut.x7.xxa1.int_12                    1.11403
+xdut.x7.xxa1.xr1_12.rb                 1.11123
+xdut.x7.xxa1.int_13                    1.14549
+xdut.x7.xxa1.xr1_13.rb                 1.14269
+xdut.x7.xxa1.int_14                    1.17694
+xdut.x7.xxa1.xr1_14.rb                 1.17414
+xdut.net6                               1.2084
+xdut.x7.xxa1.xr1_15.rb                  1.2056
+xdut.x8.xxa1.int_0                     1.23985
+xdut.x8.xxa1.xr1_0.rb                  1.23705
+xdut.x8.xxa1.int_1                     1.27131
+xdut.x8.xxa1.xr1_1.rb                  1.26851
+xdut.x8.xxa1.int_2                     1.30277
+xdut.x8.xxa1.xr1_2.rb                  1.29997
+xdut.x8.xxa1.xr1_3.rb                  1.33162
+b.xdut.x3.xota.bout#branch        -0.000333067
+b.xdut.x3.xota.bota#branch        -9.81632e-08
+vclamp#branch                      2.58235e-05
+vdd#branch                         0.000189324
+
+ Reference value :  2.99328e-06 Reference value :  6.50228e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_33             =  4.114949e-06
+supply_33           =  -1.629329e-05
+volts_33            =  1.800000e+00
+early_33            =  4.114949e-06
+earlys_33           =  -1.629330e-05
+Doing analysis at TEMP = 34.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.704848
+xdut.net1                             0.663443
+xdut.net3                             0.704039
+xdut.x3.xota.p1                       0.704061
+xdut.x3.xota.n1                       0.703826
+xdut.x3.xota.out_int                  0.673008
+xdut.x3.xota.out_rc                   0.663443
+xdut.x3.vo_int                        0.663443
+xdut.net4                             0.648238
+ref                                    1.33477
+xdut.net5                             0.703383
+xdut.xrptat1.rb                       0.651116
+xdut.ptat_tap                          0.67603
+xdut.xrptat2.rb                        0.67893
+xdut.x7.xxa1.int_0                    0.734942
+xdut.x7.xxa1.xr1_0.rb                 0.732136
+xdut.x7.xxa1.int_1                      0.7665
+xdut.x7.xxa1.xr1_1.rb                 0.763695
+xdut.x7.xxa1.int_2                    0.798059
+xdut.x7.xxa1.xr1_2.rb                 0.795253
+xdut.x7.xxa1.int_3                    0.829617
+xdut.x7.xxa1.xr1_3.rb                 0.826811
+xdut.x7.xxa1.int_4                    0.861175
+xdut.x7.xxa1.xr1_4.rb                 0.858369
+xdut.x7.xxa1.int_5                    0.892733
+xdut.x7.xxa1.xr1_5.rb                 0.889927
+xdut.x7.xxa1.int_6                    0.924292
+xdut.x7.xxa1.xr1_6.rb                 0.921486
+xdut.x7.xxa1.int_7                     0.95585
+xdut.x7.xxa1.xr1_7.rb                 0.953044
+xdut.x7.xxa1.int_8                    0.987408
+xdut.x7.xxa1.xr1_8.rb                 0.984602
+xdut.x7.xxa1.int_9                     1.01897
+xdut.x7.xxa1.xr1_9.rb                  1.01616
+xdut.x7.xxa1.int_10                    1.05052
+xdut.x7.xxa1.xr1_10.rb                 1.04772
+xdut.x7.xxa1.int_11                    1.08208
+xdut.x7.xxa1.xr1_11.rb                 1.07928
+xdut.x7.xxa1.int_12                    1.11364
+xdut.x7.xxa1.xr1_12.rb                 1.11083
+xdut.x7.xxa1.int_13                     1.1452
+xdut.x7.xxa1.xr1_13.rb                 1.14239
+xdut.x7.xxa1.int_14                    1.17676
+xdut.x7.xxa1.xr1_14.rb                 1.17395
+xdut.net6                              1.20832
+xdut.x7.xxa1.xr1_15.rb                 1.20551
+xdut.x8.xxa1.int_0                     1.23987
+xdut.x8.xxa1.xr1_0.rb                  1.23707
+xdut.x8.xxa1.int_1                     1.27143
+xdut.x8.xxa1.xr1_1.rb                  1.26862
+xdut.x8.xxa1.int_2                     1.30299
+xdut.x8.xxa1.xr1_2.rb                  1.30019
+xdut.x8.xxa1.xr1_3.rb                  1.33194
+b.xdut.x3.xota.bout#branch        -0.000333067
+b.xdut.x3.xota.bota#branch        -9.56475e-08
+vclamp#branch                       2.5845e-05
+vdd#branch                         0.000189435
+
+ Reference value :  0.00000e+00 Reference value :  3.66028e-06 Reference value :  7.47228e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_34             =  4.126704e-06
+supply_34           =  -1.634012e-05
+volts_34            =  1.800000e+00
+early_34            =  4.126704e-06
+earlys_34           =  -1.634012e-05
+Doing analysis at TEMP = 35.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.702339
+xdut.net1                             0.664522
+xdut.net3                             0.702096
+xdut.x3.xota.p1                       0.702339
+xdut.x3.xota.n1                       0.702096
+xdut.x3.xota.out_int                  0.664515
+xdut.x3.xota.out_rc                   0.664522
+xdut.x3.vo_int                        0.664522
+xdut.net4                             0.646328
+ref                                    1.33488
+xdut.net5                             0.701653
+xdut.xrptat1.rb                       0.649213
+xdut.ptat_tap                         0.674212
+xdut.xrptat2.rb                       0.677097
+xdut.x7.xxa1.int_0                    0.733314
+xdut.x7.xxa1.xr1_0.rb                 0.730501
+xdut.x7.xxa1.int_1                    0.764975
+xdut.x7.xxa1.xr1_1.rb                 0.762163
+xdut.x7.xxa1.int_2                    0.796637
+xdut.x7.xxa1.xr1_2.rb                 0.793824
+xdut.x7.xxa1.int_3                    0.828298
+xdut.x7.xxa1.xr1_3.rb                 0.825485
+xdut.x7.xxa1.int_4                    0.859959
+xdut.x7.xxa1.xr1_4.rb                 0.857146
+xdut.x7.xxa1.int_5                     0.89162
+xdut.x7.xxa1.xr1_5.rb                 0.888807
+xdut.x7.xxa1.int_6                    0.923281
+xdut.x7.xxa1.xr1_6.rb                 0.920468
+xdut.x7.xxa1.int_7                    0.954942
+xdut.x7.xxa1.xr1_7.rb                  0.95213
+xdut.x7.xxa1.int_8                    0.986604
+xdut.x7.xxa1.xr1_8.rb                 0.983791
+xdut.x7.xxa1.int_9                     1.01826
+xdut.x7.xxa1.xr1_9.rb                  1.01545
+xdut.x7.xxa1.int_10                    1.04993
+xdut.x7.xxa1.xr1_10.rb                 1.04711
+xdut.x7.xxa1.int_11                    1.08159
+xdut.x7.xxa1.xr1_11.rb                 1.07877
+xdut.x7.xxa1.int_12                    1.11325
+xdut.x7.xxa1.xr1_12.rb                 1.11044
+xdut.x7.xxa1.int_13                    1.14491
+xdut.x7.xxa1.xr1_13.rb                  1.1421
+xdut.x7.xxa1.int_14                    1.17657
+xdut.x7.xxa1.xr1_14.rb                 1.17376
+xdut.net6                              1.20823
+xdut.x7.xxa1.xr1_15.rb                 1.20542
+xdut.x8.xxa1.int_0                     1.23989
+xdut.x8.xxa1.xr1_0.rb                  1.23708
+xdut.x8.xxa1.int_1                     1.27155
+xdut.x8.xxa1.xr1_1.rb                  1.26874
+xdut.x8.xxa1.int_2                     1.30322
+xdut.x8.xxa1.xr1_2.rb                   1.3004
+xdut.x8.xxa1.xr1_3.rb                  1.33206
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch         6.97197e-11
+vclamp#branch                      4.13828e-06
+vdd#branch                        -1.63974e-05
+
+ Reference value :  1.76280e-07 Reference value :  3.80928e-06 Reference value :  7.40528e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_35             =  4.138429e-06
+supply_35           =  -1.638682e-05
+volts_35            =  1.800000e+00
+early_35            =  4.138429e-06
+earlys_35           =  -1.638682e-05
+Doing analysis at TEMP = 36.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.701396
+xdut.net1                             0.665602
+xdut.net3                             0.700587
+xdut.x3.xota.p1                       0.700606
+xdut.x3.xota.n1                       0.700374
+xdut.x3.xota.out_int                  0.674756
+xdut.x3.xota.out_rc                   0.665602
+xdut.x3.vo_int                        0.665602
+xdut.net4                             0.644416
+ref                                    1.33542
+xdut.net5                              0.69992
+xdut.xrptat1.rb                       0.647308
+xdut.ptat_tap                         0.672392
+xdut.xrptat2.rb                       0.675307
+xdut.x7.xxa1.int_0                    0.731684
+xdut.x7.xxa1.xr1_0.rb                 0.728865
+xdut.x7.xxa1.int_1                    0.763449
+xdut.x7.xxa1.xr1_1.rb                 0.760629
+xdut.x7.xxa1.int_2                    0.795213
+xdut.x7.xxa1.xr1_2.rb                 0.792393
+xdut.x7.xxa1.int_3                    0.826977
+xdut.x7.xxa1.xr1_3.rb                 0.824157
+xdut.x7.xxa1.int_4                    0.858741
+xdut.x7.xxa1.xr1_4.rb                 0.855921
+xdut.x7.xxa1.int_5                    0.890505
+xdut.x7.xxa1.xr1_5.rb                 0.887685
+xdut.x7.xxa1.int_6                    0.922269
+xdut.x7.xxa1.xr1_6.rb                 0.919449
+xdut.x7.xxa1.int_7                    0.954033
+xdut.x7.xxa1.xr1_7.rb                 0.951213
+xdut.x7.xxa1.int_8                    0.985797
+xdut.x7.xxa1.xr1_8.rb                 0.982977
+xdut.x7.xxa1.int_9                     1.01756
+xdut.x7.xxa1.xr1_9.rb                  1.01474
+xdut.x7.xxa1.int_10                    1.04933
+xdut.x7.xxa1.xr1_10.rb                 1.04651
+xdut.x7.xxa1.int_11                    1.08109
+xdut.x7.xxa1.xr1_11.rb                 1.07827
+xdut.x7.xxa1.int_12                    1.11285
+xdut.x7.xxa1.xr1_12.rb                 1.11003
+xdut.x7.xxa1.int_13                    1.14462
+xdut.x7.xxa1.xr1_13.rb                  1.1418
+xdut.x7.xxa1.int_14                    1.17638
+xdut.x7.xxa1.xr1_14.rb                 1.17356
+xdut.net6                              1.20815
+xdut.x7.xxa1.xr1_15.rb                 1.20533
+xdut.x8.xxa1.int_0                     1.23991
+xdut.x8.xxa1.xr1_0.rb                  1.23709
+xdut.x8.xxa1.int_1                     1.27167
+xdut.x8.xxa1.xr1_1.rb                  1.26885
+xdut.x8.xxa1.int_2                     1.30344
+xdut.x8.xxa1.xr1_2.rb                  1.30062
+xdut.x8.xxa1.xr1_3.rb                  1.33258
+b.xdut.x3.xota.bout#branch        -0.000333067
+b.xdut.x3.xota.bota#branch        -9.15419e-08
+vclamp#branch                      2.58878e-05
+vdd#branch                         0.000189658
+
+ Reference value :  5.44280e-07 Reference value :  4.26128e-06 Reference value :  8.09328e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_36             =  4.150126e-06
+supply_36           =  -1.643343e-05
+volts_36            =  1.800000e+00
+early_36            =  4.150126e-06
+earlys_36           =  -1.643343e-05
+Doing analysis at TEMP = 37.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.699668
+xdut.net1                             0.666682
+xdut.net3                             0.698859
+xdut.x3.xota.p1                       0.698877
+xdut.x3.xota.n1                       0.698645
+xdut.x3.xota.out_int                  0.675611
+xdut.x3.xota.out_rc                   0.666682
+xdut.x3.vo_int                        0.666682
+xdut.net4                             0.642502
+ref                                    1.33575
+xdut.net5                             0.698186
+xdut.xrptat1.rb                       0.645402
+xdut.ptat_tap                         0.670571
+xdut.xrptat2.rb                       0.673494
+xdut.x7.xxa1.int_0                    0.730053
+xdut.x7.xxa1.xr1_0.rb                 0.727226
+xdut.x7.xxa1.int_1                     0.76192
+xdut.x7.xxa1.xr1_1.rb                 0.759094
+xdut.x7.xxa1.int_2                    0.793787
+xdut.x7.xxa1.xr1_2.rb                 0.790961
+xdut.x7.xxa1.int_3                    0.825654
+xdut.x7.xxa1.xr1_3.rb                 0.822828
+xdut.x7.xxa1.int_4                    0.857521
+xdut.x7.xxa1.xr1_4.rb                 0.854695
+xdut.x7.xxa1.int_5                    0.889389
+xdut.x7.xxa1.xr1_5.rb                 0.886562
+xdut.x7.xxa1.int_6                    0.921256
+xdut.x7.xxa1.xr1_6.rb                 0.918429
+xdut.x7.xxa1.int_7                    0.953123
+xdut.x7.xxa1.xr1_7.rb                 0.950296
+xdut.x7.xxa1.int_8                     0.98499
+xdut.x7.xxa1.xr1_8.rb                 0.982163
+xdut.x7.xxa1.int_9                     1.01686
+xdut.x7.xxa1.xr1_9.rb                  1.01403
+xdut.x7.xxa1.int_10                    1.04872
+xdut.x7.xxa1.xr1_10.rb                  1.0459
+xdut.x7.xxa1.int_11                    1.08059
+xdut.x7.xxa1.xr1_11.rb                 1.07776
+xdut.x7.xxa1.int_12                    1.11246
+xdut.x7.xxa1.xr1_12.rb                 1.10963
+xdut.x7.xxa1.int_13                    1.14432
+xdut.x7.xxa1.xr1_13.rb                  1.1415
+xdut.x7.xxa1.int_14                    1.17619
+xdut.x7.xxa1.xr1_14.rb                 1.17336
+xdut.net6                              1.20806
+xdut.x7.xxa1.xr1_15.rb                 1.20523
+xdut.x8.xxa1.int_0                     1.23993
+xdut.x8.xxa1.xr1_0.rb                   1.2371
+xdut.x8.xxa1.int_1                     1.27179
+xdut.x8.xxa1.xr1_1.rb                  1.26896
+xdut.x8.xxa1.int_2                     1.30366
+xdut.x8.xxa1.xr1_2.rb                  1.30084
+xdut.x8.xxa1.xr1_3.rb                   1.3329
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch        -8.92852e-08
+vclamp#branch                      2.59093e-05
+vdd#branch                         0.000189769
+
+ Reference value :  1.20428e-06 Reference value :  4.78728e-06 Reference value :  8.45028e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_37             =  4.161793e-06
+supply_37           =  -1.647991e-05
+volts_37            =  1.800000e+00
+early_37            =  4.161793e-06
+earlys_37           =  -1.647991e-05
+Doing analysis at TEMP = 38.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                              0.69715
+xdut.net1                             0.667764
+xdut.net3                              0.69691
+xdut.x3.xota.p1                        0.69715
+xdut.x3.xota.n1                        0.69691
+xdut.x3.xota.out_int                  0.667765
+xdut.x3.xota.out_rc                   0.667764
+xdut.x3.vo_int                        0.667764
+xdut.net4                             0.640588
+ref                                    1.33585
+xdut.net5                             0.696451
+xdut.xrptat1.rb                       0.643495
+xdut.ptat_tap                         0.668749
+xdut.xrptat2.rb                       0.671656
+xdut.x7.xxa1.int_0                    0.728421
+xdut.x7.xxa1.xr1_0.rb                 0.725587
+xdut.x7.xxa1.int_1                    0.760391
+xdut.x7.xxa1.xr1_1.rb                 0.757557
+xdut.x7.xxa1.int_2                    0.792361
+xdut.x7.xxa1.xr1_2.rb                 0.789527
+xdut.x7.xxa1.int_3                    0.824331
+xdut.x7.xxa1.xr1_3.rb                 0.821497
+xdut.x7.xxa1.int_4                    0.856301
+xdut.x7.xxa1.xr1_4.rb                 0.853467
+xdut.x7.xxa1.int_5                    0.888271
+xdut.x7.xxa1.xr1_5.rb                 0.885437
+xdut.x7.xxa1.int_6                     0.92024
+xdut.x7.xxa1.xr1_6.rb                 0.917406
+xdut.x7.xxa1.int_7                     0.95221
+xdut.x7.xxa1.xr1_7.rb                 0.949376
+xdut.x7.xxa1.int_8                     0.98418
+xdut.x7.xxa1.xr1_8.rb                 0.981346
+xdut.x7.xxa1.int_9                     1.01615
+xdut.x7.xxa1.xr1_9.rb                  1.01332
+xdut.x7.xxa1.int_10                    1.04812
+xdut.x7.xxa1.xr1_10.rb                 1.04529
+xdut.x7.xxa1.int_11                    1.08009
+xdut.x7.xxa1.xr1_11.rb                 1.07726
+xdut.x7.xxa1.int_12                    1.11206
+xdut.x7.xxa1.xr1_12.rb                 1.10923
+xdut.x7.xxa1.int_13                    1.14403
+xdut.x7.xxa1.xr1_13.rb                  1.1412
+xdut.x7.xxa1.int_14                      1.176
+xdut.x7.xxa1.xr1_14.rb                 1.17317
+xdut.net6                              1.20797
+xdut.x7.xxa1.xr1_15.rb                 1.20514
+xdut.x8.xxa1.int_0                     1.23994
+xdut.x8.xxa1.xr1_0.rb                  1.23711
+xdut.x8.xxa1.int_1                     1.27191
+xdut.x8.xxa1.xr1_1.rb                  1.26908
+xdut.x8.xxa1.int_2                     1.30388
+xdut.x8.xxa1.xr1_2.rb                  1.30105
+xdut.x8.xxa1.xr1_3.rb                  1.33302
+b.xdut.x3.xota.bout#branch        -0.000111022
+b.xdut.x3.xota.bota#branch         -9.9525e-12
+vclamp#branch                       4.1732e-06
+vdd#branch                        -1.65428e-05
+
+ Reference value :  1.51828e-06 Reference value :  5.43728e-06 Reference value :  8.92828e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_38             =  4.173431e-06
+supply_38           =  -1.652626e-05
+volts_38            =  1.800000e+00
+early_38            =  4.173431e-06
+earlys_38           =  -1.652626e-05
+Doing analysis at TEMP = 39.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.696208
+xdut.net1                             0.668846
+xdut.net3                             0.695398
+xdut.x3.xota.p1                       0.695414
+xdut.x3.xota.n1                       0.695184
+xdut.x3.xota.out_int                  0.677371
+xdut.x3.xota.out_rc                   0.668846
+xdut.x3.vo_int                        0.668846
+xdut.net4                             0.638671
+ref                                    1.33639
+xdut.net5                             0.694713
+xdut.xrptat1.rb                       0.641586
+xdut.ptat_tap                         0.666925
+xdut.xrptat2.rb                       0.669863
+xdut.x7.xxa1.int_0                    0.726787
+xdut.x7.xxa1.xr1_0.rb                 0.723945
+xdut.x7.xxa1.int_1                     0.75886
+xdut.x7.xxa1.xr1_1.rb                 0.756018
+xdut.x7.xxa1.int_2                    0.790932
+xdut.x7.xxa1.xr1_2.rb                 0.788091
+xdut.x7.xxa1.int_3                    0.823005
+xdut.x7.xxa1.xr1_3.rb                 0.820164
+xdut.x7.xxa1.int_4                    0.855078
+xdut.x7.xxa1.xr1_4.rb                 0.852237
+xdut.x7.xxa1.int_5                    0.887151
+xdut.x7.xxa1.xr1_5.rb                  0.88431
+xdut.x7.xxa1.int_6                    0.919224
+xdut.x7.xxa1.xr1_6.rb                 0.916382
+xdut.x7.xxa1.int_7                    0.951296
+xdut.x7.xxa1.xr1_7.rb                 0.948455
+xdut.x7.xxa1.int_8                    0.983369
+xdut.x7.xxa1.xr1_8.rb                 0.980528
+xdut.x7.xxa1.int_9                     1.01544
+xdut.x7.xxa1.xr1_9.rb                   1.0126
+xdut.x7.xxa1.int_10                    1.04751
+xdut.x7.xxa1.xr1_10.rb                 1.04467
+xdut.x7.xxa1.int_11                    1.07959
+xdut.x7.xxa1.xr1_11.rb                 1.07675
+xdut.x7.xxa1.int_12                    1.11166
+xdut.x7.xxa1.xr1_12.rb                 1.10882
+xdut.x7.xxa1.int_13                    1.14373
+xdut.x7.xxa1.xr1_13.rb                 1.14089
+xdut.x7.xxa1.int_14                    1.17581
+xdut.x7.xxa1.xr1_14.rb                 1.17297
+xdut.net6                              1.20788
+xdut.x7.xxa1.xr1_15.rb                 1.20504
+xdut.x8.xxa1.int_0                     1.23995
+xdut.x8.xxa1.xr1_0.rb                  1.23711
+xdut.x8.xxa1.int_1                     1.27202
+xdut.x8.xxa1.xr1_1.rb                  1.26918
+xdut.x8.xxa1.int_2                      1.3041
+xdut.x8.xxa1.xr1_2.rb                  1.30126
+xdut.x8.xxa1.xr1_3.rb                  1.33353
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch        -8.52479e-08
+vclamp#branch                      2.59522e-05
+vdd#branch                         0.000189992
+
+ Reference value :  1.84828e-06 Reference value :  5.54428e-06 Reference value :  8.91328e-06Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 10008
+ptat_39             =  4.185039e-06
+supply_39           =  -1.657252e-05
+volts_39            =  1.800000e+00
+early_39            =  4.185039e-06
+earlys_39           =  -1.657253e-05
+Doing analysis at TEMP = 40.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.net2                             0.693684
+xdut.net1                              0.66993
+xdut.net3                             0.693446
+xdut.x3.xota.p1                       0.693684
+xdut.x3.xota.n1                       0.693446
+xdut.x3.xota.out_int                  0.669938
+xdut.x3.xota.out_rc                    0.66993
+xdut.x3.vo_int                         0.66993
+xdut.net4                             0.636753
+ref                                    1.33649
+xdut.net5                             0.692975
+xdut.xrptat1.rb                       0.639676
+xdut.ptat_tap                           0.6651
+xdut.xrptat2.rb                       0.668022
+xdut.x7.xxa1.int_0                    0.725151
+xdut.x7.xxa1.xr1_0.rb                 0.722303
+xdut.x7.xxa1.int_1                    0.757327
+xdut.x7.xxa1.xr1_1.rb                 0.754479
+xdut.x7.xxa1.int_2                    0.789503
+xdut.x7.xxa1.xr1_2.rb                 0.786654
+xdut.x7.xxa1.int_3                    0.821678
+xdut.x7.xxa1.xr1_3.rb                  0.81883
+xdut.x7.xxa1.int_4                    0.853854
+xdut.x7.xxa1.xr1_4.rb                 0.851006
+xdut.x7.xxa1.int_5                     0.88603
+xdut.x7.xxa1.xr1_5.rb                 0.883181
+xdut.x7.xxa1.int_6                    0.918205
+xdut.x7.xxa1.xr1_6.rb                 0.915357
+xdut.x7.xxa1.int_7                    0.950381
+xdut.x7.xxa1.xr1_7.rb                 0.947533
+xdut.x7.xxa1.int_8                    0.982557
+xdut.x7.xxa1.xr1_8.rb                 0.979709
+xdut.x7.xxa1.int_9                     1.01473
+xdut.x7.xxa1.xr1_9.rb                  1.01188
+xdut.x7.xxa1.int_10                    1.04691
+xdut.x7.xxa1.xr1_10.rb                 1.04406
+xdut.x7.xxa1.int_11                    1.07908
+xdut.x7.xxa1.xr1_11.rb                 1.07624
+xdut.x7.xxa1.int_12                    1.11126
+xdut.x7.xxa1.xr1_12.rb                 1.10841
+xdut.x7.xxa1.int_13                    1.14344
+xdut.x7.xxa1.xr1_13.rb                 1.14059
+xdut.x7.xxa1.int_14                    1.17561
+xdut.x7.xxa1.xr1_14.rb                 1.17276
+xdut.net6                              1.20779
+xdut.x7.xxa1.xr1_15.rb                 1.20494
+xdut.x8.xxa1.int_0                     1.23996
+xdut.x8.xxa1.xr1_0.rb                  1.23711
+xdut.x8.xxa1.int_1                     1.27214
+xdut.x8.xxa1.xr1_1.rb                  1.26929
+xdut.x8.xxa1.int_2                     1.30431
+xdut.x8.xxa1.xr1_2.rb                  1.30147
+xdut.x8.xxa1.xr1_3.rb                  1.33364
+b.xdut.x3.xota.bout#branch        -0.000222045
+b.xdut.x3.xota.bota#branch        -7.86773e-11
+vclamp#branch                      4.19638e-06
+vdd#branch                        -1.66353e-05
+
+ Reference value :  2.02028e-06 Reference value :  5.85628e-06 Reference value :  9.37728e-06
+No. of Data Rows : 10008
+ptat_40             =  4.196617e-06
+supply_40           =  -1.661864e-05
+volts_40            =  1.800000e+00
+early_40            =  4.196617e-06
+earlys_40           =  -1.661864e-05
+ngspice-43+ done

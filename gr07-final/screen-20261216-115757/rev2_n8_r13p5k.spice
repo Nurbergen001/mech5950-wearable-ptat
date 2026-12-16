@@ -1,0 +1,124 @@
+** sch_path: /work/jnw_gr07_wearable/design/JNW_GR07_SKY130A/temp_to_current_rev2.sch
+.subckt temp_to_current_rev2 VDD I_OUT VSS
+*.ipin VDD
+*.opin I_OUT
+*.ipin VSS
+x VINP VOUT VDD VDD JNWATR_PCH_4C5F0
+x3 VINN VOUT VDD VDD JNWATR_PCH_4C5F0
+XQ1 VSS VSS VINN sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2 VSS VSS V_diode sky130_fd_pr__pnp_05v5_W3p40L3p40 m=8 mult=8
+x5 I_OUT VOUT VDD VDD JNWATR_PCH_4C5F0
+x2 VOUT VSS JNWTR_CAPX1
+XRPTAT1 VINP PTAT_TAP VSS sky130_fd_pr__res_high_po W=0.36 L=6.180 mult=1 m=1
+XRPTAT2 PTAT_TAP V_diode VSS sky130_fd_pr__res_high_po W=0.36 L=6.180 mult=1 m=1
+x1 VDD VINP VINN VOUT VSS amplifier_rev2
+.ends
+
+* expanding   symbol:  JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sym # of pins=4
+** sym_path: /work/jnw_gr07_wearable/design/JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.sch
+.subckt JNWATR_PCH_4C5F0 D G S B
+*.iopin D
+*.iopin G
+*.iopin S
+*.iopin B
+XM1 D G S B sky130_fd_pr__pfet_01v8 L=0.94 W=3.2 nf=2 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_CAPX1.sym # of pins=2
+** sym_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_CAPX1.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_CAPX1.sch
+.subckt JNWTR_CAPX1 A B
+*.iopin A
+*.iopin B
+XC1 B A sky130_fd_pr__cap_mim_m3_1 W=5 L=5 MF=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RPPO16.sym # of pins=3
+** sym_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_RPPO16.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_RPPO16.sch
+.subckt JNWTR_RPPO16 N P B
+*.iopin P
+*.iopin N
+*.iopin B
+XXA1 N P B JNWTR_RES16
+.ends
+
+
+* expanding   symbol:  JNW_GR07_SKY130A/amplifier_rev2.sym # of pins=5
+** sym_path: /work/jnw_gr07_wearable/design/JNW_GR07_SKY130A/amplifier_rev2.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_GR07_SKY130A/amplifier_rev2.sch
+.subckt amplifier_rev2 VDD VINP VINN VOUT VSS
+*.ipin VINP
+*.ipin VINN
+*.ipin VDD
+*.ipin VSS
+*.opin VOUT
+x1<1> OTA_CM_gate OTA_CM_gate VSS VSS JNWATR_NCH_4C5F0
+x1<0> OTA_CM_gate OTA_CM_gate VSS VSS JNWATR_NCH_4C5F0
+x2<1> VOUT OTA_CM_gate VSS VSS JNWATR_NCH_4C5F0
+x2<0> VOUT OTA_CM_gate VSS VSS JNWATR_NCH_4C5F0
+x3<1> OTA_CM_gate VINP OTA_VDD OTA_VDD JNWATR_PCH_4C5F0
+x3<0> OTA_CM_gate VINP OTA_VDD OTA_VDD JNWATR_PCH_4C5F0
+x4<1> VOUT VINN OTA_VDD OTA_VDD JNWATR_PCH_4C5F0
+x4<0> VOUT VINN OTA_VDD OTA_VDD JNWATR_PCH_4C5F0
+x5 OTA_VDD IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<11> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<10> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<9> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<8> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<7> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<6> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<5> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<4> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<3> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<2> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<1> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x6<0> IB_gate IB_gate VDD VDD JNWATR_PCH_4C5F0
+x4 VSS net1 VSS JNWTR_RPPO16
+x1 net1 IB_gate VSS JNWTR_RPPO16
+.ends
+
+
+* expanding   symbol:  JNW_TR_SKY130A/JNWTR_RES16.sym # of pins=3
+** sym_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_RES16.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_TR_SKY130A/JNWTR_RES16.sch
+.subckt JNWTR_RES16 N P B
+*.iopin N
+*.iopin P
+*.iopin B
+XR1_0 INT_0 N B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_1 INT_1 INT_0 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_2 INT_2 INT_1 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_3 INT_3 INT_2 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_4 INT_4 INT_3 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_5 INT_5 INT_4 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_6 INT_6 INT_5 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_7 INT_7 INT_6 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_8 INT_8 INT_7 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_9 INT_9 INT_8 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_10 INT_10 INT_9 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_11 INT_11 INT_10 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_12 INT_12 INT_11 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_13 INT_13 INT_12 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_14 INT_14 INT_13 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+XR1_15 P INT_14 B sky130_fd_pr__res_high_po W=0.36 L=7.36 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  JNW_ATR_SKY130A/JNWATR_NCH_4C5F0.sym # of pins=4
+** sym_path: /work/jnw_gr07_wearable/design/JNW_ATR_SKY130A/JNWATR_NCH_4C5F0.sym
+** sch_path: /work/jnw_gr07_wearable/design/JNW_ATR_SKY130A/JNWATR_NCH_4C5F0.sch
+.subckt JNWATR_NCH_4C5F0 D G S B
+*.iopin D
+*.iopin G
+*.iopin S
+*.iopin B
+XM1 D G S B sky130_fd_pr__nfet_01v8 L=0.94 W=3.2 nf=2 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+.end

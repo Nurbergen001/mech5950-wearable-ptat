@@ -1,0 +1,2 @@
+cat ../tech/magic/drc.tcl|perl -pe 's#{PATH}#../design/JNW_GR07_SKY130A#ig;s#{CELL}#wearable_ptat_core#ig;'> drc/wearable_ptat_core_drc.tcl
+wearable_ptat_core                      	[ [32mDRC OK  [0m ]

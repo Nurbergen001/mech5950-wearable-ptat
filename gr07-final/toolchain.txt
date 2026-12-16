@@ -1,0 +1,540 @@
+/opt/eda/bin/xschem
+/opt/eda/bin/ngspice
+/opt/eda/bin/magic
+/opt/eda/bin/netgen
+XSCHEM V3.4.6
+Copyright (C) 1998-2024 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+******
+** ngspice-43+ : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2024, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Mon Dec  9 12:24:18 UTC 2024
+******
+
+Magic 8.3 revision 505 - Compiled on Mon Dec  9 12:09:47 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Using technology "minimum", version 0.0
+Version 8.3 revision 505.  Compiled on Mon Dec  9 12:09:47 UTC 2024.
+
+Python 3.12.3
+drwxr-xr-x 5 root root 4096 Dec  9  2024 /opt/pdk/share/pdk/sky130A
+/opt/pdk/share/pdk/sky130A
+{
+    "foundry": "SW",
+    "foundry-name": "SkyWater",
+    "node": "sky130A",
+    "feature-size": "130nm",
+    "status": "active",
+    "description": "Skywater 0.13um CMOS, local interconnect + high-resistance poly + 5 metal layer backend stack + MiM caps + redistribution layer 1",
+    "options": [
+        "METAL5",
+        "MIM",
+        "REDISTRIBUTION"
+    ],
+    "stdcells": {
+        "sky130_fd_sc_hd": "4dbe3954e308edb6d65a15d1683ddca6eabdc369",
+        "sky130_fd_sc_hdll": "d48faa83ef2d8573d85384c4eb019ab78295db0b",
+        "sky130_fd_sc_hs": "9a855e97aa75f8a14be7eadc365c28d50045d5fc",
+        "sky130_fd_sc_hvl": "5f544a6d5b9385ac563811e7a455b050eea5fb70",
+        "sky130_fd_sc_lp": "b93a1a75fa1b864872ebb0b078f6a2dd6e318d7c",
+        "sky130_fd_sc_ls": "8e7040bfc58a17386e3d900c0e3b9c9163545c4a",
+        "sky130_fd_sc_ms": "26d0047c0e2dbe28fe4950f171411f6e8b3d0564",
+        "sky130_osu_sc_t12": "unknown",
+        "sky130_osu_sc_t15": "unknown",
+        "sky130_osu_sc_t18": "unknown"
+    },
+    "iocells": {
+        "sky130_fd_io": "d3b662d017ce4fb5d4e3c3922ac81f744111e010"
+    },
+    "primitive": {
+        "sky130_fd_pr": "514d4dc1d67632015e1de2cb7de60e21653cd94c",
+        "sky130_fd_pr_reram": "unknown"
+18:.lib tt
+22:.include "corners/tt.spice"
+24:.include "r+c/res_typical__cap_typical.spice"
+25:.include "r+c/res_typical__cap_typical__lin.spice"
+27:.include "corners/tt/specialized_cells.spice"
+31:.lib sf
+35:.include "corners/sf.spice"
+37:.include "r+c/res_typical__cap_typical.spice"
+38:.include "r+c/res_typical__cap_typical__lin.spice"
+40:.include "corners/sf/specialized_cells.spice"
+44:.lib ff
+48:.include "corners/ff.spice"
+50:.include "r+c/res_typical__cap_typical.spice"
+51:.include "r+c/res_typical__cap_typical__lin.spice"
+53:.include "corners/ff/specialized_cells.spice"
+57:.lib ss
+61:.include "corners/ss.spice"
+63:.include "r+c/res_typical__cap_typical.spice"
+64:.include "r+c/res_typical__cap_typical__lin.spice"
+66:.include "corners/ss/specialized_cells.spice"
+70:.lib fs
+74:.include "corners/fs.spice"
+76:.include "r+c/res_typical__cap_typical.spice"
+77:.include "r+c/res_typical__cap_typical__lin.spice"
+79:.include "corners/fs/specialized_cells.spice"
+83:.lib ll
+87:.include "corners/tt.spice"
+89:.include "r+c/res_low__cap_low.spice"
+90:.include "r+c/res_low__cap_low__lin.spice"
+92:.include "corners/tt/specialized_cells.spice"
+96:.lib hh
+100:.include "corners/tt.spice"
+102:.include "r+c/res_high__cap_high.spice"
+103:.include "r+c/res_high__cap_high__lin.spice"
+105:.include "corners/tt/specialized_cells.spice"
+109:.lib hl
+113:.include "corners/tt.spice"
+115:.include "r+c/res_high__cap_low.spice"
+116:.include "r+c/res_high__cap_low__lin.spice"
+118:.include "corners/tt/specialized_cells.spice"
+122:.lib lh
+126:.include "corners/tt.spice"
+128:.include "r+c/res_low__cap_high.spice"
+129:.include "r+c/res_low__cap_high__lin.spice"
+131:.include "corners/tt/specialized_cells.spice"
+135:.lib tt_mm
+139:.include "corners/tt.spice"
+141:.include "r+c/res_typical__cap_typical.spice"
+142:.include "r+c/res_typical__cap_typical__lin.spice"
+144:.include "corners/tt/specialized_cells.spice"
+148:.lib sf_mm
+152:.include "corners/sf.spice"
+154:.include "r+c/res_typical__cap_typical.spice"
+155:.include "r+c/res_typical__cap_typical__lin.spice"
+157:.include "corners/sf/specialized_cells.spice"
+161:.lib ff_mm
+165:.include "corners/ff.spice"
+167:.include "r+c/res_typical__cap_typical.spice"
+168:.include "r+c/res_typical__cap_typical__lin.spice"
+170:.include "corners/ff/specialized_cells.spice"
+
+
+source $env(PDK_ROOT)/sky130A/libs.tech/xschem/xschemrc
+
+#### Flush any previous definition
+set XSCHEM_LIBRARY_PATH {}
+append XSCHEM_LIBRARY_PATH ${XSCHEM_SHAREDIR}/xschem_library
+append XSCHEM_LIBRARY_PATH :$USER_CONF_DIR/xschem_library
+
+###########################################################################
+#### SET CUSTOM COLORS FOR XSCHEM LIBRARIES MATCHING CERTAIN PATTERNS
+###########################################################################
+#### each line contains a dircolor(pattern) followed by a color
+#### color can be an ordinary name (grey, brown, blue) or a hex code {#77aaff}
+#### hex code must be enclosed in braces
+array unset dircolor
+set dircolor(sky130_fd_pr$) blue
+set dircolor(sky130_tests$) blue
+set dircolor(xschem_sky130$) blue
+set dircolor(xschem_library$) red
+set dircolor(devices$) red
+
+
+###########################################################################
+#### DIRECTORY WHERE SIMULATIONS, NETLIST AND SIMULATOR OUTPUTS ARE PLACED
+###########################################################################
+#### If unset $USER_CONF_DIR/simulations is assumed (normally ~/.xschem/simulations)
+#### if this is set to '1' netlists and simulations will go into a simulation/ folder
+#### inside the directory containing the top level schematic.
+#### if this is set to '2' netlists and simulations will go into a simulation/[schname]/ folder
+#### inside the directory containing the top level schematic.
+#### Default: not set (0).
+#set local_netlist_dir 1
+
+set netlist_dir $env(PWD)/xsch
+
+
+###########################################################################
+#### CHANGE DEFAULT [] WITH SOME OTHER CHARACTERS FOR BUSSED SIGNALS
+#### IN SPICE NETLISTS (EXAMPLE: DATA[7] --> DATA<7>)
+###########################################################################
+#### default: empty (use xschem default, [ ])
+set bus_replacement_char {<>}
+
+###########################################################################
+#### SOME DEFAULT BEHAVIOR
+###########################################################################
+#### Allowed values:  spice, verilog, vhdl, tedax, default: spice
+set netlist_type spice
+
+#### Some netlisting options (these are the defaults)
+set ngspice_netlist 1
+# set verilog_2001 1
+
+###########################################################################
+#### EXPORT FORMAT TRANSLATORS, PNG AND PDF
+###########################################################################
+#### command to translate ps to pdf; (assumes command takes source
+#### and dest file as arguments, example: ps2pdf plot.ps plot.pdf)
+#### default: ps2pdf
+# set to_pdf ps2pdf
+set to_pdf {ps2pdf -dAutoRotatePages=/None}
+
+###########################################################################
+#### KEYBINDINGS
+###########################################################################
+#### General format for specifying a replacement for a keybind
+#### Replace Ctrl-d with Escape (so you wont kill the program)
+# set replace_key(Control-d) Escape
+
+#### swap w and W keybinds; Always specify Shift for capital letters
+# set replace_key(Shift-W) w
+# set replace_key(w) Shift-W
+
+###########################################################################
+#### EDITOR
+###########################################################################
+#### editor must not detach from launching shell (-f mandatory for gvim)
+#### default for linux: gvim -f
+set editor { xterm -geometry 100x40 -e emacs }
+
+
+###########################################################################
+#### XSCHEM TOOLBAR
+###########################################################################
+#### default: not enabled.
+set toolbar_visible 1
+
+
+###########################################################################
+#### TABBED WINDOWS
+###########################################################################
+# default: not enabled. Interface can be changed runtime if only one window
+# or tab is open.
+set tabbed_interface 1
+
+# Set variables after ${PDK_ROOT} is known
+# This overrides some of the variables set above.
+
+set XSCHEM_START_WINDOW ${PDK_ROOT}/${PDK}/libs.tech/xschem/sky130_tests/top.sch
+append XSCHEM_LIBRARY_PATH :${PDK_ROOT}/${PDK}/libs.tech/xschem
+
+#----------------------------------------------------------------------------------------
+# Libraries to include
+#----------------------------------------------------------------------------------------
+#append XSCHEM_LIBRARY_PATH :../tech/external/xschem_sky130/
+
+append XSCHEM_LIBRARY_PATH :../../cpdk/design
+
+
+#set top_subckt 1
+
+#set lvs_netlist 1
+
+###########################################################################
+#### NETLIST AND HIERARCHICAL PRINT EXCLUDE PATTERNS
+###########################################################################
+#### xschem_libs is a list of patterns of cells to exclude from netlisting.
+#### Matching is done as regular expression on full cell path
+#### Example:
+#### set xschem_libs { {/cmoslib/} {/analoglib/.*pass} buffer }
+#### in this case all schematic cells of directory cmoslib and cells containing
+#### /analoglib/...pass and buffer will be excluded from netlisting
+#### default value: empty
+# set xschem_libs {}
+# set noprint_libs {}
+set ngbehavior=hsa
+set ng_nomodcheck
+set skywaterpdk
+option klu
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po_0p35.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model L=@L mult=@mult m=@mult"
+template="name=R1
+L=0.35
+model=res_high_po_0p35
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * 0.35 / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{ (589 + 386 * @L / 0.35) / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po_5p73.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model L=@L mult=@mult m=@mult"
+template="name=R1
+L=5.73
+model=res_high_po_5p73
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * 5.73 / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{(70.11 + 323.29 * @L / 5.73) / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model W=@W L=@L mult=@mult m=@mult"
+template="name=R1
+W=1
+L=1
+model=res_high_po
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * @W / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{ (378.3 + 317.17 * @L ) / @W / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po_0p69.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model L=@L mult=@mult m=@mult"
+template="name=R1
+L=0.69
+model=res_high_po_0p69
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * 0.69 / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{ (390.8 + 339.4 * @L / 0.69) / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po_2p85.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model L=@L mult=@mult m=@mult"
+template="name=R1
+L=2.85
+model=res_high_po_2p85
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * 2.85 / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{ (131 + 323.8* @L / 2.85) / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}
+/opt/pdk/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/res_high_po_1p41.sym
+v {xschem version=3.4.5 file_version=1.2
+* Copyright 2021 Stefan Frederik Schippers
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*     https://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+
+}
+G {}
+K {type=high_precision_poly_resistor
+format="@spiceprefix@name @pinlist sky130_fd_pr__@model L=@L mult=@mult m=@mult"
+template="name=R1
+L=1.41
+model=res_high_po_1p41
+spiceprefix=X
+mult=1"
+}
+V {}
+S {}
+E {}
+L 4 0 20 0 30 {}
+L 4 0 20 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 17.5 {}
+L 4 -7.5 12.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 7.5 {}
+L 4 -7.5 2.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -2.5 {}
+L 4 -7.5 -7.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 7.5 -12.5 {}
+L 4 -7.5 -17.5 0 -20 {}
+L 4 0 -30 0 -20 {}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout propag=1 pinnumber=2}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout propag=0 pinnumber=1}
+B 5 -22.5 -2.5 -17.5 2.5 {name=B dir=inout pinnumber=1}
+T {B} -15 -12.5 0 1 0.15 0.15 {layer=7}
+T {@name} 15 -27.5 0 0 0.2 0.2 {}
+T {@mult * 1.41 / @L} 15 13.75 0 0 0.2 0.2 {layer=13}
+T {@model} 15 -13.75 0 0 0.2 0.2 {}
+T {tcleval(R=[ev \{ (255.8 + 324.4 * @L / 1.41) / @mult \}])} 15 0 0 0 0.2 0.2 {layer=13}

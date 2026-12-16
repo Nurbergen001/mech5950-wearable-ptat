@@ -1,0 +1,4 @@
+xschem -q -x -b -s -n ../design/JNW_GR07_SKY130A/temp_to_current_rev2.sch -l xsch/xsch_temp_to_current_rev2.log
+cp xsch/temp_to_current_rev2.spice xsch/temp_to_current_rev2.spice.bak
+cat xsch/temp_to_current_rev2.spice.bak | perl ../tech/script/fixsubckt > xsch/temp_to_current_rev2.spice
+rm xsch/temp_to_current_rev2.spice.bak

@@ -1,0 +1,13 @@
+/.gr07-venv/
+/cpdk/
+/tech_sky130A/
+/jnw_atr_sky130a/
+/jnw_bias_sky130a/
+/jnw_tr_sky130a/
+/.reference-gr07/
+/jnw_gr07_wearable/**
+!/jnw_gr07_wearable/design/
+!/jnw_gr07_wearable/design/JNW_GR07_SKY130A/
+!/jnw_gr07_wearable/design/JNW_GR07_SKY130A/wearable_ptat_*
+/gr07-final/*-replay/
+__pycache__/

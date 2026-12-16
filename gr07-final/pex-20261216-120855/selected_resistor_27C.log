@@ -1,0 +1,48 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: gr07 two-segment resistor characterization
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Warning: Model issue on line 4842 :
+  .model xr0_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458312000000000e+ ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xr0_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173885000000000e+ ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xr0_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458312000000000e+ ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xr0_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173885000000000e+ ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+r0 = 1.499571079244e+04
+ngspice-43+ done

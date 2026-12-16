@@ -1,0 +1,108 @@
+* NGSPICE file created from wearable_ptat_core.ext - technology: sky130A
+
+* Replacing the lpe port list (../tech/scripts/fixlpe)
+.subckt wearable_ptat_core VDD I_OUT VSS
+*.subckt wearable_ptat_core I_OUT VSS VDD
+X0 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X1 a_796_n1400# a_1012_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X2 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X3 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X4 a_2092_n1400# a_1876_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X5 a_3388_n1400# a_3604_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X6 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X7 ptat_res_pair.P x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X8 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X9 VSS x2.A sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X10 a_2092_2200# a_2308_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X11 a_2092_n1400# a_2308_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X12 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X13 a_1228_2200# a_1012_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X14 a_3388_n1400# a_3172_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X15 ptat_res_pair.N a_3604_n6843# VSS sky130_fd_pr__res_high_po w=0.36 l=6.975
+X16 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X17 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X18 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X19 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X20 a_2524_n1400# a_2740_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X21 x2.A amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X22 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X23 amplifier_rev2_0.x4.P a_580_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X24 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X25 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X26 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X27 VDD x2.A I_OUT VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X28 a_3388_2200# a_3604_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X29 a_1228_n1400# a_1444_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X30 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X31 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X32 a_2524_2200# a_2308_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X33 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S ptat_res_pair.P amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X34 a_796_n1400# a_580_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X35 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X36 a_1228_2200# a_1444_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X37 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X38 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X39 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G ptat_res_pair.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X40 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X41 a_2956_n1400# a_3172_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X42 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X43 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X44 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X45 a_796_2200# a_580_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X46 a_2524_2200# a_2740_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X47 amplifier_rev2_0.x1.P a_3604_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X48 x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X49 x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X50 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G x2.A VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X51 VDD x2.A ptat_res_pair.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X52 a_1660_2200# a_1444_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X53 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X54 amplifier_rev2_0.x4.P a_580_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X55 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X56 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X57 VSS a_3604_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X58 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X59 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X60 a_1660_n1400# a_1876_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X61 a_2956_2200# a_3172_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X62 a_2092_2200# a_1876_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X63 a_2524_n1400# a_2308_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X64 ptat_res_pair.P a_3604_n6843# VSS sky130_fd_pr__res_high_po w=0.36 l=6.975
+X65 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X66 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X67 a_2956_2200# a_2740_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X68 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X69 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X70 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X71 a_1660_2200# a_1876_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X72 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G x2.A VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X73 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X74 a_1228_n1400# a_1012_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X75 I_OUT x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X76 VDD x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X77 a_1660_n1400# a_1444_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X78 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X79 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X80 a_3388_2200# a_3172_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X81 VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X82 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X83 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X84 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G ptat_res_pair.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X85 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X86 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X87 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S ptat_res_pair.P amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X88 a_796_2200# a_1012_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X89 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X90 x2.A amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X91 a_2956_n1400# a_2740_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+.ends
+

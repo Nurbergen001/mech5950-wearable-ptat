@@ -1,0 +1,4 @@
+xschem -q -x -b -s -n ../design/JNW_GR07_SKY130A/wearable_ptat_core.sch -l xsch/xsch_wearable_ptat_core.log
+cp xsch/wearable_ptat_core.spice xsch/wearable_ptat_core.spice.bak
+cat xsch/wearable_ptat_core.spice.bak | perl ../tech/script/fixsubckt > xsch/wearable_ptat_core.spice
+rm xsch/wearable_ptat_core.spice.bak

@@ -1,0 +1,3 @@
+test -d gds || mkdir gds
+echo "load ../design/JNW_GR07_SKY130A/wearable_ptat_core.mag\ncalma write gds/wearable_ptat_core.gds \nquit" > gds/wearable_ptat_core.tcl
+magic -noconsole -dnull gds/wearable_ptat_core.tcl > gds/wearable_ptat_core.log  2>&1

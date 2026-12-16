@@ -1,0 +1,57 @@
+
+Magic 8.3 revision 505 - Compiled on Mon Dec  9 12:09:47 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Load AICEX tech setup...
+DRC style is now "drc(full)"
+Loading "lpe/wearable_ptat_core_lper.tcl" from command line.
+Cell wearable_ptat_core read from path ../design/JNW_GR07_SKY130A
+Processing timestamp mismatches.
+Cell wearable_ptat_res_pair read from path ../design/JNW_GR07_SKY130A
+Scaled magic input cell wearable_ptat_res_pair geometry by factor of 2
+Cell wearable_ptat_res_body read from path ../design/JNW_GR07_SKY130A
+Timestamp mismatches found in these cells: wearable_ptat_res_body, wearable_ptat_res_pair.
+Cell sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/mag
+Cell JNWTR_CAPX1 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_CAPX1 geometry by factor of 2
+Cell JNWATR_PCH_4C5F0 read from path ../design/JNW_GR07_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_4C5F0 geometry by factor of 2
+Cell amplifier_rev2 read from path ../design/JNW_GR07_SKY130A
+Cell JNWATR_NCH_4C5F0 read from path ../design/JNW_GR07_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_4C5F0 geometry by factor of 2
+Cell JNWTR_RPPO16 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RPPO16 geometry by factor of 2
+Cell JNWTR_RES16 read from path ../design/JNW_GR07_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RES16 geometry by factor of 2
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: sky130_fd_pr__rf_pnp_05v5_W3p40L3p40, JNWTR_CAPX1, JNWATR_PCH_4C5F0, JNWATR_NCH_4C5F0, JNWTR_RPPO16, JNWTR_RES16.
+Path "lpe/extr" does not exist;  attempting to create it.
+Extracting wearable_ptat_core_flat into lpe/extr/wearable_ptat_core_flat.ext:
+exttosim finished.
+Port: name = I_OUT exists, forcing drivepoint
+Location is (9256, 6404); drivepoint (9256, 6404)
+Port: name = VSS exists, forcing drivepoint
+Location is (4400, -10799); drivepoint (4400, -10800)
+Port: name = VDD exists, forcing drivepoint
+Location is (2304, 7904); drivepoint (2304, 7904)
+Adding  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter; Tnew = 0.08ns, Told = 0.00ns
+Adding  a_580_280#; Tnew = 0.08ns, Told = 0.00ns
+Adding  amplifier_rev2_0.x4.P; Tnew = 0.08ns, Told = 0.00ns
+Adding  amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G; Tnew = 0.03ns, Told = 0.00ns
+Adding  a_2740_n3320#; Tnew = 0.03ns, Told = 0.00ns
+Adding  ptat_res_pair.P; Tnew = 0.09ns, Told = 0.01ns
+Adding  x2.A; Tnew = 0.19ns, Told = 0.06ns
+Adding  a_3604_n3320#; Tnew = 0.19ns, Told = 0.00ns
+Total Nets: 148
+Nets extracted: 42 (0.283784)
+Nets output: 42 (0.283784)
+exttospice finished.

@@ -1,0 +1,258 @@
+xschem -q -x -b -s --tcl "set lvs_netlist 1; set netlist_dir /work/jnw_gr07_wearable/work/cdl/; set bus_replacement_char {[]};" -n ../design/JNW_GR07_SKY130A/wearable_ptat_core.sch
+test -d lvs || mkdir lvs
+cat ../tech/magic/lvs.tcl|perl -pe 's#{PATH}#../design/JNW_GR07_SKY130A#ig;s#{CELL}#wearable_ptat_core#ig;' > lvs/wearable_ptat_core_spi.tcl
+magic -noconsole -dnull lvs/wearable_ptat_core_spi.tcl > lvs/wearable_ptat_core_spi.log 2>&1
+netgen -batch lvs "lvs/wearable_ptat_core.spi wearable_ptat_core"  "cdl/wearable_ptat_core.spice wearable_ptat_core" /opt/pdk/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl lvs/wearable_ptat_core_lvs.log > lvs/wearable_ptat_core_netgen_lvs.log
+cat lvs/wearable_ptat_core_lvs.log | ../tech/script/checklvs wearable_ptat_core 
+
+Circuit 1 cell sky130_fd_pr__res_high_po and Circuit 2 cell sky130_fd_pr__res_high_po are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__res_high_po       |Circuit 2: sky130_fd_pr__res_high_po       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__res_high_po and sky130_fd_pr__res_high_po are equivalent.
+
+Class JNWTR_RES16 (0):  Merged 15 series devices.
+Class JNWTR_RES16 (1):  Merged 15 series devices.
+Subcircuit summary:
+Circuit 1: JNWTR_RES16                     |Circuit 2: JNWTR_RES16                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__res_high_po (16->1)          |sky130_fd_pr__res_high_po (16->1)          
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: JNWTR_RES16                     |Circuit 2: JNWTR_RES16                     
+-------------------------------------------|-------------------------------------------
+0                                          |B **Mismatch**                             
+P                                          |P                                          
+N                                          |N                                          
+---------------------------------------------------------------------------------------
+Cell pin lists for JNWTR_RES16 and JNWTR_RES16 altered to match.
+Device classes JNWTR_RES16 and JNWTR_RES16 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 and Circuit 2 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pnp_05v5_W3p40L3p40 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pnp_05v5_W3p40L3p40 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pnp_05v5_W3p40L3p |Circuit 2: sky130_fd_pr__pnp_05v5_W3p40L3p 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pnp_05v5_W3p40L3p40 and sky130_fd_pr__pnp_05v5_W3p40L3p40 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: JNWTR_RPPO16                    |Circuit 2: JNWTR_RPPO16                    
+-------------------------------------------|-------------------------------------------
+JNWTR_RES16 (1)                            |JNWTR_RES16 (1)                            
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: JNWTR_RPPO16                    |Circuit 2: JNWTR_RPPO16                    
+-------------------------------------------|-------------------------------------------
+N                                          |N                                          
+P                                          |P                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes JNWTR_RPPO16 and JNWTR_RPPO16 are equivalent.
+
+Class JNWATR_PCH_4C5F0 (0):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: JNWATR_PCH_4C5F0                |Circuit 2: JNWATR_PCH_4C5F0                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (2->1)             |sky130_fd_pr__pfet_01v8 (1)                
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: JNWATR_PCH_4C5F0                |Circuit 2: JNWATR_PCH_4C5F0                
+-------------------------------------------|-------------------------------------------
+G                                          |G                                          
+D                                          |D                                          
+S                                          |S                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes JNWATR_PCH_4C5F0 and JNWATR_PCH_4C5F0 are equivalent.
+
+Cell JNWATR_NCH_4C5F0 (0) disconnected node: a_1056_n40#
+Class JNWATR_NCH_4C5F0 (0):  Merged 1 parallel devices.
+Cell JNWATR_NCH_4C5F0 (0) disconnected node: a_1056_n40#
+Subcircuit summary:
+Circuit 1: JNWATR_NCH_4C5F0                |Circuit 2: JNWATR_NCH_4C5F0                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (2->1)             |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: JNWATR_NCH_4C5F0                |Circuit 2: JNWATR_NCH_4C5F0                
+-------------------------------------------|-------------------------------------------
+G                                          |G                                          
+S                                          |S                                          
+D                                          |D                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes JNWATR_NCH_4C5F0 and JNWATR_NCH_4C5F0 are equivalent.
+  Flattening non-matched subcircuits JNWATR_NCH_4C5F0 JNWATR_NCH_4C5F0
+
+Subcircuit summary:
+Circuit 1: JNWTR_CAPX1                     |Circuit 2: JNWTR_CAPX1                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (1)             |sky130_fd_pr__cap_mim_m3_1 (1)             
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: JNWTR_CAPX1                     |Circuit 2: JNWTR_CAPX1                     
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes JNWTR_CAPX1 and JNWTR_CAPX1 are equivalent.
+
+Class amplifier_rev2 (0):  Merged 2 parallel devices.
+Class amplifier_rev2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: amplifier_rev2                  |Circuit 2: amplifier_rev2                  
+-------------------------------------------|-------------------------------------------
+JNWTR_RPPO16 (2)                           |JNWTR_RPPO16 (2)                           
+JNWATR_PCH_4C5F0 (17)                      |JNWATR_PCH_4C5F0 (17)                      
+sky130_fd_pr__nfet_01v8 (4->2)             |sky130_fd_pr__nfet_01v8 (4->2)             
+Number of devices: 21                      |Number of devices: 21                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match with 3 symmetries.
+
+Subcircuit pins:
+Circuit 1: amplifier_rev2                  |Circuit 2: amplifier_rev2                  
+-------------------------------------------|-------------------------------------------
+JNWATR_NCH_4C5F0_3/G                       |(no pin, node is OTA_CM_gate               
+VOUT                                       |VOUT                                       
+VSS                                        |VSS                                        
+VINP                                       |VINP                                       
+VINN                                       |VINN                                       
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for amplifier_rev2 and amplifier_rev2 altered to match.
+Device classes amplifier_rev2 and amplifier_rev2 are equivalent.
+  Flattening non-matched subcircuits amplifier_rev2 amplifier_rev2
+Flattening unmatched subcell sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 in circuit wearable_ptat_core (0)(9 instances)
+Flattening unmatched subcell wearable_ptat_res_pair in circuit wearable_ptat_core (0)(1 instance)
+Flattening unmatched subcell wearable_ptat_res_body in circuit wearable_ptat_core (0)(1 instance)
+
+Class wearable_ptat_core (0):  Merged 7 parallel devices.
+Class wearable_ptat_core (0):  Merged 1 series devices.
+Class wearable_ptat_core (1):  Merged 1 series devices.
+Subcircuit summary:
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pnp_05v5_W3p40L3p40 (9->2)   |sky130_fd_pr__pnp_05v5_W3p40L3p40 (9->2)   
+JNWATR_PCH_4C5F0 (20)                      |JNWATR_PCH_4C5F0 (20)                      
+JNWTR_CAPX1 (1)                            |JNWTR_CAPX1 (1)                            
+JNWTR_RPPO16 (2)                           |JNWTR_RPPO16 (2)                           
+sky130_fd_pr__nfet_01v8 (4->2)             |sky130_fd_pr__nfet_01v8 (4->2)             
+sky130_fd_pr__res_high_po (2->1)           |sky130_fd_pr__res_high_po (2->1)           
+Number of devices: 28                      |Number of devices: 28                      
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match with 3 symmetries.
+
+Subcircuit pins:
+Circuit 1: wearable_ptat_core              |Circuit 2: wearable_ptat_core              
+-------------------------------------------|-------------------------------------------
+I_OUT                                      |I_OUT                                      
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes wearable_ptat_core and wearable_ptat_core are equivalent.
+
+Final result: Circuits match uniquely.
+.
+
+##################################
+#                _   _           #
+#                $   $           #
+#   CORRECT        |             #
+#                \___/           #
+#                                #
+##################################

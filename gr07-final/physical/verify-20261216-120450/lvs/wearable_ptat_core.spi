@@ -1,0 +1,99 @@
+* NGSPICE file created from wearable_ptat_core.ext - technology: sky130A
+
+.subckt sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 Emitter Collector Base m=1
+X0 Collector Base Emitter sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+.ends
+
+.subckt JNWATR_PCH_4C5F0 D G S B
+X0 S G D B sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X1 D G S B sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+.ends
+
+.subckt JNWTR_CAPX1 A B
+X0 B A sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+.ends
+
+.subckt JNWTR_RES16 N P 0
+X0 a_2556_1800# a_2340_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X1 a_1260_1800# a_1476_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X2 a_396_1800# a_612_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X3 a_2556_1800# a_2772_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X4 a_1692_1800# a_1476_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X5 a_828_1800# a_612_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X6 a_2988_1800# a_2772_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X7 N a_180_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X8 a_2988_1800# a_3204_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X9 a_2124_1800# a_1908_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X10 a_828_1800# a_1044_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X11 a_1692_1800# a_1908_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X12 a_396_1800# a_180_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X13 P a_3204_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X14 a_2124_1800# a_2340_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+X15 a_1260_1800# a_1044_n120# 0 sky130_fd_pr__res_high_po w=0.36 l=7.36
+.ends
+
+.subckt JNWTR_RPPO16 P N B
+XXA1 N P B JNWTR_RES16
+.ends
+
+.subckt JNWATR_NCH_4C5F0 D G S B a_1056_n40#
+X0 D G S B sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X1 S G D B sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+.ends
+
+.subckt amplifier_rev2 VOUT VINN VINP JNWATR_NCH_4C5F0_3/G VSS VDD
+Xx1 x5/G x4/P VSS JNWTR_RPPO16
+Xx4 x4/P VSS VSS JNWTR_RPPO16
+Xx5 x5/D x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_NCH_4C5F0_0 VOUT JNWATR_NCH_4C5F0_3/G VSS VSS JNWATR_NCH_4C5F0_0/a_1056_n40#
++ JNWATR_NCH_4C5F0
+XJNWATR_NCH_4C5F0_1 JNWATR_NCH_4C5F0_3/G JNWATR_NCH_4C5F0_3/G VSS VSS VSS JNWATR_NCH_4C5F0
+XJNWATR_NCH_4C5F0_2 JNWATR_NCH_4C5F0_3/G JNWATR_NCH_4C5F0_3/G VSS VSS VSS JNWATR_NCH_4C5F0
+XJNWATR_NCH_4C5F0_3 VOUT JNWATR_NCH_4C5F0_3/G VSS VSS JNWATR_NCH_4C5F0_3/a_1056_n40#
++ JNWATR_NCH_4C5F0
+XJNWATR_PCH_4C5F0_10 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_0 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_11 VOUT VINN x5/D x5/D JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_1 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_12 JNWATR_NCH_4C5F0_3/G VINP x5/D x5/D JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_13 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_2 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_3 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_14 JNWATR_NCH_4C5F0_3/G VINP x5/D x5/D JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_4 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_15 VOUT VINN x5/D x5/D JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_5 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_6 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_7 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_9 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+XJNWATR_PCH_4C5F0_8 x5/G x5/G VDD VDD JNWATR_PCH_4C5F0
+.ends
+
+.subckt wearable_ptat_res_body N P 0
+X0 N a_180_n43# 0 sky130_fd_pr__res_high_po w=0.36 l=6.975
+X1 P a_180_n43# 0 sky130_fd_pr__res_high_po w=0.36 l=6.975
+.ends
+
+.subckt wearable_ptat_res_pair P N B
+XXA1 N P B wearable_ptat_res_body
+.ends
+
+.subckt wearable_ptat_core I_OUT VSS VDD
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xx3 x3/D x/G VDD VDD JNWATR_PCH_4C5F0
+Xx2 x/G VSS JNWTR_CAPX1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7 x3/D VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xamplifier_rev2_0 x/G x3/D x/D amplifier_rev2_0/JNWATR_NCH_4C5F0_3/G VSS VDD amplifier_rev2
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xx5 I_OUT x/G VDD VDD JNWATR_PCH_4C5F0
+Xx x/D x/G VDD VDD JNWATR_PCH_4C5F0
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xptat_res_pair x/D ptat_res_pair/N VSS wearable_ptat_res_pair
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3 ptat_res_pair/N VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+.ends
+

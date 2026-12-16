@@ -1,0 +1,4330 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: wearable ptat rev2_original
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x4.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x4.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x6.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x6.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4583 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1738 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x7.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3.458 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x7.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3.173 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x4.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x4.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_0:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_0:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_1:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_1:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_2:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_2:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_3:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_3:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_4:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_4:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_5:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_5:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_6:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_6:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_7:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_7:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_8:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_8:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_9:rhead_model r sw_et=0 isnoisy=0 rsh=    3.4 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_9:rbody_model r sw_et=0 isnoisy=0 rsh=    3.1 ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_10:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_10:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_11:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_11:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_12:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_12:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_13:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_13:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_14:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_14:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Warning: Model issue on line 4842 :
+  .model xdut.x1.x1.xxa1.xr1_15:rhead_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+
+Warning: Model issue on line 4843 :
+  .model xdut.x1.x1.xxa1.xr1_15:rbody_model r sw_et=0 isnoisy=0 rsh=    3. ...
+unrecognized parameter (sw_et) - ignored
+unrecognized parameter (isnoisy) - ignored
+unrecognized parameter (p2) - ignored
+unrecognized parameter (q2) - ignored
+unrecognized parameter (p3) - ignored
+unrecognized parameter (q3) - ignored
+
+Note: Transient op started
+Note: Transient op finished successfully
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.621637
+xdut.vout                             0.889254
+xdut.vinn                             0.628838
+xdut.v_diode                          0.575145
+xdut.x2.xc1.a                          0.88924
+xdut.x2.xc1.b1                        0.889248
+xdut.x4.xxa1.int_0                    0.607016
+xdut.x4.xxa1.xr1_0.rb                 0.606929
+xdut.net1                             0.606044
+xdut.x4.xxa1.int_1                    0.607988
+xdut.x4.xxa1.xr1_1.rb                 0.607901
+xdut.x4.xxa1.int_2                    0.608962
+xdut.x4.xxa1.xr1_2.rb                 0.608875
+xdut.x4.xxa1.int_3                    0.609936
+xdut.x4.xxa1.xr1_3.rb                 0.609849
+xdut.x4.xxa1.int_4                    0.610912
+xdut.x4.xxa1.xr1_4.rb                 0.610824
+xdut.x4.xxa1.int_5                    0.611888
+xdut.x4.xxa1.xr1_5.rb                 0.611801
+xdut.x4.xxa1.int_6                    0.612866
+xdut.x4.xxa1.xr1_6.rb                 0.612778
+xdut.x4.xxa1.int_7                    0.613844
+xdut.x4.xxa1.xr1_7.rb                 0.613757
+xdut.x4.xxa1.int_8                    0.614824
+xdut.x4.xxa1.xr1_8.rb                 0.614736
+xdut.x4.xxa1.int_9                    0.615805
+xdut.x4.xxa1.xr1_9.rb                 0.615717
+xdut.x4.xxa1.int_10                   0.616787
+xdut.x4.xxa1.xr1_10.rb                0.616699
+xdut.x4.xxa1.int_11                   0.617771
+xdut.x4.xxa1.xr1_11.rb                0.617683
+xdut.x4.xxa1.int_12                   0.618756
+xdut.x4.xxa1.xr1_12.rb                0.618667
+xdut.x4.xxa1.int_13                   0.619742
+xdut.x4.xxa1.xr1_13.rb                0.619654
+xdut.x4.xxa1.int_14                    0.62073
+xdut.x4.xxa1.xr1_14.rb                0.620641
+xdut.x4.xxa1.xr1_15.rb                0.621556
+xdut.x6.xxa1.int_0                    0.591534
+xdut.x6.xxa1.xr1_0.rb                 0.591448
+xdut.net2                              0.59057
+xdut.x6.xxa1.int_1                    0.592499
+xdut.x6.xxa1.xr1_1.rb                 0.592413
+xdut.x6.xxa1.int_2                    0.593464
+xdut.x6.xxa1.xr1_2.rb                 0.593377
+xdut.x6.xxa1.int_3                    0.594429
+xdut.x6.xxa1.xr1_3.rb                 0.594342
+xdut.x6.xxa1.int_4                    0.595394
+xdut.x6.xxa1.xr1_4.rb                 0.595308
+xdut.x6.xxa1.int_5                     0.59636
+xdut.x6.xxa1.xr1_5.rb                 0.596273
+xdut.x6.xxa1.int_6                    0.597326
+xdut.x6.xxa1.xr1_6.rb                 0.597239
+xdut.x6.xxa1.int_7                    0.598292
+xdut.x6.xxa1.xr1_7.rb                 0.598206
+xdut.x6.xxa1.int_8                    0.599259
+xdut.x6.xxa1.xr1_8.rb                 0.599173
+xdut.x6.xxa1.int_9                    0.600227
+xdut.x6.xxa1.xr1_9.rb                  0.60014
+xdut.x6.xxa1.int_10                   0.601195
+xdut.x6.xxa1.xr1_10.rb                0.601108
+xdut.x6.xxa1.int_11                   0.602163
+xdut.x6.xxa1.xr1_11.rb                0.602076
+xdut.x6.xxa1.int_12                   0.603132
+xdut.x6.xxa1.xr1_12.rb                0.603046
+xdut.x6.xxa1.int_13                   0.604102
+xdut.x6.xxa1.xr1_13.rb                0.604015
+xdut.x6.xxa1.int_14                   0.605073
+xdut.x6.xxa1.xr1_14.rb                0.604986
+xdut.x6.xxa1.xr1_15.rb                0.605957
+xdut.x7.xxa1.int_0                     0.57611
+xdut.x7.xxa1.xr1_0.rb                 0.576024
+xdut.x7.xxa1.int_1                    0.577075
+xdut.x7.xxa1.xr1_1.rb                 0.576988
+xdut.x7.xxa1.int_2                    0.578039
+xdut.x7.xxa1.xr1_2.rb                 0.577953
+xdut.x7.xxa1.int_3                    0.579003
+xdut.x7.xxa1.xr1_3.rb                 0.578917
+xdut.x7.xxa1.int_4                    0.579968
+xdut.x7.xxa1.xr1_4.rb                 0.579881
+xdut.x7.xxa1.int_5                    0.580932
+xdut.x7.xxa1.xr1_5.rb                 0.580845
+xdut.x7.xxa1.int_6                    0.581895
+xdut.x7.xxa1.xr1_6.rb                 0.581809
+xdut.x7.xxa1.int_7                    0.582859
+xdut.x7.xxa1.xr1_7.rb                 0.582773
+xdut.x7.xxa1.int_8                    0.583823
+xdut.x7.xxa1.xr1_8.rb                 0.583737
+xdut.x7.xxa1.int_9                    0.584787
+xdut.x7.xxa1.xr1_9.rb                   0.5847
+xdut.x7.xxa1.int_10                    0.58575
+xdut.x7.xxa1.xr1_10.rb                0.585664
+xdut.x7.xxa1.int_11                   0.586714
+xdut.x7.xxa1.xr1_11.rb                0.586628
+xdut.x7.xxa1.int_12                   0.587678
+xdut.x7.xxa1.xr1_12.rb                0.587592
+xdut.x7.xxa1.int_13                   0.588642
+xdut.x7.xxa1.xr1_13.rb                0.588556
+xdut.x7.xxa1.int_14                   0.589606
+xdut.x7.xxa1.xr1_14.rb                 0.58952
+xdut.x7.xxa1.xr1_15.rb                0.590484
+xdut.x1.ota_cm_gate                   0.482817
+xdut.x1.ota_vdd                         1.5006
+xdut.x1.ib_gate                       0.843837
+xdut.x1.x4.xxa1.int_0                0.0263701
+xdut.x1.x4.xxa1.xr1_0.rb             0.0240071
+xdut.x1.x4.xxa1.int_1                0.0527401
+xdut.x1.x4.xxa1.xr1_1.rb             0.0503772
+xdut.x1.x4.xxa1.int_2                0.0791102
+xdut.x1.x4.xxa1.xr1_2.rb             0.0767473
+xdut.x1.x4.xxa1.int_3                  0.10548
+xdut.x1.x4.xxa1.xr1_3.rb              0.103117
+xdut.x1.x4.xxa1.int_4                  0.13185
+xdut.x1.x4.xxa1.xr1_4.rb              0.129487
+xdut.x1.x4.xxa1.int_5                  0.15822
+xdut.x1.x4.xxa1.xr1_5.rb              0.155857
+xdut.x1.x4.xxa1.int_6                 0.184591
+xdut.x1.x4.xxa1.xr1_6.rb              0.182228
+xdut.x1.x4.xxa1.int_7                 0.210961
+xdut.x1.x4.xxa1.xr1_7.rb              0.208598
+xdut.x1.x4.xxa1.int_8                 0.237331
+xdut.x1.x4.xxa1.xr1_8.rb              0.234968
+xdut.x1.x4.xxa1.int_9                 0.263701
+xdut.x1.x4.xxa1.xr1_9.rb              0.261338
+xdut.x1.x4.xxa1.int_10                0.290071
+xdut.x1.x4.xxa1.xr1_10.rb             0.287708
+xdut.x1.x4.xxa1.int_11                0.316441
+xdut.x1.x4.xxa1.xr1_11.rb             0.314078
+xdut.x1.x4.xxa1.int_12                0.342811
+xdut.x1.x4.xxa1.xr1_12.rb             0.340448
+xdut.x1.x4.xxa1.int_13                0.369181
+xdut.x1.x4.xxa1.xr1_13.rb             0.366818
+xdut.x1.x4.xxa1.int_14                0.395551
+xdut.x1.x4.xxa1.xr1_14.rb             0.393188
+xdut.x1.net1                          0.421921
+xdut.x1.x4.xxa1.xr1_15.rb             0.419558
+xdut.x1.x1.xxa1.int_0                 0.448291
+xdut.x1.x1.xxa1.xr1_0.rb              0.445928
+xdut.x1.x1.xxa1.int_1                 0.474661
+xdut.x1.x1.xxa1.xr1_1.rb              0.472298
+xdut.x1.x1.xxa1.int_2                 0.501031
+xdut.x1.x1.xxa1.xr1_2.rb              0.498668
+xdut.x1.x1.xxa1.int_3                 0.527401
+xdut.x1.x1.xxa1.xr1_3.rb              0.525039
+xdut.x1.x1.xxa1.int_4                 0.553772
+xdut.x1.x1.xxa1.xr1_4.rb              0.551409
+xdut.x1.x1.xxa1.int_5                 0.580142
+xdut.x1.x1.xxa1.xr1_5.rb              0.577779
+xdut.x1.x1.xxa1.int_6                 0.606512
+xdut.x1.x1.xxa1.xr1_6.rb              0.604149
+xdut.x1.x1.xxa1.int_7                 0.632882
+xdut.x1.x1.xxa1.xr1_7.rb              0.630519
+xdut.x1.x1.xxa1.int_8                 0.659252
+xdut.x1.x1.xxa1.xr1_8.rb              0.656889
+xdut.x1.x1.xxa1.int_9                 0.685622
+xdut.x1.x1.xxa1.xr1_9.rb              0.683259
+xdut.x1.x1.xxa1.int_10                0.711992
+xdut.x1.x1.xxa1.xr1_10.rb             0.709629
+xdut.x1.x1.xxa1.int_11                0.738362
+xdut.x1.x1.xxa1.xr1_11.rb             0.735999
+xdut.x1.x1.xxa1.int_12                0.764732
+xdut.x1.x1.xxa1.xr1_12.rb             0.762369
+xdut.x1.x1.xxa1.int_13                0.791102
+xdut.x1.x1.xxa1.xr1_13.rb             0.788739
+xdut.x1.x1.xxa1.int_14                0.817472
+xdut.x1.x1.xxa1.xr1_14.rb             0.815109
+xdut.x1.x1.xxa1.xr1_15.rb             0.841474
+vclamp#branch                     -2.33655e-05
+vdd#branch                        -0.000132252
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_25             =  1.574772e-07
+supply_25           =  -4.099231e-06
+volts_25            =  1.800000e+00
+early_25            =  1.574769e-07
+earlys_25           =  -4.099232e-06
+Doing analysis at TEMP = 26.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.620037
+xdut.vout                             0.890156
+xdut.vinn                             0.627259
+xdut.v_diode                          0.572925
+xdut.x2.xc1.a                         0.890142
+xdut.x2.xc1.b1                        0.890149
+xdut.x4.xxa1.int_0                    0.605176
+xdut.x4.xxa1.xr1_0.rb                 0.605088
+xdut.net1                              0.60419
+xdut.x4.xxa1.int_1                    0.606163
+xdut.x4.xxa1.xr1_1.rb                 0.606075
+xdut.x4.xxa1.int_2                    0.607152
+xdut.x4.xxa1.xr1_2.rb                 0.607063
+xdut.x4.xxa1.int_3                    0.608141
+xdut.x4.xxa1.xr1_3.rb                 0.608052
+xdut.x4.xxa1.int_4                    0.609131
+xdut.x4.xxa1.xr1_4.rb                 0.609043
+xdut.x4.xxa1.int_5                    0.610123
+xdut.x4.xxa1.xr1_5.rb                 0.610034
+xdut.x4.xxa1.int_6                    0.611116
+xdut.x4.xxa1.xr1_6.rb                 0.611027
+xdut.x4.xxa1.int_7                     0.61211
+xdut.x4.xxa1.xr1_7.rb                 0.612021
+xdut.x4.xxa1.int_8                    0.613106
+xdut.x4.xxa1.xr1_8.rb                 0.613017
+xdut.x4.xxa1.int_9                    0.614103
+xdut.x4.xxa1.xr1_9.rb                 0.614014
+xdut.x4.xxa1.int_10                   0.615101
+xdut.x4.xxa1.xr1_10.rb                0.615012
+xdut.x4.xxa1.int_11                   0.616101
+xdut.x4.xxa1.xr1_11.rb                0.616012
+xdut.x4.xxa1.int_12                   0.617103
+xdut.x4.xxa1.xr1_12.rb                0.617013
+xdut.x4.xxa1.int_13                   0.618106
+xdut.x4.xxa1.xr1_13.rb                0.618017
+xdut.x4.xxa1.int_14                   0.619112
+xdut.x4.xxa1.xr1_14.rb                0.619022
+xdut.x4.xxa1.xr1_15.rb                0.619954
+xdut.x6.xxa1.int_0                     0.58949
+xdut.x6.xxa1.xr1_0.rb                 0.589403
+xdut.net2                             0.588514
+xdut.x6.xxa1.int_1                    0.590466
+xdut.x6.xxa1.xr1_1.rb                 0.590379
+xdut.x6.xxa1.int_2                    0.591442
+xdut.x6.xxa1.xr1_2.rb                 0.591355
+xdut.x6.xxa1.int_3                    0.592419
+xdut.x6.xxa1.xr1_3.rb                 0.592332
+xdut.x6.xxa1.int_4                    0.593397
+xdut.x6.xxa1.xr1_4.rb                 0.593309
+xdut.x6.xxa1.int_5                    0.594375
+xdut.x6.xxa1.xr1_5.rb                 0.594287
+xdut.x6.xxa1.int_6                    0.595353
+xdut.x6.xxa1.xr1_6.rb                 0.595266
+xdut.x6.xxa1.int_7                    0.596332
+xdut.x6.xxa1.xr1_7.rb                 0.596244
+xdut.x6.xxa1.int_8                    0.597312
+xdut.x6.xxa1.xr1_8.rb                 0.597224
+xdut.x6.xxa1.int_9                    0.598292
+xdut.x6.xxa1.xr1_9.rb                 0.598204
+xdut.x6.xxa1.int_10                   0.599273
+xdut.x6.xxa1.xr1_10.rb                0.599185
+xdut.x6.xxa1.int_11                   0.600255
+xdut.x6.xxa1.xr1_11.rb                0.600167
+xdut.x6.xxa1.int_12                   0.601237
+xdut.x6.xxa1.xr1_12.rb                0.601149
+xdut.x6.xxa1.int_13                   0.602221
+xdut.x6.xxa1.xr1_13.rb                0.602133
+xdut.x6.xxa1.int_14                   0.603205
+xdut.x6.xxa1.xr1_14.rb                0.603117
+xdut.x6.xxa1.xr1_15.rb                0.604102
+xdut.x7.xxa1.int_0                    0.573899
+xdut.x7.xxa1.xr1_0.rb                 0.573812
+xdut.x7.xxa1.int_1                    0.574873
+xdut.x7.xxa1.xr1_1.rb                 0.574786
+xdut.x7.xxa1.int_2                    0.575847
+xdut.x7.xxa1.xr1_2.rb                  0.57576
+xdut.x7.xxa1.int_3                    0.576821
+xdut.x7.xxa1.xr1_3.rb                 0.576734
+xdut.x7.xxa1.int_4                    0.577795
+xdut.x7.xxa1.xr1_4.rb                 0.577708
+xdut.x7.xxa1.int_5                    0.578769
+xdut.x7.xxa1.xr1_5.rb                 0.578682
+xdut.x7.xxa1.int_6                    0.579743
+xdut.x7.xxa1.xr1_6.rb                 0.579656
+xdut.x7.xxa1.int_7                    0.580717
+xdut.x7.xxa1.xr1_7.rb                  0.58063
+xdut.x7.xxa1.int_8                    0.581691
+xdut.x7.xxa1.xr1_8.rb                 0.581604
+xdut.x7.xxa1.int_9                    0.582665
+xdut.x7.xxa1.xr1_9.rb                 0.582578
+xdut.x7.xxa1.int_10                    0.58364
+xdut.x7.xxa1.xr1_10.rb                0.583552
+xdut.x7.xxa1.int_11                   0.584614
+xdut.x7.xxa1.xr1_11.rb                0.584527
+xdut.x7.xxa1.int_12                   0.585589
+xdut.x7.xxa1.xr1_12.rb                0.585502
+xdut.x7.xxa1.int_13                   0.586564
+xdut.x7.xxa1.xr1_13.rb                0.586476
+xdut.x7.xxa1.int_14                   0.587539
+xdut.x7.xxa1.xr1_14.rb                0.587451
+xdut.x7.xxa1.xr1_15.rb                0.588427
+xdut.x1.ota_cm_gate                   0.482053
+xdut.x1.ota_vdd                        1.49706
+xdut.x1.ib_gate                       0.845562
+xdut.x1.x4.xxa1.int_0                 0.026424
+xdut.x1.x4.xxa1.xr1_0.rb             0.0240584
+xdut.x1.x4.xxa1.int_1                0.0528479
+xdut.x1.x4.xxa1.xr1_1.rb             0.0504824
+xdut.x1.x4.xxa1.int_2                0.0792719
+xdut.x1.x4.xxa1.xr1_2.rb             0.0769064
+xdut.x1.x4.xxa1.int_3                 0.105696
+xdut.x1.x4.xxa1.xr1_3.rb               0.10333
+xdut.x1.x4.xxa1.int_4                  0.13212
+xdut.x1.x4.xxa1.xr1_4.rb              0.129754
+xdut.x1.x4.xxa1.int_5                 0.158544
+xdut.x1.x4.xxa1.xr1_5.rb              0.156178
+xdut.x1.x4.xxa1.int_6                 0.184968
+xdut.x1.x4.xxa1.xr1_6.rb              0.182602
+xdut.x1.x4.xxa1.int_7                 0.211392
+xdut.x1.x4.xxa1.xr1_7.rb              0.209026
+xdut.x1.x4.xxa1.int_8                 0.237816
+xdut.x1.x4.xxa1.xr1_8.rb               0.23545
+xdut.x1.x4.xxa1.int_9                  0.26424
+xdut.x1.x4.xxa1.xr1_9.rb              0.261874
+xdut.x1.x4.xxa1.int_10                0.290664
+xdut.x1.x4.xxa1.xr1_10.rb             0.288298
+xdut.x1.x4.xxa1.int_11                0.317088
+xdut.x1.x4.xxa1.xr1_11.rb             0.314722
+xdut.x1.x4.xxa1.int_12                0.343512
+xdut.x1.x4.xxa1.xr1_12.rb             0.341146
+xdut.x1.x4.xxa1.int_13                0.369936
+xdut.x1.x4.xxa1.xr1_13.rb              0.36757
+xdut.x1.x4.xxa1.int_14                 0.39636
+xdut.x1.x4.xxa1.xr1_14.rb             0.393994
+xdut.x1.net1                          0.422784
+xdut.x1.x4.xxa1.xr1_15.rb             0.420418
+xdut.x1.x1.xxa1.int_0                 0.449207
+xdut.x1.x1.xxa1.xr1_0.rb              0.446842
+xdut.x1.x1.xxa1.int_1                 0.475631
+xdut.x1.x1.xxa1.xr1_1.rb              0.473266
+xdut.x1.x1.xxa1.int_2                 0.502055
+xdut.x1.x1.xxa1.xr1_2.rb               0.49969
+xdut.x1.x1.xxa1.int_3                 0.528479
+xdut.x1.x1.xxa1.xr1_3.rb              0.526114
+xdut.x1.x1.xxa1.int_4                 0.554903
+xdut.x1.x1.xxa1.xr1_4.rb              0.552538
+xdut.x1.x1.xxa1.int_5                 0.581327
+xdut.x1.x1.xxa1.xr1_5.rb              0.578962
+xdut.x1.x1.xxa1.int_6                 0.607751
+xdut.x1.x1.xxa1.xr1_6.rb              0.605386
+xdut.x1.x1.xxa1.int_7                 0.634175
+xdut.x1.x1.xxa1.xr1_7.rb               0.63181
+xdut.x1.x1.xxa1.int_8                 0.660599
+xdut.x1.x1.xxa1.xr1_8.rb              0.658234
+xdut.x1.x1.xxa1.int_9                 0.687023
+xdut.x1.x1.xxa1.xr1_9.rb              0.684658
+xdut.x1.x1.xxa1.int_10                0.713447
+xdut.x1.x1.xxa1.xr1_10.rb             0.711082
+xdut.x1.x1.xxa1.int_11                0.739871
+xdut.x1.x1.xxa1.xr1_11.rb             0.737506
+xdut.x1.x1.xxa1.int_12                0.766295
+xdut.x1.x1.xxa1.xr1_12.rb              0.76393
+xdut.x1.x1.xxa1.int_13                0.792719
+xdut.x1.x1.xxa1.xr1_13.rb             0.790354
+xdut.x1.x1.xxa1.int_14                0.819143
+xdut.x1.x1.xxa1.xr1_14.rb             0.816778
+xdut.x1.x1.xxa1.xr1_15.rb             0.843197
+vclamp#branch                     -2.34211e-05
+vdd#branch                        -0.000132489
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_26             =  1.579851e-07
+supply_26           =  -4.106807e-06
+volts_26            =  1.800000e+00
+early_26            =  1.579848e-07
+earlys_26           =  -4.106808e-06
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.618481
+xdut.vout                             0.891057
+xdut.vinn                              0.62568
+xdut.v_diode                          0.570724
+xdut.x2.xc1.a                         0.891042
+xdut.x2.xc1.b1                         0.89105
+xdut.x4.xxa1.int_0                    0.603375
+xdut.x4.xxa1.xr1_0.rb                 0.603286
+xdut.net1                             0.602375
+xdut.x4.xxa1.int_1                    0.604377
+xdut.x4.xxa1.xr1_1.rb                 0.604288
+xdut.x4.xxa1.int_2                    0.605381
+xdut.x4.xxa1.xr1_2.rb                 0.605291
+xdut.x4.xxa1.int_3                    0.606385
+xdut.x4.xxa1.xr1_3.rb                 0.606295
+xdut.x4.xxa1.int_4                    0.607391
+xdut.x4.xxa1.xr1_4.rb                 0.607301
+xdut.x4.xxa1.int_5                    0.608399
+xdut.x4.xxa1.xr1_5.rb                 0.608308
+xdut.x4.xxa1.int_6                    0.609407
+xdut.x4.xxa1.xr1_6.rb                 0.609317
+xdut.x4.xxa1.int_7                    0.610418
+xdut.x4.xxa1.xr1_7.rb                 0.610327
+xdut.x4.xxa1.int_8                     0.61143
+xdut.x4.xxa1.xr1_8.rb                 0.611339
+xdut.x4.xxa1.int_9                    0.612443
+xdut.x4.xxa1.xr1_9.rb                 0.612353
+xdut.x4.xxa1.int_10                   0.613458
+xdut.x4.xxa1.xr1_10.rb                0.613368
+xdut.x4.xxa1.int_11                   0.614475
+xdut.x4.xxa1.xr1_11.rb                0.614384
+xdut.x4.xxa1.int_12                   0.615494
+xdut.x4.xxa1.xr1_12.rb                0.615403
+xdut.x4.xxa1.int_13                   0.616515
+xdut.x4.xxa1.xr1_13.rb                0.616424
+xdut.x4.xxa1.int_14                   0.617538
+xdut.x4.xxa1.xr1_14.rb                0.617446
+xdut.x4.xxa1.xr1_15.rb                0.618397
+xdut.x6.xxa1.int_0                    0.587475
+xdut.x6.xxa1.xr1_0.rb                 0.587387
+xdut.net2                             0.586488
+xdut.x6.xxa1.int_1                    0.588463
+xdut.x6.xxa1.xr1_1.rb                 0.588375
+xdut.x6.xxa1.int_2                    0.589452
+xdut.x6.xxa1.xr1_2.rb                 0.589364
+xdut.x6.xxa1.int_3                    0.590442
+xdut.x6.xxa1.xr1_3.rb                 0.590353
+xdut.x6.xxa1.int_4                    0.591432
+xdut.x6.xxa1.xr1_4.rb                 0.591343
+xdut.x6.xxa1.int_5                    0.592422
+xdut.x6.xxa1.xr1_5.rb                 0.592334
+xdut.x6.xxa1.int_6                    0.593414
+xdut.x6.xxa1.xr1_6.rb                 0.593325
+xdut.x6.xxa1.int_7                    0.594406
+xdut.x6.xxa1.xr1_7.rb                 0.594317
+xdut.x6.xxa1.int_8                    0.595399
+xdut.x6.xxa1.xr1_8.rb                  0.59531
+xdut.x6.xxa1.int_9                    0.596392
+xdut.x6.xxa1.xr1_9.rb                 0.596303
+xdut.x6.xxa1.int_10                   0.597387
+xdut.x6.xxa1.xr1_10.rb                0.597298
+xdut.x6.xxa1.int_11                   0.598382
+xdut.x6.xxa1.xr1_11.rb                0.598293
+xdut.x6.xxa1.int_12                   0.599379
+xdut.x6.xxa1.xr1_12.rb                 0.59929
+xdut.x6.xxa1.int_13                   0.600376
+xdut.x6.xxa1.xr1_13.rb                0.600287
+xdut.x6.xxa1.int_14                   0.601375
+xdut.x6.xxa1.xr1_14.rb                0.601286
+xdut.x6.xxa1.xr1_15.rb                0.602285
+xdut.x7.xxa1.int_0                    0.571708
+xdut.x7.xxa1.xr1_0.rb                  0.57162
+xdut.x7.xxa1.int_1                    0.572693
+xdut.x7.xxa1.xr1_1.rb                 0.572605
+xdut.x7.xxa1.int_2                    0.573677
+xdut.x7.xxa1.xr1_2.rb                 0.573589
+xdut.x7.xxa1.int_3                    0.574661
+xdut.x7.xxa1.xr1_3.rb                 0.574573
+xdut.x7.xxa1.int_4                    0.575646
+xdut.x7.xxa1.xr1_4.rb                 0.575558
+xdut.x7.xxa1.int_5                     0.57663
+xdut.x7.xxa1.xr1_5.rb                 0.576542
+xdut.x7.xxa1.int_6                    0.577615
+xdut.x7.xxa1.xr1_6.rb                 0.577527
+xdut.x7.xxa1.int_7                      0.5786
+xdut.x7.xxa1.xr1_7.rb                 0.578512
+xdut.x7.xxa1.int_8                    0.579585
+xdut.x7.xxa1.xr1_8.rb                 0.579496
+xdut.x7.xxa1.int_9                     0.58057
+xdut.x7.xxa1.xr1_9.rb                 0.580482
+xdut.x7.xxa1.int_10                   0.581555
+xdut.x7.xxa1.xr1_10.rb                0.581467
+xdut.x7.xxa1.int_11                   0.582541
+xdut.x7.xxa1.xr1_11.rb                0.582453
+xdut.x7.xxa1.int_12                   0.583527
+xdut.x7.xxa1.xr1_12.rb                0.583439
+xdut.x7.xxa1.int_13                   0.584513
+xdut.x7.xxa1.xr1_13.rb                0.584425
+xdut.x7.xxa1.int_14                     0.5855
+xdut.x7.xxa1.xr1_14.rb                0.585412
+xdut.x7.xxa1.xr1_15.rb                0.586399
+xdut.x1.ota_cm_gate                   0.481274
+xdut.x1.ota_vdd                        1.49354
+xdut.x1.ib_gate                       0.847286
+xdut.x1.x4.xxa1.int_0                0.0264779
+xdut.x1.x4.xxa1.xr1_0.rb             0.0241097
+xdut.x1.x4.xxa1.int_1                0.0529557
+xdut.x1.x4.xxa1.xr1_1.rb             0.0505876
+xdut.x1.x4.xxa1.int_2                0.0794336
+xdut.x1.x4.xxa1.xr1_2.rb             0.0770654
+xdut.x1.x4.xxa1.int_3                 0.105911
+xdut.x1.x4.xxa1.xr1_3.rb              0.103543
+xdut.x1.x4.xxa1.int_4                 0.132389
+xdut.x1.x4.xxa1.xr1_4.rb              0.130021
+xdut.x1.x4.xxa1.int_5                 0.158867
+xdut.x1.x4.xxa1.xr1_5.rb              0.156499
+xdut.x1.x4.xxa1.int_6                 0.185345
+xdut.x1.x4.xxa1.xr1_6.rb              0.182977
+xdut.x1.x4.xxa1.int_7                 0.211823
+xdut.x1.x4.xxa1.xr1_7.rb              0.209455
+xdut.x1.x4.xxa1.int_8                 0.238301
+xdut.x1.x4.xxa1.xr1_8.rb              0.235933
+xdut.x1.x4.xxa1.int_9                 0.264779
+xdut.x1.x4.xxa1.xr1_9.rb               0.26241
+xdut.x1.x4.xxa1.int_10                0.291257
+xdut.x1.x4.xxa1.xr1_10.rb             0.288888
+xdut.x1.x4.xxa1.int_11                0.317734
+xdut.x1.x4.xxa1.xr1_11.rb             0.315366
+xdut.x1.x4.xxa1.int_12                0.344212
+xdut.x1.x4.xxa1.xr1_12.rb             0.341844
+xdut.x1.x4.xxa1.int_13                 0.37069
+xdut.x1.x4.xxa1.xr1_13.rb             0.368322
+xdut.x1.x4.xxa1.int_14                0.397168
+xdut.x1.x4.xxa1.xr1_14.rb               0.3948
+xdut.x1.net1                          0.423646
+xdut.x1.x4.xxa1.xr1_15.rb             0.421278
+xdut.x1.x1.xxa1.int_0                 0.450124
+xdut.x1.x1.xxa1.xr1_0.rb              0.447756
+xdut.x1.x1.xxa1.int_1                 0.476602
+xdut.x1.x1.xxa1.xr1_1.rb              0.474233
+xdut.x1.x1.xxa1.int_2                 0.503079
+xdut.x1.x1.xxa1.xr1_2.rb              0.500711
+xdut.x1.x1.xxa1.int_3                 0.529557
+xdut.x1.x1.xxa1.xr1_3.rb              0.527189
+xdut.x1.x1.xxa1.int_4                 0.556035
+xdut.x1.x1.xxa1.xr1_4.rb              0.553667
+xdut.x1.x1.xxa1.int_5                 0.582513
+xdut.x1.x1.xxa1.xr1_5.rb              0.580145
+xdut.x1.x1.xxa1.int_6                 0.608991
+xdut.x1.x1.xxa1.xr1_6.rb              0.606623
+xdut.x1.x1.xxa1.int_7                 0.635469
+xdut.x1.x1.xxa1.xr1_7.rb              0.633101
+xdut.x1.x1.xxa1.int_8                 0.661947
+xdut.x1.x1.xxa1.xr1_8.rb              0.659578
+xdut.x1.x1.xxa1.int_9                 0.688425
+xdut.x1.x1.xxa1.xr1_9.rb              0.686056
+xdut.x1.x1.xxa1.int_10                0.714902
+xdut.x1.x1.xxa1.xr1_10.rb             0.712534
+xdut.x1.x1.xxa1.int_11                 0.74138
+xdut.x1.x1.xxa1.xr1_11.rb             0.739012
+xdut.x1.x1.xxa1.int_12                0.767858
+xdut.x1.x1.xxa1.xr1_12.rb              0.76549
+xdut.x1.x1.xxa1.int_13                0.794336
+xdut.x1.x1.xxa1.xr1_13.rb             0.791968
+xdut.x1.x1.xxa1.int_14                0.820814
+xdut.x1.x1.xxa1.xr1_14.rb             0.818446
+xdut.x1.x1.xxa1.xr1_15.rb             0.844919
+vclamp#branch                     -2.34766e-05
+vdd#branch                        -0.000132726
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_27             =  1.584920e-07
+supply_27           =  -4.114359e-06
+volts_27            =  1.800000e+00
+early_27            =  1.584917e-07
+earlys_27           =  -4.114361e-06
+Doing analysis at TEMP = 28.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.616966
+xdut.vout                             0.891959
+xdut.vinn                             0.624102
+xdut.v_diode                          0.568542
+xdut.x2.xc1.a                         0.891944
+xdut.x2.xc1.b1                        0.891951
+xdut.x4.xxa1.int_0                     0.60161
+xdut.x4.xxa1.xr1_0.rb                 0.601519
+xdut.net1                             0.600594
+xdut.x4.xxa1.int_1                    0.602627
+xdut.x4.xxa1.xr1_1.rb                 0.602537
+xdut.x4.xxa1.int_2                    0.603646
+xdut.x4.xxa1.xr1_2.rb                 0.603555
+xdut.x4.xxa1.int_3                    0.604666
+xdut.x4.xxa1.xr1_3.rb                 0.604575
+xdut.x4.xxa1.int_4                    0.605688
+xdut.x4.xxa1.xr1_4.rb                 0.605597
+xdut.x4.xxa1.int_5                    0.606712
+xdut.x4.xxa1.xr1_5.rb                  0.60662
+xdut.x4.xxa1.int_6                    0.607737
+xdut.x4.xxa1.xr1_6.rb                 0.607645
+xdut.x4.xxa1.int_7                    0.608764
+xdut.x4.xxa1.xr1_7.rb                 0.608672
+xdut.x4.xxa1.int_8                    0.609792
+xdut.x4.xxa1.xr1_8.rb                   0.6097
+xdut.x4.xxa1.int_9                    0.610823
+xdut.x4.xxa1.xr1_9.rb                 0.610731
+xdut.x4.xxa1.int_10                   0.611855
+xdut.x4.xxa1.xr1_10.rb                0.611763
+xdut.x4.xxa1.int_11                   0.612889
+xdut.x4.xxa1.xr1_11.rb                0.612797
+xdut.x4.xxa1.int_12                   0.613926
+xdut.x4.xxa1.xr1_12.rb                0.613833
+xdut.x4.xxa1.int_13                   0.614964
+xdut.x4.xxa1.xr1_13.rb                0.614871
+xdut.x4.xxa1.int_14                   0.616005
+xdut.x4.xxa1.xr1_14.rb                0.615912
+xdut.x4.xxa1.xr1_15.rb                 0.61688
+xdut.x6.xxa1.int_0                    0.585489
+xdut.x6.xxa1.xr1_0.rb                 0.585399
+xdut.net2                             0.584488
+xdut.x6.xxa1.int_1                    0.586489
+xdut.x6.xxa1.xr1_1.rb                   0.5864
+xdut.x6.xxa1.int_2                    0.587491
+xdut.x6.xxa1.xr1_2.rb                 0.587401
+xdut.x6.xxa1.int_3                    0.588493
+xdut.x6.xxa1.xr1_3.rb                 0.588404
+xdut.x6.xxa1.int_4                    0.589496
+xdut.x6.xxa1.xr1_4.rb                 0.589407
+xdut.x6.xxa1.int_5                      0.5905
+xdut.x6.xxa1.xr1_5.rb                 0.590411
+xdut.x6.xxa1.int_6                    0.591505
+xdut.x6.xxa1.xr1_6.rb                 0.591415
+xdut.x6.xxa1.int_7                    0.592511
+xdut.x6.xxa1.xr1_7.rb                 0.592421
+xdut.x6.xxa1.int_8                    0.593517
+xdut.x6.xxa1.xr1_8.rb                 0.593427
+xdut.x6.xxa1.int_9                    0.594525
+xdut.x6.xxa1.xr1_9.rb                 0.594435
+xdut.x6.xxa1.int_10                   0.595534
+xdut.x6.xxa1.xr1_10.rb                0.595443
+xdut.x6.xxa1.int_11                   0.596543
+xdut.x6.xxa1.xr1_11.rb                0.596453
+xdut.x6.xxa1.int_12                   0.597554
+xdut.x6.xxa1.xr1_12.rb                0.597464
+xdut.x6.xxa1.int_13                   0.598566
+xdut.x6.xxa1.xr1_13.rb                0.598476
+xdut.x6.xxa1.int_14                    0.59958
+xdut.x6.xxa1.xr1_14.rb                0.599489
+xdut.x6.xxa1.xr1_15.rb                0.600503
+xdut.x7.xxa1.int_0                    0.569537
+xdut.x7.xxa1.xr1_0.rb                 0.569448
+xdut.x7.xxa1.int_1                    0.570532
+xdut.x7.xxa1.xr1_1.rb                 0.570443
+xdut.x7.xxa1.int_2                    0.571527
+xdut.x7.xxa1.xr1_2.rb                 0.571438
+xdut.x7.xxa1.int_3                    0.572522
+xdut.x7.xxa1.xr1_3.rb                 0.572433
+xdut.x7.xxa1.int_4                    0.573517
+xdut.x7.xxa1.xr1_4.rb                 0.573428
+xdut.x7.xxa1.int_5                    0.574513
+xdut.x7.xxa1.xr1_5.rb                 0.574424
+xdut.x7.xxa1.int_6                    0.575509
+xdut.x7.xxa1.xr1_6.rb                  0.57542
+xdut.x7.xxa1.int_7                    0.576505
+xdut.x7.xxa1.xr1_7.rb                 0.576416
+xdut.x7.xxa1.int_8                    0.577501
+xdut.x7.xxa1.xr1_8.rb                 0.577412
+xdut.x7.xxa1.int_9                    0.578498
+xdut.x7.xxa1.xr1_9.rb                 0.578409
+xdut.x7.xxa1.int_10                   0.579495
+xdut.x7.xxa1.xr1_10.rb                0.579406
+xdut.x7.xxa1.int_11                   0.580493
+xdut.x7.xxa1.xr1_11.rb                0.580404
+xdut.x7.xxa1.int_12                   0.581491
+xdut.x7.xxa1.xr1_12.rb                0.581402
+xdut.x7.xxa1.int_13                    0.58249
+xdut.x7.xxa1.xr1_13.rb                  0.5824
+xdut.x7.xxa1.int_14                   0.583489
+xdut.x7.xxa1.xr1_14.rb                0.583399
+xdut.x7.xxa1.xr1_15.rb                0.584399
+xdut.x1.ota_cm_gate                   0.480482
+xdut.x1.ota_vdd                        1.49005
+xdut.x1.ib_gate                       0.849011
+xdut.x1.x4.xxa1.int_0                0.0265318
+xdut.x1.x4.xxa1.xr1_0.rb             0.0241609
+xdut.x1.x4.xxa1.int_1                0.0530635
+xdut.x1.x4.xxa1.xr1_1.rb             0.0506927
+xdut.x1.x4.xxa1.int_2                0.0795953
+xdut.x1.x4.xxa1.xr1_2.rb             0.0772245
+xdut.x1.x4.xxa1.int_3                 0.106127
+xdut.x1.x4.xxa1.xr1_3.rb              0.103756
+xdut.x1.x4.xxa1.int_4                 0.132659
+xdut.x1.x4.xxa1.xr1_4.rb              0.130288
+xdut.x1.x4.xxa1.int_5                 0.159191
+xdut.x1.x4.xxa1.xr1_5.rb               0.15682
+xdut.x1.x4.xxa1.int_6                 0.185722
+xdut.x1.x4.xxa1.xr1_6.rb              0.183352
+xdut.x1.x4.xxa1.int_7                 0.212254
+xdut.x1.x4.xxa1.xr1_7.rb              0.209883
+xdut.x1.x4.xxa1.int_8                 0.238786
+xdut.x1.x4.xxa1.xr1_8.rb              0.236415
+xdut.x1.x4.xxa1.int_9                 0.265318
+xdut.x1.x4.xxa1.xr1_9.rb              0.262947
+xdut.x1.x4.xxa1.int_10                0.291849
+xdut.x1.x4.xxa1.xr1_10.rb             0.289479
+xdut.x1.x4.xxa1.int_11                0.318381
+xdut.x1.x4.xxa1.xr1_11.rb              0.31601
+xdut.x1.x4.xxa1.int_12                0.344913
+xdut.x1.x4.xxa1.xr1_12.rb             0.342542
+xdut.x1.x4.xxa1.int_13                0.371445
+xdut.x1.x4.xxa1.xr1_13.rb             0.369074
+xdut.x1.x4.xxa1.int_14                0.397976
+xdut.x1.x4.xxa1.xr1_14.rb             0.395606
+xdut.x1.net1                          0.424508
+xdut.x1.x4.xxa1.xr1_15.rb             0.422137
+xdut.x1.x1.xxa1.int_0                  0.45104
+xdut.x1.x1.xxa1.xr1_0.rb              0.448669
+xdut.x1.x1.xxa1.int_1                 0.477572
+xdut.x1.x1.xxa1.xr1_1.rb              0.475201
+xdut.x1.x1.xxa1.int_2                 0.504104
+xdut.x1.x1.xxa1.xr1_2.rb              0.501733
+xdut.x1.x1.xxa1.int_3                 0.530635
+xdut.x1.x1.xxa1.xr1_3.rb              0.528264
+xdut.x1.x1.xxa1.int_4                 0.557167
+xdut.x1.x1.xxa1.xr1_4.rb              0.554796
+xdut.x1.x1.xxa1.int_5                 0.583699
+xdut.x1.x1.xxa1.xr1_5.rb              0.581328
+xdut.x1.x1.xxa1.int_6                 0.610231
+xdut.x1.x1.xxa1.xr1_6.rb               0.60786
+xdut.x1.x1.xxa1.int_7                 0.636762
+xdut.x1.x1.xxa1.xr1_7.rb              0.634392
+xdut.x1.x1.xxa1.int_8                 0.663294
+xdut.x1.x1.xxa1.xr1_8.rb              0.660923
+xdut.x1.x1.xxa1.int_9                 0.689826
+xdut.x1.x1.xxa1.xr1_9.rb              0.687455
+xdut.x1.x1.xxa1.int_10                0.716358
+xdut.x1.x1.xxa1.xr1_10.rb             0.713987
+xdut.x1.x1.xxa1.int_11                0.742889
+xdut.x1.x1.xxa1.xr1_11.rb             0.740519
+xdut.x1.x1.xxa1.int_12                0.769421
+xdut.x1.x1.xxa1.xr1_12.rb              0.76705
+xdut.x1.x1.xxa1.int_13                0.795953
+xdut.x1.x1.xxa1.xr1_13.rb             0.793582
+xdut.x1.x1.xxa1.int_14                0.822485
+xdut.x1.x1.xxa1.xr1_14.rb             0.820114
+xdut.x1.x1.xxa1.xr1_15.rb             0.846641
+vclamp#branch                     -2.35319e-05
+vdd#branch                        -0.000132963
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_28             =  1.589979e-07
+supply_28           =  -4.121887e-06
+volts_28            =  1.800000e+00
+early_28            =  1.589976e-07
+earlys_28           =  -4.121888e-06
+Doing analysis at TEMP = 29.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.615489
+xdut.vout                             0.892865
+xdut.vinn                             0.622522
+xdut.v_diode                          0.566377
+xdut.x2.xc1.a                          0.89285
+xdut.x2.xc1.b1                        0.892858
+xdut.x4.xxa1.int_0                    0.599878
+xdut.x4.xxa1.xr1_0.rb                 0.599786
+xdut.net1                             0.598847
+xdut.x4.xxa1.int_1                    0.600911
+xdut.x4.xxa1.xr1_1.rb                 0.600819
+xdut.x4.xxa1.int_2                    0.601946
+xdut.x4.xxa1.xr1_2.rb                 0.601853
+xdut.x4.xxa1.int_3                    0.602982
+xdut.x4.xxa1.xr1_3.rb                 0.602889
+xdut.x4.xxa1.int_4                     0.60402
+xdut.x4.xxa1.xr1_4.rb                 0.603927
+xdut.x4.xxa1.int_5                     0.60506
+xdut.x4.xxa1.xr1_5.rb                 0.604967
+xdut.x4.xxa1.int_6                    0.606101
+xdut.x4.xxa1.xr1_6.rb                 0.606008
+xdut.x4.xxa1.int_7                    0.607145
+xdut.x4.xxa1.xr1_7.rb                 0.607052
+xdut.x4.xxa1.int_8                    0.608191
+xdut.x4.xxa1.xr1_8.rb                 0.608097
+xdut.x4.xxa1.int_9                    0.609238
+xdut.x4.xxa1.xr1_9.rb                 0.609145
+xdut.x4.xxa1.int_10                   0.610288
+xdut.x4.xxa1.xr1_10.rb                0.610194
+xdut.x4.xxa1.int_11                    0.61134
+xdut.x4.xxa1.xr1_11.rb                0.611246
+xdut.x4.xxa1.int_12                   0.612394
+xdut.x4.xxa1.xr1_12.rb                  0.6123
+xdut.x4.xxa1.int_13                    0.61345
+xdut.x4.xxa1.xr1_13.rb                0.613356
+xdut.x4.xxa1.int_14                   0.614509
+xdut.x4.xxa1.xr1_14.rb                0.614415
+xdut.x4.xxa1.xr1_15.rb                0.615402
+xdut.x6.xxa1.int_0                    0.583528
+xdut.x6.xxa1.xr1_0.rb                 0.583438
+xdut.net2                             0.582515
+xdut.x6.xxa1.int_1                    0.584542
+xdut.x6.xxa1.xr1_1.rb                 0.584452
+xdut.x6.xxa1.int_2                    0.585557
+xdut.x6.xxa1.xr1_2.rb                 0.585466
+xdut.x6.xxa1.int_3                    0.586573
+xdut.x6.xxa1.xr1_3.rb                 0.586482
+xdut.x6.xxa1.int_4                    0.587589
+xdut.x6.xxa1.xr1_4.rb                 0.587498
+xdut.x6.xxa1.int_5                    0.588607
+xdut.x6.xxa1.xr1_5.rb                 0.588516
+xdut.x6.xxa1.int_6                    0.589625
+xdut.x6.xxa1.xr1_6.rb                 0.589535
+xdut.x6.xxa1.int_7                    0.590645
+xdut.x6.xxa1.xr1_7.rb                 0.590554
+xdut.x6.xxa1.int_8                    0.591666
+xdut.x6.xxa1.xr1_8.rb                 0.591575
+xdut.x6.xxa1.int_9                    0.592688
+xdut.x6.xxa1.xr1_9.rb                 0.592597
+xdut.x6.xxa1.int_10                   0.593711
+xdut.x6.xxa1.xr1_10.rb                 0.59362
+xdut.x6.xxa1.int_11                   0.594735
+xdut.x6.xxa1.xr1_11.rb                0.594644
+xdut.x6.xxa1.int_12                   0.595761
+xdut.x6.xxa1.xr1_12.rb                 0.59567
+xdut.x6.xxa1.int_13                   0.596788
+xdut.x6.xxa1.xr1_13.rb                0.596696
+xdut.x6.xxa1.int_14                   0.597817
+xdut.x6.xxa1.xr1_14.rb                0.597725
+xdut.x6.xxa1.xr1_15.rb                0.598755
+xdut.x7.xxa1.int_0                    0.567383
+xdut.x7.xxa1.xr1_0.rb                 0.567293
+xdut.x7.xxa1.int_1                    0.568389
+xdut.x7.xxa1.xr1_1.rb                 0.568299
+xdut.x7.xxa1.int_2                    0.569395
+xdut.x7.xxa1.xr1_2.rb                 0.569306
+xdut.x7.xxa1.int_3                    0.570402
+xdut.x7.xxa1.xr1_3.rb                 0.570312
+xdut.x7.xxa1.int_4                    0.571409
+xdut.x7.xxa1.xr1_4.rb                 0.571319
+xdut.x7.xxa1.int_5                    0.572416
+xdut.x7.xxa1.xr1_5.rb                 0.572327
+xdut.x7.xxa1.int_6                    0.573424
+xdut.x7.xxa1.xr1_6.rb                 0.573334
+xdut.x7.xxa1.int_7                    0.574432
+xdut.x7.xxa1.xr1_7.rb                 0.574342
+xdut.x7.xxa1.int_8                    0.575441
+xdut.x7.xxa1.xr1_8.rb                 0.575351
+xdut.x7.xxa1.int_9                     0.57645
+xdut.x7.xxa1.xr1_9.rb                 0.576359
+xdut.x7.xxa1.int_10                   0.577459
+xdut.x7.xxa1.xr1_10.rb                0.577369
+xdut.x7.xxa1.int_11                   0.578469
+xdut.x7.xxa1.xr1_11.rb                0.578379
+xdut.x7.xxa1.int_12                   0.579479
+xdut.x7.xxa1.xr1_12.rb                0.579389
+xdut.x7.xxa1.int_13                   0.580491
+xdut.x7.xxa1.xr1_13.rb                  0.5804
+xdut.x7.xxa1.int_14                   0.581502
+xdut.x7.xxa1.xr1_14.rb                0.581412
+xdut.x7.xxa1.xr1_15.rb                0.582424
+xdut.x1.ota_cm_gate                   0.479676
+xdut.x1.ota_vdd                        1.48658
+xdut.x1.ib_gate                       0.850736
+xdut.x1.x4.xxa1.int_0                0.0265857
+xdut.x1.x4.xxa1.xr1_0.rb             0.0242121
+xdut.x1.x4.xxa1.int_1                0.0531713
+xdut.x1.x4.xxa1.xr1_1.rb             0.0507978
+xdut.x1.x4.xxa1.int_2                 0.079757
+xdut.x1.x4.xxa1.xr1_2.rb             0.0773835
+xdut.x1.x4.xxa1.int_3                 0.106343
+xdut.x1.x4.xxa1.xr1_3.rb              0.103969
+xdut.x1.x4.xxa1.int_4                 0.132928
+xdut.x1.x4.xxa1.xr1_4.rb              0.130555
+xdut.x1.x4.xxa1.int_5                 0.159514
+xdut.x1.x4.xxa1.xr1_5.rb               0.15714
+xdut.x1.x4.xxa1.int_6                   0.1861
+xdut.x1.x4.xxa1.xr1_6.rb              0.183726
+xdut.x1.x4.xxa1.int_7                 0.212685
+xdut.x1.x4.xxa1.xr1_7.rb              0.210312
+xdut.x1.x4.xxa1.int_8                 0.239271
+xdut.x1.x4.xxa1.xr1_8.rb              0.236897
+xdut.x1.x4.xxa1.int_9                 0.265857
+xdut.x1.x4.xxa1.xr1_9.rb              0.263483
+xdut.x1.x4.xxa1.int_10                0.292442
+xdut.x1.x4.xxa1.xr1_10.rb             0.290069
+xdut.x1.x4.xxa1.int_11                0.319028
+xdut.x1.x4.xxa1.xr1_11.rb             0.316654
+xdut.x1.x4.xxa1.int_12                0.345614
+xdut.x1.x4.xxa1.xr1_12.rb              0.34324
+xdut.x1.x4.xxa1.int_13                0.372199
+xdut.x1.x4.xxa1.xr1_13.rb             0.369826
+xdut.x1.x4.xxa1.int_14                0.398785
+xdut.x1.x4.xxa1.xr1_14.rb             0.396411
+xdut.x1.net1                          0.425371
+xdut.x1.x4.xxa1.xr1_15.rb             0.422997
+xdut.x1.x1.xxa1.int_0                 0.451956
+xdut.x1.x1.xxa1.xr1_0.rb              0.449583
+xdut.x1.x1.xxa1.int_1                 0.478542
+xdut.x1.x1.xxa1.xr1_1.rb              0.476168
+xdut.x1.x1.xxa1.int_2                 0.505128
+xdut.x1.x1.xxa1.xr1_2.rb              0.502754
+xdut.x1.x1.xxa1.int_3                 0.531713
+xdut.x1.x1.xxa1.xr1_3.rb               0.52934
+xdut.x1.x1.xxa1.int_4                 0.558299
+xdut.x1.x1.xxa1.xr1_4.rb              0.555925
+xdut.x1.x1.xxa1.int_5                 0.584885
+xdut.x1.x1.xxa1.xr1_5.rb              0.582511
+xdut.x1.x1.xxa1.int_6                  0.61147
+xdut.x1.x1.xxa1.xr1_6.rb              0.609097
+xdut.x1.x1.xxa1.int_7                 0.638056
+xdut.x1.x1.xxa1.xr1_7.rb              0.635682
+xdut.x1.x1.xxa1.int_8                 0.664642
+xdut.x1.x1.xxa1.xr1_8.rb              0.662268
+xdut.x1.x1.xxa1.int_9                 0.691227
+xdut.x1.x1.xxa1.xr1_9.rb              0.688854
+xdut.x1.x1.xxa1.int_10                0.717813
+xdut.x1.x1.xxa1.xr1_10.rb             0.715439
+xdut.x1.x1.xxa1.int_11                0.744399
+xdut.x1.x1.xxa1.xr1_11.rb             0.742025
+xdut.x1.x1.xxa1.int_12                0.770984
+xdut.x1.x1.xxa1.xr1_12.rb             0.768611
+xdut.x1.x1.xxa1.int_13                 0.79757
+xdut.x1.x1.xxa1.xr1_13.rb             0.795196
+xdut.x1.x1.xxa1.int_14                0.824156
+xdut.x1.x1.xxa1.xr1_14.rb             0.821782
+xdut.x1.x1.xxa1.xr1_15.rb             0.848363
+vclamp#branch                     -2.35869e-05
+vdd#branch                        -0.000133199
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_29             =  1.595029e-07
+supply_29           =  -4.129391e-06
+volts_29            =  1.800000e+00
+early_29            =  1.595025e-07
+earlys_29           =  -4.129392e-06
+Doing analysis at TEMP = 30.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.614044
+xdut.vout                             0.893782
+xdut.vinn                             0.620936
+xdut.v_diode                          0.564228
+xdut.x2.xc1.a                         0.893768
+xdut.x2.xc1.b1                        0.893775
+xdut.x4.xxa1.int_0                    0.598175
+xdut.x4.xxa1.xr1_0.rb                 0.598081
+xdut.net1                             0.597128
+xdut.x4.xxa1.int_1                    0.599224
+xdut.x4.xxa1.xr1_1.rb                  0.59913
+xdut.x4.xxa1.int_2                    0.600274
+xdut.x4.xxa1.xr1_2.rb                 0.600181
+xdut.x4.xxa1.int_3                    0.601327
+xdut.x4.xxa1.xr1_3.rb                 0.601233
+xdut.x4.xxa1.int_4                    0.602382
+xdut.x4.xxa1.xr1_4.rb                 0.602287
+xdut.x4.xxa1.int_5                    0.603438
+xdut.x4.xxa1.xr1_5.rb                 0.603344
+xdut.x4.xxa1.int_6                    0.604497
+xdut.x4.xxa1.xr1_6.rb                 0.604402
+xdut.x4.xxa1.int_7                    0.605557
+xdut.x4.xxa1.xr1_7.rb                 0.605463
+xdut.x4.xxa1.int_8                     0.60662
+xdut.x4.xxa1.xr1_8.rb                 0.606525
+xdut.x4.xxa1.int_9                    0.607685
+xdut.x4.xxa1.xr1_9.rb                  0.60759
+xdut.x4.xxa1.int_10                   0.608752
+xdut.x4.xxa1.xr1_10.rb                0.608657
+xdut.x4.xxa1.int_11                   0.609822
+xdut.x4.xxa1.xr1_11.rb                0.609726
+xdut.x4.xxa1.int_12                   0.610894
+xdut.x4.xxa1.xr1_12.rb                0.610798
+xdut.x4.xxa1.int_13                   0.611968
+xdut.x4.xxa1.xr1_13.rb                0.611872
+xdut.x4.xxa1.int_14                   0.613045
+xdut.x4.xxa1.xr1_14.rb                0.612949
+xdut.x4.xxa1.xr1_15.rb                0.613955
+xdut.x6.xxa1.int_0                    0.581591
+xdut.x6.xxa1.xr1_0.rb                 0.581499
+xdut.net2                             0.580564
+xdut.x6.xxa1.int_1                    0.582619
+xdut.x6.xxa1.xr1_1.rb                 0.582527
+xdut.x6.xxa1.int_2                    0.583647
+xdut.x6.xxa1.xr1_2.rb                 0.583555
+xdut.x6.xxa1.int_3                    0.584677
+xdut.x6.xxa1.xr1_3.rb                 0.584585
+xdut.x6.xxa1.int_4                    0.585707
+xdut.x6.xxa1.xr1_4.rb                 0.585615
+xdut.x6.xxa1.int_5                    0.586739
+xdut.x6.xxa1.xr1_5.rb                 0.586647
+xdut.x6.xxa1.int_6                    0.587772
+xdut.x6.xxa1.xr1_6.rb                  0.58768
+xdut.x6.xxa1.int_7                    0.588806
+xdut.x6.xxa1.xr1_7.rb                 0.588714
+xdut.x6.xxa1.int_8                    0.589841
+xdut.x6.xxa1.xr1_8.rb                 0.589749
+xdut.x6.xxa1.int_9                    0.590878
+xdut.x6.xxa1.xr1_9.rb                 0.590785
+xdut.x6.xxa1.int_10                   0.591916
+xdut.x6.xxa1.xr1_10.rb                0.591823
+xdut.x6.xxa1.int_11                   0.592955
+xdut.x6.xxa1.xr1_11.rb                0.592862
+xdut.x6.xxa1.int_12                   0.593996
+xdut.x6.xxa1.xr1_12.rb                0.593903
+xdut.x6.xxa1.int_13                   0.595038
+xdut.x6.xxa1.xr1_13.rb                0.594945
+xdut.x6.xxa1.int_14                   0.596082
+xdut.x6.xxa1.xr1_14.rb                0.595989
+xdut.x6.xxa1.xr1_15.rb                0.597034
+xdut.x7.xxa1.int_0                    0.565245
+xdut.x7.xxa1.xr1_0.rb                 0.565155
+xdut.x7.xxa1.int_1                    0.566263
+xdut.x7.xxa1.xr1_1.rb                 0.566173
+xdut.x7.xxa1.int_2                    0.567282
+xdut.x7.xxa1.xr1_2.rb                 0.567191
+xdut.x7.xxa1.int_3                      0.5683
+xdut.x7.xxa1.xr1_3.rb                  0.56821
+xdut.x7.xxa1.int_4                    0.569319
+xdut.x7.xxa1.xr1_4.rb                 0.569229
+xdut.x7.xxa1.int_5                    0.570339
+xdut.x7.xxa1.xr1_5.rb                 0.570248
+xdut.x7.xxa1.int_6                    0.571359
+xdut.x7.xxa1.xr1_6.rb                 0.571268
+xdut.x7.xxa1.int_7                    0.572379
+xdut.x7.xxa1.xr1_7.rb                 0.572288
+xdut.x7.xxa1.int_8                      0.5734
+xdut.x7.xxa1.xr1_8.rb                 0.573309
+xdut.x7.xxa1.int_9                    0.574421
+xdut.x7.xxa1.xr1_9.rb                  0.57433
+xdut.x7.xxa1.int_10                   0.575443
+xdut.x7.xxa1.xr1_10.rb                0.575352
+xdut.x7.xxa1.int_11                   0.576466
+xdut.x7.xxa1.xr1_11.rb                0.576375
+xdut.x7.xxa1.int_12                    0.57749
+xdut.x7.xxa1.xr1_12.rb                0.577398
+xdut.x7.xxa1.int_13                   0.578514
+xdut.x7.xxa1.xr1_13.rb                0.578422
+xdut.x7.xxa1.int_14                   0.579539
+xdut.x7.xxa1.xr1_14.rb                0.579447
+xdut.x7.xxa1.xr1_15.rb                0.580473
+xdut.x1.ota_cm_gate                   0.478857
+xdut.x1.ota_vdd                        1.48312
+xdut.x1.ib_gate                       0.852461
+xdut.x1.x4.xxa1.int_0                0.0266396
+xdut.x1.x4.xxa1.xr1_0.rb             0.0242633
+xdut.x1.x4.xxa1.int_1                0.0532791
+xdut.x1.x4.xxa1.xr1_1.rb             0.0509029
+xdut.x1.x4.xxa1.int_2                0.0799187
+xdut.x1.x4.xxa1.xr1_2.rb             0.0775424
+xdut.x1.x4.xxa1.int_3                 0.106558
+xdut.x1.x4.xxa1.xr1_3.rb              0.104182
+xdut.x1.x4.xxa1.int_4                 0.133198
+xdut.x1.x4.xxa1.xr1_4.rb              0.130822
+xdut.x1.x4.xxa1.int_5                 0.159837
+xdut.x1.x4.xxa1.xr1_5.rb              0.157461
+xdut.x1.x4.xxa1.int_6                 0.186477
+xdut.x1.x4.xxa1.xr1_6.rb              0.184101
+xdut.x1.x4.xxa1.int_7                 0.213117
+xdut.x1.x4.xxa1.xr1_7.rb               0.21074
+xdut.x1.x4.xxa1.int_8                 0.239756
+xdut.x1.x4.xxa1.xr1_8.rb               0.23738
+xdut.x1.x4.xxa1.int_9                 0.266396
+xdut.x1.x4.xxa1.xr1_9.rb              0.264019
+xdut.x1.x4.xxa1.int_10                0.293035
+xdut.x1.x4.xxa1.xr1_10.rb             0.290659
+xdut.x1.x4.xxa1.int_11                0.319675
+xdut.x1.x4.xxa1.xr1_11.rb             0.317299
+xdut.x1.x4.xxa1.int_12                0.346314
+xdut.x1.x4.xxa1.xr1_12.rb             0.343938
+xdut.x1.x4.xxa1.int_13                0.372954
+xdut.x1.x4.xxa1.xr1_13.rb             0.370578
+xdut.x1.x4.xxa1.int_14                0.399594
+xdut.x1.x4.xxa1.xr1_14.rb             0.397217
+xdut.x1.net1                          0.426233
+xdut.x1.x4.xxa1.xr1_15.rb             0.423857
+xdut.x1.x1.xxa1.int_0                 0.452873
+xdut.x1.x1.xxa1.xr1_0.rb              0.450496
+xdut.x1.x1.xxa1.int_1                 0.479512
+xdut.x1.x1.xxa1.xr1_1.rb              0.477136
+xdut.x1.x1.xxa1.int_2                 0.506152
+xdut.x1.x1.xxa1.xr1_2.rb              0.503776
+xdut.x1.x1.xxa1.int_3                 0.532791
+xdut.x1.x1.xxa1.xr1_3.rb              0.530415
+xdut.x1.x1.xxa1.int_4                 0.559431
+xdut.x1.x1.xxa1.xr1_4.rb              0.557055
+xdut.x1.x1.xxa1.int_5                 0.586071
+xdut.x1.x1.xxa1.xr1_5.rb              0.583694
+xdut.x1.x1.xxa1.int_6                  0.61271
+xdut.x1.x1.xxa1.xr1_6.rb              0.610334
+xdut.x1.x1.xxa1.int_7                  0.63935
+xdut.x1.x1.xxa1.xr1_7.rb              0.636973
+xdut.x1.x1.xxa1.int_8                 0.665989
+xdut.x1.x1.xxa1.xr1_8.rb              0.663613
+xdut.x1.x1.xxa1.int_9                 0.692629
+xdut.x1.x1.xxa1.xr1_9.rb              0.690253
+xdut.x1.x1.xxa1.int_10                0.719268
+xdut.x1.x1.xxa1.xr1_10.rb             0.716892
+xdut.x1.x1.xxa1.int_11                0.745908
+xdut.x1.x1.xxa1.xr1_11.rb             0.743532
+xdut.x1.x1.xxa1.int_12                0.772547
+xdut.x1.x1.xxa1.xr1_12.rb             0.770171
+xdut.x1.x1.xxa1.int_13                0.799187
+xdut.x1.x1.xxa1.xr1_13.rb             0.796811
+xdut.x1.x1.xxa1.int_14                0.825827
+xdut.x1.x1.xxa1.xr1_14.rb              0.82345
+xdut.x1.x1.xxa1.xr1_15.rb             0.850085
+vclamp#branch                     -2.36417e-05
+vdd#branch                        -0.000133435
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_30             =  1.600068e-07
+supply_30           =  -4.136870e-06
+volts_30            =  1.800000e+00
+early_30            =  1.600065e-07
+earlys_30           =  -4.136871e-06
+Doing analysis at TEMP = 31.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.612637
+xdut.vout                             0.894701
+xdut.vinn                             0.619349
+xdut.v_diode                          0.562095
+xdut.x2.xc1.a                         0.894686
+xdut.x2.xc1.b1                        0.894694
+xdut.x4.xxa1.int_0                    0.596504
+xdut.x4.xxa1.xr1_0.rb                 0.596409
+xdut.net1                              0.59544
+xdut.x4.xxa1.int_1                    0.597569
+xdut.x4.xxa1.xr1_1.rb                 0.597474
+xdut.x4.xxa1.int_2                    0.598636
+xdut.x4.xxa1.xr1_2.rb                 0.598541
+xdut.x4.xxa1.int_3                    0.599705
+xdut.x4.xxa1.xr1_3.rb                  0.59961
+xdut.x4.xxa1.int_4                    0.600777
+xdut.x4.xxa1.xr1_4.rb                 0.600681
+xdut.x4.xxa1.int_5                     0.60185
+xdut.x4.xxa1.xr1_5.rb                 0.601755
+xdut.x4.xxa1.int_6                    0.602926
+xdut.x4.xxa1.xr1_6.rb                  0.60283
+xdut.x4.xxa1.int_7                    0.604004
+xdut.x4.xxa1.xr1_7.rb                 0.603908
+xdut.x4.xxa1.int_8                    0.605084
+xdut.x4.xxa1.xr1_8.rb                 0.604988
+xdut.x4.xxa1.int_9                    0.606167
+xdut.x4.xxa1.xr1_9.rb                  0.60607
+xdut.x4.xxa1.int_10                   0.607252
+xdut.x4.xxa1.xr1_10.rb                0.607155
+xdut.x4.xxa1.int_11                    0.60834
+xdut.x4.xxa1.xr1_11.rb                0.608243
+xdut.x4.xxa1.int_12                    0.60943
+xdut.x4.xxa1.xr1_12.rb                0.609333
+xdut.x4.xxa1.int_13                   0.610523
+xdut.x4.xxa1.xr1_13.rb                0.610425
+xdut.x4.xxa1.int_14                   0.611619
+xdut.x4.xxa1.xr1_14.rb                0.611521
+xdut.x4.xxa1.xr1_15.rb                0.612546
+xdut.x6.xxa1.int_0                    0.579679
+xdut.x6.xxa1.xr1_0.rb                 0.579586
+xdut.net2                             0.578638
+xdut.x6.xxa1.int_1                     0.58072
+xdut.x6.xxa1.xr1_1.rb                 0.580628
+xdut.x6.xxa1.int_2                    0.581763
+xdut.x6.xxa1.xr1_2.rb                  0.58167
+xdut.x6.xxa1.int_3                    0.582807
+xdut.x6.xxa1.xr1_3.rb                 0.582714
+xdut.x6.xxa1.int_4                    0.583852
+xdut.x6.xxa1.xr1_4.rb                 0.583759
+xdut.x6.xxa1.int_5                    0.584898
+xdut.x6.xxa1.xr1_5.rb                 0.584805
+xdut.x6.xxa1.int_6                    0.585946
+xdut.x6.xxa1.xr1_6.rb                 0.585852
+xdut.x6.xxa1.int_7                    0.586994
+xdut.x6.xxa1.xr1_7.rb                 0.586901
+xdut.x6.xxa1.int_8                    0.588045
+xdut.x6.xxa1.xr1_8.rb                 0.587951
+xdut.x6.xxa1.int_9                    0.589096
+xdut.x6.xxa1.xr1_9.rb                 0.589003
+xdut.x6.xxa1.int_10                    0.59015
+xdut.x6.xxa1.xr1_10.rb                0.590056
+xdut.x6.xxa1.int_11                   0.591204
+xdut.x6.xxa1.xr1_11.rb                 0.59111
+xdut.x6.xxa1.int_12                   0.592261
+xdut.x6.xxa1.xr1_12.rb                0.592167
+xdut.x6.xxa1.int_13                   0.593319
+xdut.x6.xxa1.xr1_13.rb                0.593225
+xdut.x6.xxa1.int_14                   0.594379
+xdut.x6.xxa1.xr1_14.rb                0.594284
+xdut.x6.xxa1.xr1_15.rb                0.595346
+xdut.x7.xxa1.int_0                    0.563125
+xdut.x7.xxa1.xr1_0.rb                 0.563033
+xdut.x7.xxa1.int_1                    0.564155
+xdut.x7.xxa1.xr1_1.rb                 0.564063
+xdut.x7.xxa1.int_2                    0.565186
+xdut.x7.xxa1.xr1_2.rb                 0.565094
+xdut.x7.xxa1.int_3                    0.566217
+xdut.x7.xxa1.xr1_3.rb                 0.566125
+xdut.x7.xxa1.int_4                    0.567248
+xdut.x7.xxa1.xr1_4.rb                 0.567156
+xdut.x7.xxa1.int_5                     0.56828
+xdut.x7.xxa1.xr1_5.rb                 0.568188
+xdut.x7.xxa1.int_6                    0.569313
+xdut.x7.xxa1.xr1_6.rb                 0.569221
+xdut.x7.xxa1.int_7                    0.570346
+xdut.x7.xxa1.xr1_7.rb                 0.570254
+xdut.x7.xxa1.int_8                     0.57138
+xdut.x7.xxa1.xr1_8.rb                 0.571288
+xdut.x7.xxa1.int_9                    0.572415
+xdut.x7.xxa1.xr1_9.rb                 0.572322
+xdut.x7.xxa1.int_10                    0.57345
+xdut.x7.xxa1.xr1_10.rb                0.573358
+xdut.x7.xxa1.int_11                   0.574486
+xdut.x7.xxa1.xr1_11.rb                0.574393
+xdut.x7.xxa1.int_12                   0.575523
+xdut.x7.xxa1.xr1_12.rb                 0.57543
+xdut.x7.xxa1.int_13                    0.57656
+xdut.x7.xxa1.xr1_13.rb                0.576468
+xdut.x7.xxa1.int_14                   0.577599
+xdut.x7.xxa1.xr1_14.rb                0.577506
+xdut.x7.xxa1.xr1_15.rb                0.578546
+xdut.x1.ota_cm_gate                   0.478026
+xdut.x1.ota_vdd                        1.47969
+xdut.x1.ib_gate                       0.854186
+xdut.x1.x4.xxa1.int_0                0.0266935
+xdut.x1.x4.xxa1.xr1_0.rb             0.0243144
+xdut.x1.x4.xxa1.int_1                0.0533869
+xdut.x1.x4.xxa1.xr1_1.rb             0.0510079
+xdut.x1.x4.xxa1.int_2                0.0800804
+xdut.x1.x4.xxa1.xr1_2.rb             0.0777014
+xdut.x1.x4.xxa1.int_3                 0.106774
+xdut.x1.x4.xxa1.xr1_3.rb              0.104395
+xdut.x1.x4.xxa1.int_4                 0.133467
+xdut.x1.x4.xxa1.xr1_4.rb              0.131088
+xdut.x1.x4.xxa1.int_5                 0.160161
+xdut.x1.x4.xxa1.xr1_5.rb              0.157782
+xdut.x1.x4.xxa1.int_6                 0.186854
+xdut.x1.x4.xxa1.xr1_6.rb              0.184475
+xdut.x1.x4.xxa1.int_7                 0.213548
+xdut.x1.x4.xxa1.xr1_7.rb              0.211169
+xdut.x1.x4.xxa1.int_8                 0.240241
+xdut.x1.x4.xxa1.xr1_8.rb              0.237862
+xdut.x1.x4.xxa1.int_9                 0.266935
+xdut.x1.x4.xxa1.xr1_9.rb              0.264556
+xdut.x1.x4.xxa1.int_10                0.293628
+xdut.x1.x4.xxa1.xr1_10.rb             0.291249
+xdut.x1.x4.xxa1.int_11                0.320322
+xdut.x1.x4.xxa1.xr1_11.rb             0.317943
+xdut.x1.x4.xxa1.int_12                0.347015
+xdut.x1.x4.xxa1.xr1_12.rb             0.344636
+xdut.x1.x4.xxa1.int_13                0.373709
+xdut.x1.x4.xxa1.xr1_13.rb              0.37133
+xdut.x1.x4.xxa1.int_14                0.400402
+xdut.x1.x4.xxa1.xr1_14.rb             0.398023
+xdut.x1.net1                          0.427096
+xdut.x1.x4.xxa1.xr1_15.rb             0.424717
+xdut.x1.x1.xxa1.int_0                 0.453789
+xdut.x1.x1.xxa1.xr1_0.rb               0.45141
+xdut.x1.x1.xxa1.int_1                 0.480483
+xdut.x1.x1.xxa1.xr1_1.rb              0.478103
+xdut.x1.x1.xxa1.int_2                 0.507176
+xdut.x1.x1.xxa1.xr1_2.rb              0.504797
+xdut.x1.x1.xxa1.int_3                 0.533869
+xdut.x1.x1.xxa1.xr1_3.rb               0.53149
+xdut.x1.x1.xxa1.int_4                 0.560563
+xdut.x1.x1.xxa1.xr1_4.rb              0.558184
+xdut.x1.x1.xxa1.int_5                 0.587256
+xdut.x1.x1.xxa1.xr1_5.rb              0.584877
+xdut.x1.x1.xxa1.int_6                  0.61395
+xdut.x1.x1.xxa1.xr1_6.rb              0.611571
+xdut.x1.x1.xxa1.int_7                 0.640643
+xdut.x1.x1.xxa1.xr1_7.rb              0.638264
+xdut.x1.x1.xxa1.int_8                 0.667337
+xdut.x1.x1.xxa1.xr1_8.rb              0.664958
+xdut.x1.x1.xxa1.int_9                  0.69403
+xdut.x1.x1.xxa1.xr1_9.rb              0.691651
+xdut.x1.x1.xxa1.int_10                0.720724
+xdut.x1.x1.xxa1.xr1_10.rb             0.718345
+xdut.x1.x1.xxa1.int_11                0.747417
+xdut.x1.x1.xxa1.xr1_11.rb             0.745038
+xdut.x1.x1.xxa1.int_12                0.774111
+xdut.x1.x1.xxa1.xr1_12.rb             0.771732
+xdut.x1.x1.xxa1.int_13                0.800804
+xdut.x1.x1.xxa1.xr1_13.rb             0.798425
+xdut.x1.x1.xxa1.int_14                0.827498
+xdut.x1.x1.xxa1.xr1_14.rb             0.825119
+xdut.x1.x1.xxa1.xr1_15.rb             0.851807
+vclamp#branch                     -2.36961e-05
+vdd#branch                         -0.00013367
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_31             =  1.605098e-07
+supply_31           =  -4.144324e-06
+volts_31            =  1.800000e+00
+early_31            =  1.605095e-07
+earlys_31           =  -4.144325e-06
+Doing analysis at TEMP = 32.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.611256
+xdut.vout                             0.895633
+xdut.vinn                             0.617756
+xdut.v_diode                          0.559976
+xdut.x2.xc1.a                         0.895618
+xdut.x2.xc1.b1                        0.895626
+xdut.x4.xxa1.int_0                    0.594857
+xdut.x4.xxa1.xr1_0.rb                 0.594761
+xdut.net1                             0.593778
+xdut.x4.xxa1.int_1                    0.595939
+xdut.x4.xxa1.xr1_1.rb                 0.595843
+xdut.x4.xxa1.int_2                    0.597023
+xdut.x4.xxa1.xr1_2.rb                 0.596927
+xdut.x4.xxa1.int_3                    0.598109
+xdut.x4.xxa1.xr1_3.rb                 0.598013
+xdut.x4.xxa1.int_4                    0.599198
+xdut.x4.xxa1.xr1_4.rb                 0.599101
+xdut.x4.xxa1.int_5                    0.600288
+xdut.x4.xxa1.xr1_5.rb                 0.600191
+xdut.x4.xxa1.int_6                    0.601381
+xdut.x4.xxa1.xr1_6.rb                 0.601284
+xdut.x4.xxa1.int_7                    0.602477
+xdut.x4.xxa1.xr1_7.rb                 0.602379
+xdut.x4.xxa1.int_8                    0.603575
+xdut.x4.xxa1.xr1_8.rb                 0.603477
+xdut.x4.xxa1.int_9                    0.604675
+xdut.x4.xxa1.xr1_9.rb                 0.604577
+xdut.x4.xxa1.int_10                   0.605778
+xdut.x4.xxa1.xr1_10.rb                 0.60568
+xdut.x4.xxa1.int_11                   0.606884
+xdut.x4.xxa1.xr1_11.rb                0.606786
+xdut.x4.xxa1.int_12                   0.607993
+xdut.x4.xxa1.xr1_12.rb                0.607894
+xdut.x4.xxa1.int_13                   0.609104
+xdut.x4.xxa1.xr1_13.rb                0.609005
+xdut.x4.xxa1.int_14                   0.610219
+xdut.x4.xxa1.xr1_14.rb                0.610119
+xdut.x4.xxa1.xr1_15.rb                0.611163
+xdut.x6.xxa1.int_0                    0.577787
+xdut.x6.xxa1.xr1_0.rb                 0.577693
+xdut.net2                             0.576733
+xdut.x6.xxa1.int_1                    0.578843
+xdut.x6.xxa1.xr1_1.rb                 0.578749
+xdut.x6.xxa1.int_2                      0.5799
+xdut.x6.xxa1.xr1_2.rb                 0.579806
+xdut.x6.xxa1.int_3                    0.580959
+xdut.x6.xxa1.xr1_3.rb                 0.580864
+xdut.x6.xxa1.int_4                    0.582018
+xdut.x6.xxa1.xr1_4.rb                 0.581924
+xdut.x6.xxa1.int_5                    0.583079
+xdut.x6.xxa1.xr1_5.rb                 0.582985
+xdut.x6.xxa1.int_6                    0.584142
+xdut.x6.xxa1.xr1_6.rb                 0.584047
+xdut.x6.xxa1.int_7                    0.585206
+xdut.x6.xxa1.xr1_7.rb                 0.585111
+xdut.x6.xxa1.int_8                    0.586271
+xdut.x6.xxa1.xr1_8.rb                 0.586177
+xdut.x6.xxa1.int_9                    0.587339
+xdut.x6.xxa1.xr1_9.rb                 0.587244
+xdut.x6.xxa1.int_10                   0.588407
+xdut.x6.xxa1.xr1_10.rb                0.588312
+xdut.x6.xxa1.int_11                   0.589478
+xdut.x6.xxa1.xr1_11.rb                0.589382
+xdut.x6.xxa1.int_12                    0.59055
+xdut.x6.xxa1.xr1_12.rb                0.590454
+xdut.x6.xxa1.int_13                   0.591624
+xdut.x6.xxa1.xr1_13.rb                0.591528
+xdut.x6.xxa1.int_14                     0.5927
+xdut.x6.xxa1.xr1_14.rb                0.592604
+xdut.x6.xxa1.xr1_15.rb                0.593682
+xdut.x7.xxa1.int_0                    0.561019
+xdut.x7.xxa1.xr1_0.rb                 0.560926
+xdut.x7.xxa1.int_1                    0.562062
+xdut.x7.xxa1.xr1_1.rb                 0.561969
+xdut.x7.xxa1.int_2                    0.563105
+xdut.x7.xxa1.xr1_2.rb                 0.563012
+xdut.x7.xxa1.int_3                    0.564149
+xdut.x7.xxa1.xr1_3.rb                 0.564056
+xdut.x7.xxa1.int_4                    0.565194
+xdut.x7.xxa1.xr1_4.rb                 0.565101
+xdut.x7.xxa1.int_5                    0.566239
+xdut.x7.xxa1.xr1_5.rb                 0.566146
+xdut.x7.xxa1.int_6                    0.567284
+xdut.x7.xxa1.xr1_6.rb                 0.567191
+xdut.x7.xxa1.int_7                    0.568331
+xdut.x7.xxa1.xr1_7.rb                 0.568238
+xdut.x7.xxa1.int_8                    0.569378
+xdut.x7.xxa1.xr1_8.rb                 0.569285
+xdut.x7.xxa1.int_9                    0.570426
+xdut.x7.xxa1.xr1_9.rb                 0.570333
+xdut.x7.xxa1.int_10                   0.571475
+xdut.x7.xxa1.xr1_10.rb                0.571381
+xdut.x7.xxa1.int_11                   0.572524
+xdut.x7.xxa1.xr1_11.rb                0.572431
+xdut.x7.xxa1.int_12                   0.573575
+xdut.x7.xxa1.xr1_12.rb                0.573481
+xdut.x7.xxa1.int_13                   0.574626
+xdut.x7.xxa1.xr1_13.rb                0.574533
+xdut.x7.xxa1.int_14                   0.575679
+xdut.x7.xxa1.xr1_14.rb                0.575585
+xdut.x7.xxa1.xr1_15.rb                0.576639
+xdut.x1.ota_cm_gate                   0.477183
+xdut.x1.ota_vdd                        1.47627
+xdut.x1.ib_gate                       0.855911
+xdut.x1.x4.xxa1.int_0                0.0267474
+xdut.x1.x4.xxa1.xr1_0.rb             0.0243655
+xdut.x1.x4.xxa1.int_1                0.0534948
+xdut.x1.x4.xxa1.xr1_1.rb             0.0511129
+xdut.x1.x4.xxa1.int_2                0.0802421
+xdut.x1.x4.xxa1.xr1_2.rb             0.0778602
+xdut.x1.x4.xxa1.int_3                  0.10699
+xdut.x1.x4.xxa1.xr1_3.rb              0.104608
+xdut.x1.x4.xxa1.int_4                 0.133737
+xdut.x1.x4.xxa1.xr1_4.rb              0.131355
+xdut.x1.x4.xxa1.int_5                 0.160484
+xdut.x1.x4.xxa1.xr1_5.rb              0.158102
+xdut.x1.x4.xxa1.int_6                 0.187232
+xdut.x1.x4.xxa1.xr1_6.rb               0.18485
+xdut.x1.x4.xxa1.int_7                 0.213979
+xdut.x1.x4.xxa1.xr1_7.rb              0.211597
+xdut.x1.x4.xxa1.int_8                 0.240726
+xdut.x1.x4.xxa1.xr1_8.rb              0.238345
+xdut.x1.x4.xxa1.int_9                 0.267474
+xdut.x1.x4.xxa1.xr1_9.rb              0.265092
+xdut.x1.x4.xxa1.int_10                0.294221
+xdut.x1.x4.xxa1.xr1_10.rb             0.291839
+xdut.x1.x4.xxa1.int_11                0.320969
+xdut.x1.x4.xxa1.xr1_11.rb             0.318587
+xdut.x1.x4.xxa1.int_12                0.347716
+xdut.x1.x4.xxa1.xr1_12.rb             0.345334
+xdut.x1.x4.xxa1.int_13                0.374463
+xdut.x1.x4.xxa1.xr1_13.rb             0.372081
+xdut.x1.x4.xxa1.int_14                0.401211
+xdut.x1.x4.xxa1.xr1_14.rb             0.398829
+xdut.x1.net1                          0.427958
+xdut.x1.x4.xxa1.xr1_15.rb             0.425576
+xdut.x1.x1.xxa1.int_0                 0.454705
+xdut.x1.x1.xxa1.xr1_0.rb              0.452324
+xdut.x1.x1.xxa1.int_1                 0.481453
+xdut.x1.x1.xxa1.xr1_1.rb              0.479071
+xdut.x1.x1.xxa1.int_2                   0.5082
+xdut.x1.x1.xxa1.xr1_2.rb              0.505818
+xdut.x1.x1.xxa1.int_3                 0.534948
+xdut.x1.x1.xxa1.xr1_3.rb              0.532566
+xdut.x1.x1.xxa1.int_4                 0.561695
+xdut.x1.x1.xxa1.xr1_4.rb              0.559313
+xdut.x1.x1.xxa1.int_5                 0.588442
+xdut.x1.x1.xxa1.xr1_5.rb               0.58606
+xdut.x1.x1.xxa1.int_6                  0.61519
+xdut.x1.x1.xxa1.xr1_6.rb              0.612808
+xdut.x1.x1.xxa1.int_7                 0.641937
+xdut.x1.x1.xxa1.xr1_7.rb              0.639555
+xdut.x1.x1.xxa1.int_8                 0.668684
+xdut.x1.x1.xxa1.xr1_8.rb              0.666303
+xdut.x1.x1.xxa1.int_9                 0.695432
+xdut.x1.x1.xxa1.xr1_9.rb               0.69305
+xdut.x1.x1.xxa1.int_10                0.722179
+xdut.x1.x1.xxa1.xr1_10.rb             0.719797
+xdut.x1.x1.xxa1.int_11                0.748927
+xdut.x1.x1.xxa1.xr1_11.rb             0.746545
+xdut.x1.x1.xxa1.int_12                0.775674
+xdut.x1.x1.xxa1.xr1_12.rb             0.773292
+xdut.x1.x1.xxa1.int_13                0.802421
+xdut.x1.x1.xxa1.xr1_13.rb             0.800039
+xdut.x1.x1.xxa1.int_14                0.829169
+xdut.x1.x1.xxa1.xr1_14.rb             0.826787
+xdut.x1.x1.xxa1.xr1_15.rb             0.853529
+vclamp#branch                     -2.37504e-05
+vdd#branch                        -0.000133905
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_32             =  1.610118e-07
+supply_32           =  -4.151754e-06
+volts_32            =  1.800000e+00
+early_32            =  1.610114e-07
+earlys_32           =  -4.151755e-06
+Doing analysis at TEMP = 33.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.609901
+xdut.vout                             0.896579
+xdut.vinn                             0.616155
+xdut.v_diode                          0.557871
+xdut.x2.xc1.a                         0.896563
+xdut.x2.xc1.b1                        0.896571
+xdut.x4.xxa1.int_0                    0.593235
+xdut.x4.xxa1.xr1_0.rb                 0.593138
+xdut.net1                             0.592139
+xdut.x4.xxa1.int_1                    0.594334
+xdut.x4.xxa1.xr1_1.rb                 0.594236
+xdut.x4.xxa1.int_2                    0.595435
+xdut.x4.xxa1.xr1_2.rb                 0.595337
+xdut.x4.xxa1.int_3                    0.596538
+xdut.x4.xxa1.xr1_3.rb                  0.59644
+xdut.x4.xxa1.int_4                    0.597643
+xdut.x4.xxa1.xr1_4.rb                 0.597545
+xdut.x4.xxa1.int_5                    0.598751
+xdut.x4.xxa1.xr1_5.rb                 0.598653
+xdut.x4.xxa1.int_6                    0.599862
+xdut.x4.xxa1.xr1_6.rb                 0.599763
+xdut.x4.xxa1.int_7                    0.600975
+xdut.x4.xxa1.xr1_7.rb                 0.600876
+xdut.x4.xxa1.int_8                    0.602091
+xdut.x4.xxa1.xr1_8.rb                 0.601992
+xdut.x4.xxa1.int_9                    0.603209
+xdut.x4.xxa1.xr1_9.rb                  0.60311
+xdut.x4.xxa1.int_10                   0.604331
+xdut.x4.xxa1.xr1_10.rb                0.604231
+xdut.x4.xxa1.int_11                   0.605455
+xdut.x4.xxa1.xr1_11.rb                0.605355
+xdut.x4.xxa1.int_12                   0.606582
+xdut.x4.xxa1.xr1_12.rb                0.606481
+xdut.x4.xxa1.int_13                   0.607712
+xdut.x4.xxa1.xr1_13.rb                0.607611
+xdut.x4.xxa1.int_14                   0.608845
+xdut.x4.xxa1.xr1_14.rb                0.608744
+xdut.x4.xxa1.xr1_15.rb                0.609807
+xdut.x6.xxa1.int_0                    0.575916
+xdut.x6.xxa1.xr1_0.rb                 0.575821
+xdut.net2                             0.574846
+xdut.x6.xxa1.int_1                    0.576986
+xdut.x6.xxa1.xr1_1.rb                 0.576891
+xdut.x6.xxa1.int_2                    0.578058
+xdut.x6.xxa1.xr1_2.rb                 0.577963
+xdut.x6.xxa1.int_3                    0.579131
+xdut.x6.xxa1.xr1_3.rb                 0.579036
+xdut.x6.xxa1.int_4                    0.580206
+xdut.x6.xxa1.xr1_4.rb                  0.58011
+xdut.x6.xxa1.int_5                    0.581282
+xdut.x6.xxa1.xr1_5.rb                 0.581187
+xdut.x6.xxa1.int_6                     0.58236
+xdut.x6.xxa1.xr1_6.rb                 0.582264
+xdut.x6.xxa1.int_7                    0.583439
+xdut.x6.xxa1.xr1_7.rb                 0.583343
+xdut.x6.xxa1.int_8                     0.58452
+xdut.x6.xxa1.xr1_8.rb                 0.584424
+xdut.x6.xxa1.int_9                    0.585603
+xdut.x6.xxa1.xr1_9.rb                 0.585507
+xdut.x6.xxa1.int_10                   0.586688
+xdut.x6.xxa1.xr1_10.rb                0.586591
+xdut.x6.xxa1.int_11                   0.587774
+xdut.x6.xxa1.xr1_11.rb                0.587677
+xdut.x6.xxa1.int_12                   0.588862
+xdut.x6.xxa1.xr1_12.rb                0.588765
+xdut.x6.xxa1.int_13                   0.589952
+xdut.x6.xxa1.xr1_13.rb                0.589855
+xdut.x6.xxa1.int_14                   0.591045
+xdut.x6.xxa1.xr1_14.rb                0.590947
+xdut.x6.xxa1.xr1_15.rb                0.592042
+xdut.x7.xxa1.int_0                    0.558927
+xdut.x7.xxa1.xr1_0.rb                 0.558833
+xdut.x7.xxa1.int_1                    0.559983
+xdut.x7.xxa1.xr1_1.rb                 0.559889
+xdut.x7.xxa1.int_2                     0.56104
+xdut.x7.xxa1.xr1_2.rb                 0.560946
+xdut.x7.xxa1.int_3                    0.562097
+xdut.x7.xxa1.xr1_3.rb                 0.562003
+xdut.x7.xxa1.int_4                    0.563155
+xdut.x7.xxa1.xr1_4.rb                  0.56306
+xdut.x7.xxa1.int_5                    0.564213
+xdut.x7.xxa1.xr1_5.rb                 0.564119
+xdut.x7.xxa1.int_6                    0.565272
+xdut.x7.xxa1.xr1_6.rb                 0.565178
+xdut.x7.xxa1.int_7                    0.566332
+xdut.x7.xxa1.xr1_7.rb                 0.566238
+xdut.x7.xxa1.int_8                    0.567393
+xdut.x7.xxa1.xr1_8.rb                 0.567299
+xdut.x7.xxa1.int_9                    0.568455
+xdut.x7.xxa1.xr1_9.rb                  0.56836
+xdut.x7.xxa1.int_10                   0.569517
+xdut.x7.xxa1.xr1_10.rb                0.569423
+xdut.x7.xxa1.int_11                   0.570581
+xdut.x7.xxa1.xr1_11.rb                0.570486
+xdut.x7.xxa1.int_12                   0.571646
+xdut.x7.xxa1.xr1_12.rb                0.571551
+xdut.x7.xxa1.int_13                   0.572712
+xdut.x7.xxa1.xr1_13.rb                0.572617
+xdut.x7.xxa1.int_14                   0.573778
+xdut.x7.xxa1.xr1_14.rb                0.573683
+xdut.x7.xxa1.xr1_15.rb                0.574751
+xdut.x1.ota_cm_gate                   0.476329
+xdut.x1.ota_vdd                        1.47286
+xdut.x1.ib_gate                       0.857636
+xdut.x1.x4.xxa1.int_0                0.0268013
+xdut.x1.x4.xxa1.xr1_0.rb             0.0244165
+xdut.x1.x4.xxa1.int_1                0.0536026
+xdut.x1.x4.xxa1.xr1_1.rb             0.0512178
+xdut.x1.x4.xxa1.int_2                0.0804039
+xdut.x1.x4.xxa1.xr1_2.rb             0.0780191
+xdut.x1.x4.xxa1.int_3                 0.107205
+xdut.x1.x4.xxa1.xr1_3.rb               0.10482
+xdut.x1.x4.xxa1.int_4                 0.134006
+xdut.x1.x4.xxa1.xr1_4.rb              0.131622
+xdut.x1.x4.xxa1.int_5                 0.160808
+xdut.x1.x4.xxa1.xr1_5.rb              0.158423
+xdut.x1.x4.xxa1.int_6                 0.187609
+xdut.x1.x4.xxa1.xr1_6.rb              0.185224
+xdut.x1.x4.xxa1.int_7                  0.21441
+xdut.x1.x4.xxa1.xr1_7.rb              0.212026
+xdut.x1.x4.xxa1.int_8                 0.241212
+xdut.x1.x4.xxa1.xr1_8.rb              0.238827
+xdut.x1.x4.xxa1.int_9                 0.268013
+xdut.x1.x4.xxa1.xr1_9.rb              0.265628
+xdut.x1.x4.xxa1.int_10                0.294814
+xdut.x1.x4.xxa1.xr1_10.rb             0.292429
+xdut.x1.x4.xxa1.int_11                0.321615
+xdut.x1.x4.xxa1.xr1_11.rb             0.319231
+xdut.x1.x4.xxa1.int_12                0.348417
+xdut.x1.x4.xxa1.xr1_12.rb             0.346032
+xdut.x1.x4.xxa1.int_13                0.375218
+xdut.x1.x4.xxa1.xr1_13.rb             0.372833
+xdut.x1.x4.xxa1.int_14                0.402019
+xdut.x1.x4.xxa1.xr1_14.rb             0.399635
+xdut.x1.net1                          0.428821
+xdut.x1.x4.xxa1.xr1_15.rb             0.426436
+xdut.x1.x1.xxa1.int_0                 0.455622
+xdut.x1.x1.xxa1.xr1_0.rb              0.453237
+xdut.x1.x1.xxa1.int_1                 0.482423
+xdut.x1.x1.xxa1.xr1_1.rb              0.480038
+xdut.x1.x1.xxa1.int_2                 0.509224
+xdut.x1.x1.xxa1.xr1_2.rb               0.50684
+xdut.x1.x1.xxa1.int_3                 0.536026
+xdut.x1.x1.xxa1.xr1_3.rb              0.533641
+xdut.x1.x1.xxa1.int_4                 0.562827
+xdut.x1.x1.xxa1.xr1_4.rb              0.560442
+xdut.x1.x1.xxa1.int_5                 0.589628
+xdut.x1.x1.xxa1.xr1_5.rb              0.587244
+xdut.x1.x1.xxa1.int_6                  0.61643
+xdut.x1.x1.xxa1.xr1_6.rb              0.614045
+xdut.x1.x1.xxa1.int_7                 0.643231
+xdut.x1.x1.xxa1.xr1_7.rb              0.640846
+xdut.x1.x1.xxa1.int_8                 0.670032
+xdut.x1.x1.xxa1.xr1_8.rb              0.667647
+xdut.x1.x1.xxa1.int_9                 0.696833
+xdut.x1.x1.xxa1.xr1_9.rb              0.694449
+xdut.x1.x1.xxa1.int_10                0.723635
+xdut.x1.x1.xxa1.xr1_10.rb              0.72125
+xdut.x1.x1.xxa1.int_11                0.750436
+xdut.x1.x1.xxa1.xr1_11.rb             0.748051
+xdut.x1.x1.xxa1.int_12                0.777237
+xdut.x1.x1.xxa1.xr1_12.rb             0.774853
+xdut.x1.x1.xxa1.int_13                0.804039
+xdut.x1.x1.xxa1.xr1_13.rb             0.801654
+xdut.x1.x1.xxa1.int_14                 0.83084
+xdut.x1.x1.xxa1.xr1_14.rb             0.828455
+xdut.x1.x1.xxa1.xr1_15.rb             0.855251
+vclamp#branch                     -2.38046e-05
+vdd#branch                         -0.00013414
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_33             =  1.615128e-07
+supply_33           =  -4.159160e-06
+volts_33            =  1.800000e+00
+early_33            =  1.615124e-07
+earlys_33           =  -4.159161e-06
+Doing analysis at TEMP = 34.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                              0.60857
+xdut.vout                             0.897539
+xdut.vinn                             0.614546
+xdut.v_diode                          0.555779
+xdut.x2.xc1.a                         0.897524
+xdut.x2.xc1.b1                        0.897531
+xdut.x4.xxa1.int_0                    0.591635
+xdut.x4.xxa1.xr1_0.rb                 0.591536
+xdut.net1                             0.590522
+xdut.x4.xxa1.int_1                    0.592751
+xdut.x4.xxa1.xr1_1.rb                 0.592651
+xdut.x4.xxa1.int_2                    0.593869
+xdut.x4.xxa1.xr1_2.rb                 0.593769
+xdut.x4.xxa1.int_3                    0.594989
+xdut.x4.xxa1.xr1_3.rb                 0.594889
+xdut.x4.xxa1.int_4                    0.596112
+xdut.x4.xxa1.xr1_4.rb                 0.596012
+xdut.x4.xxa1.int_5                    0.597237
+xdut.x4.xxa1.xr1_5.rb                 0.597137
+xdut.x4.xxa1.int_6                    0.598365
+xdut.x4.xxa1.xr1_6.rb                 0.598265
+xdut.x4.xxa1.int_7                    0.599496
+xdut.x4.xxa1.xr1_7.rb                 0.599396
+xdut.x4.xxa1.int_8                     0.60063
+xdut.x4.xxa1.xr1_8.rb                 0.600529
+xdut.x4.xxa1.int_9                    0.601766
+xdut.x4.xxa1.xr1_9.rb                 0.601665
+xdut.x4.xxa1.int_10                   0.602906
+xdut.x4.xxa1.xr1_10.rb                0.602804
+xdut.x4.xxa1.int_11                   0.604048
+xdut.x4.xxa1.xr1_11.rb                0.603947
+xdut.x4.xxa1.int_12                   0.605194
+xdut.x4.xxa1.xr1_12.rb                0.605092
+xdut.x4.xxa1.int_13                   0.606342
+xdut.x4.xxa1.xr1_13.rb                 0.60624
+xdut.x4.xxa1.int_14                   0.607494
+xdut.x4.xxa1.xr1_14.rb                0.607392
+xdut.x4.xxa1.xr1_15.rb                0.608474
+xdut.x6.xxa1.int_0                    0.574062
+xdut.x6.xxa1.xr1_0.rb                 0.573966
+xdut.net2                             0.572978
+xdut.x6.xxa1.int_1                    0.575148
+xdut.x6.xxa1.xr1_1.rb                 0.575051
+xdut.x6.xxa1.int_2                    0.576235
+xdut.x6.xxa1.xr1_2.rb                 0.576138
+xdut.x6.xxa1.int_3                    0.577323
+xdut.x6.xxa1.xr1_3.rb                 0.577226
+xdut.x6.xxa1.int_4                    0.578413
+xdut.x6.xxa1.xr1_4.rb                 0.578316
+xdut.x6.xxa1.int_5                    0.579505
+xdut.x6.xxa1.xr1_5.rb                 0.579408
+xdut.x6.xxa1.int_6                    0.580598
+xdut.x6.xxa1.xr1_6.rb                 0.580501
+xdut.x6.xxa1.int_7                    0.581693
+xdut.x6.xxa1.xr1_7.rb                 0.581596
+xdut.x6.xxa1.int_8                     0.58279
+xdut.x6.xxa1.xr1_8.rb                 0.582692
+xdut.x6.xxa1.int_9                    0.583888
+xdut.x6.xxa1.xr1_9.rb                 0.583791
+xdut.x6.xxa1.int_10                   0.584989
+xdut.x6.xxa1.xr1_10.rb                0.584891
+xdut.x6.xxa1.int_11                   0.586091
+xdut.x6.xxa1.xr1_11.rb                0.585993
+xdut.x6.xxa1.int_12                   0.587196
+xdut.x6.xxa1.xr1_12.rb                0.587098
+xdut.x6.xxa1.int_13                   0.588302
+xdut.x6.xxa1.xr1_13.rb                0.588204
+xdut.x6.xxa1.int_14                   0.589411
+xdut.x6.xxa1.xr1_14.rb                0.589312
+xdut.x6.xxa1.xr1_15.rb                0.590423
+xdut.x7.xxa1.int_0                    0.556848
+xdut.x7.xxa1.xr1_0.rb                 0.556753
+xdut.x7.xxa1.int_1                    0.557918
+xdut.x7.xxa1.xr1_1.rb                 0.557823
+xdut.x7.xxa1.int_2                    0.558988
+xdut.x7.xxa1.xr1_2.rb                 0.558893
+xdut.x7.xxa1.int_3                    0.560059
+xdut.x7.xxa1.xr1_3.rb                 0.559963
+xdut.x7.xxa1.int_4                     0.56113
+xdut.x7.xxa1.xr1_4.rb                 0.561035
+xdut.x7.xxa1.int_5                    0.562202
+xdut.x7.xxa1.xr1_5.rb                 0.562107
+xdut.x7.xxa1.int_6                    0.563275
+xdut.x7.xxa1.xr1_6.rb                  0.56318
+xdut.x7.xxa1.int_7                    0.564349
+xdut.x7.xxa1.xr1_7.rb                 0.564254
+xdut.x7.xxa1.int_8                    0.565424
+xdut.x7.xxa1.xr1_8.rb                 0.565329
+xdut.x7.xxa1.int_9                      0.5665
+xdut.x7.xxa1.xr1_9.rb                 0.566404
+xdut.x7.xxa1.int_10                   0.567577
+xdut.x7.xxa1.xr1_10.rb                0.567481
+xdut.x7.xxa1.int_11                   0.568655
+xdut.x7.xxa1.xr1_11.rb                0.568559
+xdut.x7.xxa1.int_12                   0.569734
+xdut.x7.xxa1.xr1_12.rb                0.569638
+xdut.x7.xxa1.int_13                   0.570814
+xdut.x7.xxa1.xr1_13.rb                0.570718
+xdut.x7.xxa1.int_14                   0.571895
+xdut.x7.xxa1.xr1_14.rb                0.571799
+xdut.x7.xxa1.xr1_15.rb                0.572882
+xdut.x1.ota_cm_gate                   0.475464
+xdut.x1.ota_vdd                        1.46946
+xdut.x1.ib_gate                       0.859361
+xdut.x1.x4.xxa1.int_0                0.0268552
+xdut.x1.x4.xxa1.xr1_0.rb             0.0244675
+xdut.x1.x4.xxa1.int_1                0.0537104
+xdut.x1.x4.xxa1.xr1_1.rb             0.0513227
+xdut.x1.x4.xxa1.int_2                0.0805656
+xdut.x1.x4.xxa1.xr1_2.rb             0.0781779
+xdut.x1.x4.xxa1.int_3                 0.107421
+xdut.x1.x4.xxa1.xr1_3.rb              0.105033
+xdut.x1.x4.xxa1.int_4                 0.134276
+xdut.x1.x4.xxa1.xr1_4.rb              0.131888
+xdut.x1.x4.xxa1.int_5                 0.161131
+xdut.x1.x4.xxa1.xr1_5.rb              0.158743
+xdut.x1.x4.xxa1.int_6                 0.187986
+xdut.x1.x4.xxa1.xr1_6.rb              0.185599
+xdut.x1.x4.xxa1.int_7                 0.214842
+xdut.x1.x4.xxa1.xr1_7.rb              0.212454
+xdut.x1.x4.xxa1.int_8                 0.241697
+xdut.x1.x4.xxa1.xr1_8.rb              0.239309
+xdut.x1.x4.xxa1.int_9                 0.268552
+xdut.x1.x4.xxa1.xr1_9.rb              0.266164
+xdut.x1.x4.xxa1.int_10                0.295407
+xdut.x1.x4.xxa1.xr1_10.rb             0.293019
+xdut.x1.x4.xxa1.int_11                0.322262
+xdut.x1.x4.xxa1.xr1_11.rb             0.319875
+xdut.x1.x4.xxa1.int_12                0.349118
+xdut.x1.x4.xxa1.xr1_12.rb              0.34673
+xdut.x1.x4.xxa1.int_13                0.375973
+xdut.x1.x4.xxa1.xr1_13.rb             0.373585
+xdut.x1.x4.xxa1.int_14                0.402828
+xdut.x1.x4.xxa1.xr1_14.rb              0.40044
+xdut.x1.net1                          0.429683
+xdut.x1.x4.xxa1.xr1_15.rb             0.427295
+xdut.x1.x1.xxa1.int_0                 0.456538
+xdut.x1.x1.xxa1.xr1_0.rb              0.454151
+xdut.x1.x1.xxa1.int_1                 0.483393
+xdut.x1.x1.xxa1.xr1_1.rb              0.481006
+xdut.x1.x1.xxa1.int_2                 0.510249
+xdut.x1.x1.xxa1.xr1_2.rb              0.507861
+xdut.x1.x1.xxa1.int_3                 0.537104
+xdut.x1.x1.xxa1.xr1_3.rb              0.534716
+xdut.x1.x1.xxa1.int_4                 0.563959
+xdut.x1.x1.xxa1.xr1_4.rb              0.561571
+xdut.x1.x1.xxa1.int_5                 0.590814
+xdut.x1.x1.xxa1.xr1_5.rb              0.588427
+xdut.x1.x1.xxa1.int_6                 0.617669
+xdut.x1.x1.xxa1.xr1_6.rb              0.615282
+xdut.x1.x1.xxa1.int_7                 0.644525
+xdut.x1.x1.xxa1.xr1_7.rb              0.642137
+xdut.x1.x1.xxa1.int_8                  0.67138
+xdut.x1.x1.xxa1.xr1_8.rb              0.668992
+xdut.x1.x1.xxa1.int_9                 0.698235
+xdut.x1.x1.xxa1.xr1_9.rb              0.695847
+xdut.x1.x1.xxa1.int_10                 0.72509
+xdut.x1.x1.xxa1.xr1_10.rb             0.722703
+xdut.x1.x1.xxa1.int_11                0.751945
+xdut.x1.x1.xxa1.xr1_11.rb             0.749558
+xdut.x1.x1.xxa1.int_12                0.778801
+xdut.x1.x1.xxa1.xr1_12.rb             0.776413
+xdut.x1.x1.xxa1.int_13                0.805656
+xdut.x1.x1.xxa1.xr1_13.rb             0.803268
+xdut.x1.x1.xxa1.int_14                0.832511
+xdut.x1.x1.xxa1.xr1_14.rb             0.830123
+xdut.x1.x1.xxa1.xr1_15.rb             0.856973
+vclamp#branch                     -2.38585e-05
+vdd#branch                        -0.000134375
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_34             =  1.620127e-07
+supply_34           =  -4.166541e-06
+volts_34            =  1.800000e+00
+early_34            =  1.620124e-07
+earlys_34           =  -4.166542e-06
+Doing analysis at TEMP = 35.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.607262
+xdut.vout                             0.898512
+xdut.vinn                             0.612931
+xdut.v_diode                            0.5537
+xdut.x2.xc1.a                         0.898496
+xdut.x2.xc1.b1                        0.898504
+xdut.x4.xxa1.int_0                    0.590057
+xdut.x4.xxa1.xr1_0.rb                 0.589957
+xdut.net1                             0.588927
+xdut.x4.xxa1.int_1                     0.59119
+xdut.x4.xxa1.xr1_1.rb                 0.591089
+xdut.x4.xxa1.int_2                    0.592325
+xdut.x4.xxa1.xr1_2.rb                 0.592224
+xdut.x4.xxa1.int_3                    0.593463
+xdut.x4.xxa1.xr1_3.rb                 0.593361
+xdut.x4.xxa1.int_4                    0.594603
+xdut.x4.xxa1.xr1_4.rb                 0.594502
+xdut.x4.xxa1.int_5                    0.595746
+xdut.x4.xxa1.xr1_5.rb                 0.595644
+xdut.x4.xxa1.int_6                    0.596892
+xdut.x4.xxa1.xr1_6.rb                  0.59679
+xdut.x4.xxa1.int_7                    0.598041
+xdut.x4.xxa1.xr1_7.rb                 0.597939
+xdut.x4.xxa1.int_8                    0.599192
+xdut.x4.xxa1.xr1_8.rb                  0.59909
+xdut.x4.xxa1.int_9                    0.600347
+xdut.x4.xxa1.xr1_9.rb                 0.600244
+xdut.x4.xxa1.int_10                   0.601505
+xdut.x4.xxa1.xr1_10.rb                0.601402
+xdut.x4.xxa1.int_11                   0.602665
+xdut.x4.xxa1.xr1_11.rb                0.602562
+xdut.x4.xxa1.int_12                   0.603829
+xdut.x4.xxa1.xr1_12.rb                0.603726
+xdut.x4.xxa1.int_13                   0.604997
+xdut.x4.xxa1.xr1_13.rb                0.604893
+xdut.x4.xxa1.int_14                   0.606167
+xdut.x4.xxa1.xr1_14.rb                0.606063
+xdut.x4.xxa1.xr1_15.rb                0.607165
+xdut.x6.xxa1.int_0                    0.572227
+xdut.x6.xxa1.xr1_0.rb                 0.572129
+xdut.net2                             0.571128
+xdut.x6.xxa1.int_1                    0.573328
+xdut.x6.xxa1.xr1_1.rb                  0.57323
+xdut.x6.xxa1.int_2                     0.57443
+xdut.x6.xxa1.xr1_2.rb                 0.574332
+xdut.x6.xxa1.int_3                    0.575534
+xdut.x6.xxa1.xr1_3.rb                 0.575436
+xdut.x6.xxa1.int_4                    0.576639
+xdut.x6.xxa1.xr1_4.rb                 0.576541
+xdut.x6.xxa1.int_5                    0.577747
+xdut.x6.xxa1.xr1_5.rb                 0.577648
+xdut.x6.xxa1.int_6                    0.578856
+xdut.x6.xxa1.xr1_6.rb                 0.578757
+xdut.x6.xxa1.int_7                    0.579967
+xdut.x6.xxa1.xr1_7.rb                 0.579868
+xdut.x6.xxa1.int_8                    0.581079
+xdut.x6.xxa1.xr1_8.rb                 0.580981
+xdut.x6.xxa1.int_9                    0.582194
+xdut.x6.xxa1.xr1_9.rb                 0.582095
+xdut.x6.xxa1.int_10                   0.583311
+xdut.x6.xxa1.xr1_10.rb                0.583212
+xdut.x6.xxa1.int_11                    0.58443
+xdut.x6.xxa1.xr1_11.rb                 0.58433
+xdut.x6.xxa1.int_12                   0.585551
+xdut.x6.xxa1.xr1_12.rb                0.585451
+xdut.x6.xxa1.int_13                   0.586674
+xdut.x6.xxa1.xr1_13.rb                0.586574
+xdut.x6.xxa1.int_14                   0.587799
+xdut.x6.xxa1.xr1_14.rb                0.587699
+xdut.x6.xxa1.xr1_15.rb                0.588827
+xdut.x7.xxa1.int_0                    0.554783
+xdut.x7.xxa1.xr1_0.rb                 0.554686
+xdut.x7.xxa1.int_1                    0.555866
+xdut.x7.xxa1.xr1_1.rb                  0.55577
+xdut.x7.xxa1.int_2                     0.55695
+xdut.x7.xxa1.xr1_2.rb                 0.556853
+xdut.x7.xxa1.int_3                    0.558034
+xdut.x7.xxa1.xr1_3.rb                 0.557938
+xdut.x7.xxa1.int_4                     0.55912
+xdut.x7.xxa1.xr1_4.rb                 0.559023
+xdut.x7.xxa1.int_5                    0.560206
+xdut.x7.xxa1.xr1_5.rb                  0.56011
+xdut.x7.xxa1.int_6                    0.561293
+xdut.x7.xxa1.xr1_6.rb                 0.561197
+xdut.x7.xxa1.int_7                    0.562382
+xdut.x7.xxa1.xr1_7.rb                 0.562285
+xdut.x7.xxa1.int_8                    0.563471
+xdut.x7.xxa1.xr1_8.rb                 0.563374
+xdut.x7.xxa1.int_9                    0.564561
+xdut.x7.xxa1.xr1_9.rb                 0.564464
+xdut.x7.xxa1.int_10                   0.565652
+xdut.x7.xxa1.xr1_10.rb                0.565555
+xdut.x7.xxa1.int_11                   0.566745
+xdut.x7.xxa1.xr1_11.rb                0.566648
+xdut.x7.xxa1.int_12                   0.567839
+xdut.x7.xxa1.xr1_12.rb                0.567742
+xdut.x7.xxa1.int_13                   0.568934
+xdut.x7.xxa1.xr1_13.rb                0.568836
+xdut.x7.xxa1.int_14                    0.57003
+xdut.x7.xxa1.xr1_14.rb                0.569933
+xdut.x7.xxa1.xr1_15.rb                 0.57103
+xdut.x1.ota_cm_gate                   0.474588
+xdut.x1.ota_vdd                        1.46608
+xdut.x1.ib_gate                       0.861086
+xdut.x1.x4.xxa1.int_0                0.0269091
+xdut.x1.x4.xxa1.xr1_0.rb             0.0245185
+xdut.x1.x4.xxa1.int_1                0.0538182
+xdut.x1.x4.xxa1.xr1_1.rb             0.0514276
+xdut.x1.x4.xxa1.int_2                0.0807273
+xdut.x1.x4.xxa1.xr1_2.rb             0.0783367
+xdut.x1.x4.xxa1.int_3                 0.107636
+xdut.x1.x4.xxa1.xr1_3.rb              0.105246
+xdut.x1.x4.xxa1.int_4                 0.134546
+xdut.x1.x4.xxa1.xr1_4.rb              0.132155
+xdut.x1.x4.xxa1.int_5                 0.161455
+xdut.x1.x4.xxa1.xr1_5.rb              0.159064
+xdut.x1.x4.xxa1.int_6                 0.188364
+xdut.x1.x4.xxa1.xr1_6.rb              0.185973
+xdut.x1.x4.xxa1.int_7                 0.215273
+xdut.x1.x4.xxa1.xr1_7.rb              0.212882
+xdut.x1.x4.xxa1.int_8                 0.242182
+xdut.x1.x4.xxa1.xr1_8.rb              0.239791
+xdut.x1.x4.xxa1.int_9                 0.269091
+xdut.x1.x4.xxa1.xr1_9.rb                0.2667
+xdut.x1.x4.xxa1.int_10                   0.296
+xdut.x1.x4.xxa1.xr1_10.rb              0.29361
+xdut.x1.x4.xxa1.int_11                0.322909
+xdut.x1.x4.xxa1.xr1_11.rb             0.320519
+xdut.x1.x4.xxa1.int_12                0.349818
+xdut.x1.x4.xxa1.xr1_12.rb             0.347428
+xdut.x1.x4.xxa1.int_13                0.376727
+xdut.x1.x4.xxa1.xr1_13.rb             0.374337
+xdut.x1.x4.xxa1.int_14                0.403637
+xdut.x1.x4.xxa1.xr1_14.rb             0.401246
+xdut.x1.net1                          0.430546
+xdut.x1.x4.xxa1.xr1_15.rb             0.428155
+xdut.x1.x1.xxa1.int_0                 0.457455
+xdut.x1.x1.xxa1.xr1_0.rb              0.455064
+xdut.x1.x1.xxa1.int_1                 0.484364
+xdut.x1.x1.xxa1.xr1_1.rb              0.481973
+xdut.x1.x1.xxa1.int_2                 0.511273
+xdut.x1.x1.xxa1.xr1_2.rb              0.508882
+xdut.x1.x1.xxa1.int_3                 0.538182
+xdut.x1.x1.xxa1.xr1_3.rb              0.535791
+xdut.x1.x1.xxa1.int_4                 0.565091
+xdut.x1.x1.xxa1.xr1_4.rb              0.562701
+xdut.x1.x1.xxa1.int_5                    0.592
+xdut.x1.x1.xxa1.xr1_5.rb               0.58961
+xdut.x1.x1.xxa1.int_6                 0.618909
+xdut.x1.x1.xxa1.xr1_6.rb              0.616519
+xdut.x1.x1.xxa1.int_7                 0.645818
+xdut.x1.x1.xxa1.xr1_7.rb              0.643428
+xdut.x1.x1.xxa1.int_8                 0.672728
+xdut.x1.x1.xxa1.xr1_8.rb              0.670337
+xdut.x1.x1.xxa1.int_9                 0.699637
+xdut.x1.x1.xxa1.xr1_9.rb              0.697246
+xdut.x1.x1.xxa1.int_10                0.726546
+xdut.x1.x1.xxa1.xr1_10.rb             0.724155
+xdut.x1.x1.xxa1.int_11                0.753455
+xdut.x1.x1.xxa1.xr1_11.rb             0.751064
+xdut.x1.x1.xxa1.int_12                0.780364
+xdut.x1.x1.xxa1.xr1_12.rb             0.777973
+xdut.x1.x1.xxa1.int_13                0.807273
+xdut.x1.x1.xxa1.xr1_13.rb             0.804882
+xdut.x1.x1.xxa1.int_14                0.834182
+xdut.x1.x1.xxa1.xr1_14.rb             0.831792
+xdut.x1.x1.xxa1.xr1_15.rb             0.858696
+vclamp#branch                     -2.39122e-05
+vdd#branch                         -0.00013461
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_35             =  1.625117e-07
+supply_35           =  -4.173897e-06
+volts_35            =  1.800000e+00
+early_35            =  1.625114e-07
+earlys_35           =  -4.173898e-06
+Doing analysis at TEMP = 36.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.605971
+xdut.vout                             0.899504
+xdut.vinn                             0.611304
+xdut.v_diode                          0.551631
+xdut.x2.xc1.a                         0.899489
+xdut.x2.xc1.b1                        0.899497
+xdut.x4.xxa1.int_0                    0.588496
+xdut.x4.xxa1.xr1_0.rb                 0.588394
+xdut.net1                             0.587348
+xdut.x4.xxa1.int_1                    0.589645
+xdut.x4.xxa1.xr1_1.rb                 0.589543
+xdut.x4.xxa1.int_2                    0.590798
+xdut.x4.xxa1.xr1_2.rb                 0.590695
+xdut.x4.xxa1.int_3                    0.591953
+xdut.x4.xxa1.xr1_3.rb                  0.59185
+xdut.x4.xxa1.int_4                    0.593111
+xdut.x4.xxa1.xr1_4.rb                 0.593008
+xdut.x4.xxa1.int_5                    0.594271
+xdut.x4.xxa1.xr1_5.rb                 0.594168
+xdut.x4.xxa1.int_6                    0.595435
+xdut.x4.xxa1.xr1_6.rb                 0.595332
+xdut.x4.xxa1.int_7                    0.596602
+xdut.x4.xxa1.xr1_7.rb                 0.596498
+xdut.x4.xxa1.int_8                    0.597771
+xdut.x4.xxa1.xr1_8.rb                 0.597667
+xdut.x4.xxa1.int_9                    0.598944
+xdut.x4.xxa1.xr1_9.rb                  0.59884
+xdut.x4.xxa1.int_10                    0.60012
+xdut.x4.xxa1.xr1_10.rb                0.600016
+xdut.x4.xxa1.int_11                   0.601299
+xdut.x4.xxa1.xr1_11.rb                0.601194
+xdut.x4.xxa1.int_12                   0.602482
+xdut.x4.xxa1.xr1_12.rb                0.602377
+xdut.x4.xxa1.int_13                   0.603668
+xdut.x4.xxa1.xr1_13.rb                0.603562
+xdut.x4.xxa1.int_14                   0.604857
+xdut.x4.xxa1.xr1_14.rb                0.604751
+xdut.x4.xxa1.xr1_15.rb                0.605872
+xdut.x6.xxa1.int_0                    0.570407
+xdut.x6.xxa1.xr1_0.rb                 0.570308
+xdut.net2                             0.569292
+xdut.x6.xxa1.int_1                    0.571523
+xdut.x6.xxa1.xr1_1.rb                 0.571424
+xdut.x6.xxa1.int_2                     0.57264
+xdut.x6.xxa1.xr1_2.rb                 0.572541
+xdut.x6.xxa1.int_3                     0.57376
+xdut.x6.xxa1.xr1_3.rb                 0.573661
+xdut.x6.xxa1.int_4                    0.574881
+xdut.x6.xxa1.xr1_4.rb                 0.574782
+xdut.x6.xxa1.int_5                    0.576004
+xdut.x6.xxa1.xr1_5.rb                 0.575905
+xdut.x6.xxa1.int_6                    0.577129
+xdut.x6.xxa1.xr1_6.rb                 0.577029
+xdut.x6.xxa1.int_7                    0.578256
+xdut.x6.xxa1.xr1_7.rb                 0.578156
+xdut.x6.xxa1.int_8                    0.579385
+xdut.x6.xxa1.xr1_8.rb                 0.579285
+xdut.x6.xxa1.int_9                    0.580516
+xdut.x6.xxa1.xr1_9.rb                 0.580415
+xdut.x6.xxa1.int_10                   0.581649
+xdut.x6.xxa1.xr1_10.rb                0.581548
+xdut.x6.xxa1.int_11                   0.582784
+xdut.x6.xxa1.xr1_11.rb                0.582683
+xdut.x6.xxa1.int_12                   0.583922
+xdut.x6.xxa1.xr1_12.rb                0.583821
+xdut.x6.xxa1.int_13                   0.585062
+xdut.x6.xxa1.xr1_13.rb                 0.58496
+xdut.x6.xxa1.int_14                   0.586204
+xdut.x6.xxa1.xr1_14.rb                0.586102
+xdut.x6.xxa1.xr1_15.rb                0.587247
+xdut.x7.xxa1.int_0                    0.552728
+xdut.x7.xxa1.xr1_0.rb                 0.552631
+xdut.x7.xxa1.int_1                    0.553825
+xdut.x7.xxa1.xr1_1.rb                 0.553728
+xdut.x7.xxa1.int_2                    0.554923
+xdut.x7.xxa1.xr1_2.rb                 0.554826
+xdut.x7.xxa1.int_3                    0.556022
+xdut.x7.xxa1.xr1_3.rb                 0.555924
+xdut.x7.xxa1.int_4                    0.557122
+xdut.x7.xxa1.xr1_4.rb                 0.557024
+xdut.x7.xxa1.int_5                    0.558222
+xdut.x7.xxa1.xr1_5.rb                 0.558125
+xdut.x7.xxa1.int_6                    0.559324
+xdut.x7.xxa1.xr1_6.rb                 0.559226
+xdut.x7.xxa1.int_7                    0.560427
+xdut.x7.xxa1.xr1_7.rb                 0.560329
+xdut.x7.xxa1.int_8                     0.56153
+xdut.x7.xxa1.xr1_8.rb                 0.561432
+xdut.x7.xxa1.int_9                    0.562635
+xdut.x7.xxa1.xr1_9.rb                 0.562537
+xdut.x7.xxa1.int_10                   0.563741
+xdut.x7.xxa1.xr1_10.rb                0.563643
+xdut.x7.xxa1.int_11                   0.564849
+xdut.x7.xxa1.xr1_11.rb                0.564751
+xdut.x7.xxa1.int_12                   0.565958
+xdut.x7.xxa1.xr1_12.rb                0.565859
+xdut.x7.xxa1.int_13                   0.567068
+xdut.x7.xxa1.xr1_13.rb                0.566969
+xdut.x7.xxa1.int_14                   0.568179
+xdut.x7.xxa1.xr1_14.rb                 0.56808
+xdut.x7.xxa1.xr1_15.rb                0.569193
+xdut.x1.ota_cm_gate                   0.473703
+xdut.x1.ota_vdd                         1.4627
+xdut.x1.ib_gate                       0.862811
+xdut.x1.x4.xxa1.int_0                 0.026963
+xdut.x1.x4.xxa1.xr1_0.rb             0.0245694
+xdut.x1.x4.xxa1.int_1                 0.053926
+xdut.x1.x4.xxa1.xr1_1.rb             0.0515324
+xdut.x1.x4.xxa1.int_2                 0.080889
+xdut.x1.x4.xxa1.xr1_2.rb             0.0784954
+xdut.x1.x4.xxa1.int_3                 0.107852
+xdut.x1.x4.xxa1.xr1_3.rb              0.105458
+xdut.x1.x4.xxa1.int_4                 0.134815
+xdut.x1.x4.xxa1.xr1_4.rb              0.132421
+xdut.x1.x4.xxa1.int_5                 0.161778
+xdut.x1.x4.xxa1.xr1_5.rb              0.159384
+xdut.x1.x4.xxa1.int_6                 0.188741
+xdut.x1.x4.xxa1.xr1_6.rb              0.186347
+xdut.x1.x4.xxa1.int_7                 0.215704
+xdut.x1.x4.xxa1.xr1_7.rb               0.21331
+xdut.x1.x4.xxa1.int_8                 0.242667
+xdut.x1.x4.xxa1.xr1_8.rb              0.240273
+xdut.x1.x4.xxa1.int_9                  0.26963
+xdut.x1.x4.xxa1.xr1_9.rb              0.267236
+xdut.x1.x4.xxa1.int_10                0.296593
+xdut.x1.x4.xxa1.xr1_10.rb               0.2942
+xdut.x1.x4.xxa1.int_11                0.323556
+xdut.x1.x4.xxa1.xr1_11.rb             0.321163
+xdut.x1.x4.xxa1.int_12                0.350519
+xdut.x1.x4.xxa1.xr1_12.rb             0.348126
+xdut.x1.x4.xxa1.int_13                0.377482
+xdut.x1.x4.xxa1.xr1_13.rb             0.375089
+xdut.x1.x4.xxa1.int_14                0.404445
+xdut.x1.x4.xxa1.xr1_14.rb             0.402052
+xdut.x1.net1                          0.431408
+xdut.x1.x4.xxa1.xr1_15.rb             0.429015
+xdut.x1.x1.xxa1.int_0                 0.458371
+xdut.x1.x1.xxa1.xr1_0.rb              0.455978
+xdut.x1.x1.xxa1.int_1                 0.485334
+xdut.x1.x1.xxa1.xr1_1.rb              0.482941
+xdut.x1.x1.xxa1.int_2                 0.512297
+xdut.x1.x1.xxa1.xr1_2.rb              0.509904
+xdut.x1.x1.xxa1.int_3                  0.53926
+xdut.x1.x1.xxa1.xr1_3.rb              0.536867
+xdut.x1.x1.xxa1.int_4                 0.566223
+xdut.x1.x1.xxa1.xr1_4.rb               0.56383
+xdut.x1.x1.xxa1.int_5                 0.593186
+xdut.x1.x1.xxa1.xr1_5.rb              0.590793
+xdut.x1.x1.xxa1.int_6                 0.620149
+xdut.x1.x1.xxa1.xr1_6.rb              0.617756
+xdut.x1.x1.xxa1.int_7                 0.647112
+xdut.x1.x1.xxa1.xr1_7.rb              0.644719
+xdut.x1.x1.xxa1.int_8                 0.674075
+xdut.x1.x1.xxa1.xr1_8.rb              0.671682
+xdut.x1.x1.xxa1.int_9                 0.701038
+xdut.x1.x1.xxa1.xr1_9.rb              0.698645
+xdut.x1.x1.xxa1.int_10                0.728001
+xdut.x1.x1.xxa1.xr1_10.rb             0.725608
+xdut.x1.x1.xxa1.int_11                0.754964
+xdut.x1.x1.xxa1.xr1_11.rb             0.752571
+xdut.x1.x1.xxa1.int_12                0.781927
+xdut.x1.x1.xxa1.xr1_12.rb             0.779534
+xdut.x1.x1.xxa1.int_13                 0.80889
+xdut.x1.x1.xxa1.xr1_13.rb             0.806497
+xdut.x1.x1.xxa1.int_14                0.835853
+xdut.x1.x1.xxa1.xr1_14.rb              0.83346
+xdut.x1.x1.xxa1.xr1_15.rb             0.860418
+vclamp#branch                     -2.39658e-05
+vdd#branch                        -0.000134844
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_36             =  1.630097e-07
+supply_36           =  -4.181228e-06
+volts_36            =  1.800000e+00
+early_36            =  1.630094e-07
+earlys_36           =  -4.181229e-06
+Doing analysis at TEMP = 37.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.604693
+xdut.vout                             0.900519
+xdut.vinn                             0.609666
+xdut.v_diode                          0.549573
+xdut.x2.xc1.a                         0.900504
+xdut.x2.xc1.b1                        0.900512
+xdut.x4.xxa1.int_0                    0.586948
+xdut.x4.xxa1.xr1_0.rb                 0.586845
+xdut.net1                             0.585784
+xdut.x4.xxa1.int_1                    0.588115
+xdut.x4.xxa1.xr1_1.rb                 0.588012
+xdut.x4.xxa1.int_2                    0.589285
+xdut.x4.xxa1.xr1_2.rb                 0.589181
+xdut.x4.xxa1.int_3                    0.590457
+xdut.x4.xxa1.xr1_3.rb                 0.590353
+xdut.x4.xxa1.int_4                    0.591632
+xdut.x4.xxa1.xr1_4.rb                 0.591528
+xdut.x4.xxa1.int_5                    0.592811
+xdut.x4.xxa1.xr1_5.rb                 0.592706
+xdut.x4.xxa1.int_6                    0.593992
+xdut.x4.xxa1.xr1_6.rb                 0.593887
+xdut.x4.xxa1.int_7                    0.595176
+xdut.x4.xxa1.xr1_7.rb                 0.595071
+xdut.x4.xxa1.int_8                    0.596364
+xdut.x4.xxa1.xr1_8.rb                 0.596259
+xdut.x4.xxa1.int_9                    0.597555
+xdut.x4.xxa1.xr1_9.rb                 0.597449
+xdut.x4.xxa1.int_10                   0.598749
+xdut.x4.xxa1.xr1_10.rb                0.598643
+xdut.x4.xxa1.int_11                   0.599946
+xdut.x4.xxa1.xr1_11.rb                 0.59984
+xdut.x4.xxa1.int_12                   0.601147
+xdut.x4.xxa1.xr1_12.rb                0.601041
+xdut.x4.xxa1.int_13                   0.602352
+xdut.x4.xxa1.xr1_13.rb                0.602245
+xdut.x4.xxa1.int_14                    0.60356
+xdut.x4.xxa1.xr1_14.rb                0.603452
+xdut.x4.xxa1.xr1_15.rb                0.604592
+xdut.x6.xxa1.int_0                    0.568599
+xdut.x6.xxa1.xr1_0.rb                 0.568499
+xdut.net2                             0.567469
+xdut.x6.xxa1.int_1                    0.569731
+xdut.x6.xxa1.xr1_1.rb                  0.56963
+xdut.x6.xxa1.int_2                    0.570864
+xdut.x6.xxa1.xr1_2.rb                 0.570763
+xdut.x6.xxa1.int_3                    0.571999
+xdut.x6.xxa1.xr1_3.rb                 0.571898
+xdut.x6.xxa1.int_4                    0.573136
+xdut.x6.xxa1.xr1_4.rb                 0.573035
+xdut.x6.xxa1.int_5                    0.574275
+xdut.x6.xxa1.xr1_5.rb                 0.574174
+xdut.x6.xxa1.int_6                    0.575416
+xdut.x6.xxa1.xr1_6.rb                 0.575315
+xdut.x6.xxa1.int_7                    0.576559
+xdut.x6.xxa1.xr1_7.rb                 0.576458
+xdut.x6.xxa1.int_8                    0.577704
+xdut.x6.xxa1.xr1_8.rb                 0.577603
+xdut.x6.xxa1.int_9                    0.578851
+xdut.x6.xxa1.xr1_9.rb                  0.57875
+xdut.x6.xxa1.int_10                   0.580001
+xdut.x6.xxa1.xr1_10.rb                0.579899
+xdut.x6.xxa1.int_11                   0.581153
+xdut.x6.xxa1.xr1_11.rb                 0.58105
+xdut.x6.xxa1.int_12                   0.582307
+xdut.x6.xxa1.xr1_12.rb                0.582204
+xdut.x6.xxa1.int_13                   0.583463
+xdut.x6.xxa1.xr1_13.rb                0.583361
+xdut.x6.xxa1.int_14                   0.584622
+xdut.x6.xxa1.xr1_14.rb                 0.58452
+xdut.x6.xxa1.xr1_15.rb                0.585681
+xdut.x7.xxa1.int_0                    0.550683
+xdut.x7.xxa1.xr1_0.rb                 0.550585
+xdut.x7.xxa1.int_1                    0.551795
+xdut.x7.xxa1.xr1_1.rb                 0.551696
+xdut.x7.xxa1.int_2                    0.552907
+xdut.x7.xxa1.xr1_2.rb                 0.552808
+xdut.x7.xxa1.int_3                     0.55402
+xdut.x7.xxa1.xr1_3.rb                 0.553921
+xdut.x7.xxa1.int_4                    0.555134
+xdut.x7.xxa1.xr1_4.rb                 0.555036
+xdut.x7.xxa1.int_5                     0.55625
+xdut.x7.xxa1.xr1_5.rb                 0.556151
+xdut.x7.xxa1.int_6                    0.557366
+xdut.x7.xxa1.xr1_6.rb                 0.557267
+xdut.x7.xxa1.int_7                    0.558483
+xdut.x7.xxa1.xr1_7.rb                 0.558384
+xdut.x7.xxa1.int_8                    0.559602
+xdut.x7.xxa1.xr1_8.rb                 0.559502
+xdut.x7.xxa1.int_9                    0.560721
+xdut.x7.xxa1.xr1_9.rb                 0.560622
+xdut.x7.xxa1.int_10                   0.561843
+xdut.x7.xxa1.xr1_10.rb                0.561743
+xdut.x7.xxa1.int_11                   0.562965
+xdut.x7.xxa1.xr1_11.rb                0.562865
+xdut.x7.xxa1.int_12                   0.564089
+xdut.x7.xxa1.xr1_12.rb                0.563989
+xdut.x7.xxa1.int_13                   0.565214
+xdut.x7.xxa1.xr1_13.rb                0.565114
+xdut.x7.xxa1.int_14                   0.566341
+xdut.x7.xxa1.xr1_14.rb                0.566241
+xdut.x7.xxa1.xr1_15.rb                0.567369
+xdut.x1.ota_cm_gate                   0.472809
+xdut.x1.ota_vdd                        1.45932
+xdut.x1.ib_gate                       0.864536
+xdut.x1.x4.xxa1.int_0                0.0270169
+xdut.x1.x4.xxa1.xr1_0.rb             0.0246203
+xdut.x1.x4.xxa1.int_1                0.0540338
+xdut.x1.x4.xxa1.xr1_1.rb             0.0516372
+xdut.x1.x4.xxa1.int_2                0.0810508
+xdut.x1.x4.xxa1.xr1_2.rb             0.0786541
+xdut.x1.x4.xxa1.int_3                 0.108068
+xdut.x1.x4.xxa1.xr1_3.rb              0.105671
+xdut.x1.x4.xxa1.int_4                 0.135085
+xdut.x1.x4.xxa1.xr1_4.rb              0.132688
+xdut.x1.x4.xxa1.int_5                 0.162102
+xdut.x1.x4.xxa1.xr1_5.rb              0.159705
+xdut.x1.x4.xxa1.int_6                 0.189118
+xdut.x1.x4.xxa1.xr1_6.rb              0.186722
+xdut.x1.x4.xxa1.int_7                 0.216135
+xdut.x1.x4.xxa1.xr1_7.rb              0.213739
+xdut.x1.x4.xxa1.int_8                 0.243152
+xdut.x1.x4.xxa1.xr1_8.rb              0.240756
+xdut.x1.x4.xxa1.int_9                 0.270169
+xdut.x1.x4.xxa1.xr1_9.rb              0.267773
+xdut.x1.x4.xxa1.int_10                0.297186
+xdut.x1.x4.xxa1.xr1_10.rb             0.294789
+xdut.x1.x4.xxa1.int_11                0.324203
+xdut.x1.x4.xxa1.xr1_11.rb             0.321806
+xdut.x1.x4.xxa1.int_12                 0.35122
+xdut.x1.x4.xxa1.xr1_12.rb             0.348823
+xdut.x1.x4.xxa1.int_13                0.378237
+xdut.x1.x4.xxa1.xr1_13.rb              0.37584
+xdut.x1.x4.xxa1.int_14                0.405254
+xdut.x1.x4.xxa1.xr1_14.rb             0.402857
+xdut.x1.net1                          0.432271
+xdut.x1.x4.xxa1.xr1_15.rb             0.429874
+xdut.x1.x1.xxa1.int_0                 0.459288
+xdut.x1.x1.xxa1.xr1_0.rb              0.456891
+xdut.x1.x1.xxa1.int_1                 0.486305
+xdut.x1.x1.xxa1.xr1_1.rb              0.483908
+xdut.x1.x1.xxa1.int_2                 0.513321
+xdut.x1.x1.xxa1.xr1_2.rb              0.510925
+xdut.x1.x1.xxa1.int_3                 0.540338
+xdut.x1.x1.xxa1.xr1_3.rb              0.537942
+xdut.x1.x1.xxa1.int_4                 0.567355
+xdut.x1.x1.xxa1.xr1_4.rb              0.564959
+xdut.x1.x1.xxa1.int_5                 0.594372
+xdut.x1.x1.xxa1.xr1_5.rb              0.591976
+xdut.x1.x1.xxa1.int_6                 0.621389
+xdut.x1.x1.xxa1.xr1_6.rb              0.618993
+xdut.x1.x1.xxa1.int_7                 0.648406
+xdut.x1.x1.xxa1.xr1_7.rb              0.646009
+xdut.x1.x1.xxa1.int_8                 0.675423
+xdut.x1.x1.xxa1.xr1_8.rb              0.673026
+xdut.x1.x1.xxa1.int_9                  0.70244
+xdut.x1.x1.xxa1.xr1_9.rb              0.700043
+xdut.x1.x1.xxa1.int_10                0.729457
+xdut.x1.x1.xxa1.xr1_10.rb              0.72706
+xdut.x1.x1.xxa1.int_11                0.756474
+xdut.x1.x1.xxa1.xr1_11.rb             0.754077
+xdut.x1.x1.xxa1.int_12                0.783491
+xdut.x1.x1.xxa1.xr1_12.rb             0.781094
+xdut.x1.x1.xxa1.int_13                0.810508
+xdut.x1.x1.xxa1.xr1_13.rb             0.808111
+xdut.x1.x1.xxa1.int_14                0.837525
+xdut.x1.x1.xxa1.xr1_14.rb             0.835128
+xdut.x1.x1.xxa1.xr1_15.rb              0.86214
+vclamp#branch                     -2.40192e-05
+vdd#branch                        -0.000135079
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_37             =  1.635067e-07
+supply_37           =  -4.188535e-06
+volts_37            =  1.800000e+00
+early_37            =  1.635064e-07
+earlys_37           =  -4.188536e-06
+Doing analysis at TEMP = 38.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.603432
+xdut.vout                              0.90155
+xdut.vinn                             0.608018
+xdut.v_diode                          0.547524
+xdut.x2.xc1.a                         0.901534
+xdut.x2.xc1.b1                        0.901542
+xdut.x4.xxa1.int_0                    0.585418
+xdut.x4.xxa1.xr1_0.rb                 0.585313
+xdut.net1                             0.584237
+xdut.x4.xxa1.int_1                    0.586602
+xdut.x4.xxa1.xr1_1.rb                 0.586497
+xdut.x4.xxa1.int_2                    0.587789
+xdut.x4.xxa1.xr1_2.rb                 0.587684
+xdut.x4.xxa1.int_3                    0.588979
+xdut.x4.xxa1.xr1_3.rb                 0.588873
+xdut.x4.xxa1.int_4                    0.590172
+xdut.x4.xxa1.xr1_4.rb                 0.590066
+xdut.x4.xxa1.int_5                    0.591368
+xdut.x4.xxa1.xr1_5.rb                 0.591262
+xdut.x4.xxa1.int_6                    0.592567
+xdut.x4.xxa1.xr1_6.rb                  0.59246
+xdut.x4.xxa1.int_7                    0.593769
+xdut.x4.xxa1.xr1_7.rb                 0.593662
+xdut.x4.xxa1.int_8                    0.594974
+xdut.x4.xxa1.xr1_8.rb                 0.594867
+xdut.x4.xxa1.int_9                    0.596183
+xdut.x4.xxa1.xr1_9.rb                 0.596076
+xdut.x4.xxa1.int_10                   0.597395
+xdut.x4.xxa1.xr1_10.rb                0.597288
+xdut.x4.xxa1.int_11                   0.598611
+xdut.x4.xxa1.xr1_11.rb                0.598503
+xdut.x4.xxa1.int_12                    0.59983
+xdut.x4.xxa1.xr1_12.rb                0.599722
+xdut.x4.xxa1.int_13                   0.601053
+xdut.x4.xxa1.xr1_13.rb                0.600945
+xdut.x4.xxa1.int_14                    0.60228
+xdut.x4.xxa1.xr1_14.rb                0.602171
+xdut.x4.xxa1.xr1_15.rb                0.603329
+xdut.x6.xxa1.int_0                    0.566806
+xdut.x6.xxa1.xr1_0.rb                 0.566704
+xdut.net2                              0.56566
+xdut.x6.xxa1.int_1                    0.567953
+xdut.x6.xxa1.xr1_1.rb                 0.567852
+xdut.x6.xxa1.int_2                    0.569102
+xdut.x6.xxa1.xr1_2.rb                 0.569001
+xdut.x6.xxa1.int_3                    0.570254
+xdut.x6.xxa1.xr1_3.rb                 0.570152
+xdut.x6.xxa1.int_4                    0.571407
+xdut.x6.xxa1.xr1_4.rb                 0.571304
+xdut.x6.xxa1.int_5                    0.572562
+xdut.x6.xxa1.xr1_5.rb                 0.572459
+xdut.x6.xxa1.int_6                    0.573719
+xdut.x6.xxa1.xr1_6.rb                 0.573616
+xdut.x6.xxa1.int_7                    0.574878
+xdut.x6.xxa1.xr1_7.rb                 0.574775
+xdut.x6.xxa1.int_8                    0.576039
+xdut.x6.xxa1.xr1_8.rb                 0.575937
+xdut.x6.xxa1.int_9                    0.577203
+xdut.x6.xxa1.xr1_9.rb                   0.5771
+xdut.x6.xxa1.int_10                   0.578369
+xdut.x6.xxa1.xr1_10.rb                0.578266
+xdut.x6.xxa1.int_11                   0.579538
+xdut.x6.xxa1.xr1_11.rb                0.579434
+xdut.x6.xxa1.int_12                   0.580709
+xdut.x6.xxa1.xr1_12.rb                0.580605
+xdut.x6.xxa1.int_13                   0.581882
+xdut.x6.xxa1.xr1_13.rb                0.581778
+xdut.x6.xxa1.int_14                   0.583058
+xdut.x6.xxa1.xr1_14.rb                0.582954
+xdut.x6.xxa1.xr1_15.rb                0.584132
+xdut.x7.xxa1.int_0                    0.548649
+xdut.x7.xxa1.xr1_0.rb                 0.548549
+xdut.x7.xxa1.int_1                    0.549775
+xdut.x7.xxa1.xr1_1.rb                 0.549675
+xdut.x7.xxa1.int_2                    0.550902
+xdut.x7.xxa1.xr1_2.rb                 0.550802
+xdut.x7.xxa1.int_3                     0.55203
+xdut.x7.xxa1.xr1_3.rb                  0.55193
+xdut.x7.xxa1.int_4                    0.553159
+xdut.x7.xxa1.xr1_4.rb                 0.553059
+xdut.x7.xxa1.int_5                    0.554289
+xdut.x7.xxa1.xr1_5.rb                 0.554189
+xdut.x7.xxa1.int_6                     0.55542
+xdut.x7.xxa1.xr1_6.rb                  0.55532
+xdut.x7.xxa1.int_7                    0.556552
+xdut.x7.xxa1.xr1_7.rb                 0.556452
+xdut.x7.xxa1.int_8                    0.557686
+xdut.x7.xxa1.xr1_8.rb                 0.557585
+xdut.x7.xxa1.int_9                    0.558821
+xdut.x7.xxa1.xr1_9.rb                  0.55872
+xdut.x7.xxa1.int_10                   0.559957
+xdut.x7.xxa1.xr1_10.rb                0.559856
+xdut.x7.xxa1.int_11                   0.561094
+xdut.x7.xxa1.xr1_11.rb                0.560994
+xdut.x7.xxa1.int_12                   0.562234
+xdut.x7.xxa1.xr1_12.rb                0.562133
+xdut.x7.xxa1.int_13                   0.563374
+xdut.x7.xxa1.xr1_13.rb                0.563273
+xdut.x7.xxa1.int_14                   0.564516
+xdut.x7.xxa1.xr1_14.rb                0.564415
+xdut.x7.xxa1.xr1_15.rb                0.565559
+xdut.x1.ota_cm_gate                   0.471905
+xdut.x1.ota_vdd                        1.45595
+xdut.x1.ib_gate                       0.866261
+xdut.x1.x4.xxa1.int_0                0.0270708
+xdut.x1.x4.xxa1.xr1_0.rb             0.0246711
+xdut.x1.x4.xxa1.int_1                0.0541417
+xdut.x1.x4.xxa1.xr1_1.rb             0.0517419
+xdut.x1.x4.xxa1.int_2                0.0812125
+xdut.x1.x4.xxa1.xr1_2.rb             0.0788128
+xdut.x1.x4.xxa1.int_3                 0.108283
+xdut.x1.x4.xxa1.xr1_3.rb              0.105884
+xdut.x1.x4.xxa1.int_4                 0.135354
+xdut.x1.x4.xxa1.xr1_4.rb              0.132954
+xdut.x1.x4.xxa1.int_5                 0.162425
+xdut.x1.x4.xxa1.xr1_5.rb              0.160025
+xdut.x1.x4.xxa1.int_6                 0.189496
+xdut.x1.x4.xxa1.xr1_6.rb              0.187096
+xdut.x1.x4.xxa1.int_7                 0.216567
+xdut.x1.x4.xxa1.xr1_7.rb              0.214167
+xdut.x1.x4.xxa1.int_8                 0.243637
+xdut.x1.x4.xxa1.xr1_8.rb              0.241238
+xdut.x1.x4.xxa1.int_9                 0.270708
+xdut.x1.x4.xxa1.xr1_9.rb              0.268309
+xdut.x1.x4.xxa1.int_10                0.297779
+xdut.x1.x4.xxa1.xr1_10.rb             0.295379
+xdut.x1.x4.xxa1.int_11                 0.32485
+xdut.x1.x4.xxa1.xr1_11.rb              0.32245
+xdut.x1.x4.xxa1.int_12                0.351921
+xdut.x1.x4.xxa1.xr1_12.rb             0.349521
+xdut.x1.x4.xxa1.int_13                0.378992
+xdut.x1.x4.xxa1.xr1_13.rb             0.376592
+xdut.x1.x4.xxa1.int_14                0.406062
+xdut.x1.x4.xxa1.xr1_14.rb             0.403663
+xdut.x1.net1                          0.433133
+xdut.x1.x4.xxa1.xr1_15.rb             0.430734
+xdut.x1.x1.xxa1.int_0                 0.460204
+xdut.x1.x1.xxa1.xr1_0.rb              0.457804
+xdut.x1.x1.xxa1.int_1                 0.487275
+xdut.x1.x1.xxa1.xr1_1.rb              0.484875
+xdut.x1.x1.xxa1.int_2                 0.514346
+xdut.x1.x1.xxa1.xr1_2.rb              0.511946
+xdut.x1.x1.xxa1.int_3                 0.541417
+xdut.x1.x1.xxa1.xr1_3.rb              0.539017
+xdut.x1.x1.xxa1.int_4                 0.568487
+xdut.x1.x1.xxa1.xr1_4.rb              0.566088
+xdut.x1.x1.xxa1.int_5                 0.595558
+xdut.x1.x1.xxa1.xr1_5.rb              0.593159
+xdut.x1.x1.xxa1.int_6                 0.622629
+xdut.x1.x1.xxa1.xr1_6.rb              0.620229
+xdut.x1.x1.xxa1.int_7                   0.6497
+xdut.x1.x1.xxa1.xr1_7.rb                0.6473
+xdut.x1.x1.xxa1.int_8                 0.676771
+xdut.x1.x1.xxa1.xr1_8.rb              0.674371
+xdut.x1.x1.xxa1.int_9                 0.703842
+xdut.x1.x1.xxa1.xr1_9.rb              0.701442
+xdut.x1.x1.xxa1.int_10                0.730912
+xdut.x1.x1.xxa1.xr1_10.rb             0.728513
+xdut.x1.x1.xxa1.int_11                0.757983
+xdut.x1.x1.xxa1.xr1_11.rb             0.755583
+xdut.x1.x1.xxa1.int_12                0.785054
+xdut.x1.x1.xxa1.xr1_12.rb             0.782654
+xdut.x1.x1.xxa1.int_13                0.812125
+xdut.x1.x1.xxa1.xr1_13.rb             0.809725
+xdut.x1.x1.xxa1.int_14                0.839196
+xdut.x1.x1.xxa1.xr1_14.rb             0.836796
+xdut.x1.x1.xxa1.xr1_15.rb             0.863862
+vclamp#branch                     -2.40723e-05
+vdd#branch                        -0.000135313
+
+ Reference value :  0.00000e+00Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_38             =  1.640026e-07
+supply_38           =  -4.195817e-06
+volts_38            =  1.800000e+00
+early_38            =  1.640024e-07
+earlys_38           =  -4.195817e-06
+Doing analysis at TEMP = 39.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.602182
+xdut.vout                               0.9026
+xdut.vinn                              0.60636
+xdut.v_diode                          0.545485
+xdut.x2.xc1.a                         0.902585
+xdut.x2.xc1.b1                        0.902593
+xdut.x4.xxa1.int_0                    0.583901
+xdut.x4.xxa1.xr1_0.rb                 0.583794
+xdut.net1                             0.582702
+xdut.x4.xxa1.int_1                    0.585102
+xdut.x4.xxa1.xr1_1.rb                 0.584996
+xdut.x4.xxa1.int_2                    0.586306
+xdut.x4.xxa1.xr1_2.rb                   0.5862
+xdut.x4.xxa1.int_3                    0.587513
+xdut.x4.xxa1.xr1_3.rb                 0.587407
+xdut.x4.xxa1.int_4                    0.588724
+xdut.x4.xxa1.xr1_4.rb                 0.588617
+xdut.x4.xxa1.int_5                    0.589937
+xdut.x4.xxa1.xr1_5.rb                  0.58983
+xdut.x4.xxa1.int_6                    0.591154
+xdut.x4.xxa1.xr1_6.rb                 0.591046
+xdut.x4.xxa1.int_7                    0.592374
+xdut.x4.xxa1.xr1_7.rb                 0.592266
+xdut.x4.xxa1.int_8                    0.593597
+xdut.x4.xxa1.xr1_8.rb                 0.593489
+xdut.x4.xxa1.int_9                    0.594824
+xdut.x4.xxa1.xr1_9.rb                 0.594715
+xdut.x4.xxa1.int_10                   0.596054
+xdut.x4.xxa1.xr1_10.rb                0.595945
+xdut.x4.xxa1.int_11                   0.597288
+xdut.x4.xxa1.xr1_11.rb                0.597179
+xdut.x4.xxa1.int_12                   0.598526
+xdut.x4.xxa1.xr1_12.rb                0.598416
+xdut.x4.xxa1.int_13                   0.599767
+xdut.x4.xxa1.xr1_13.rb                0.599657
+xdut.x4.xxa1.int_14                   0.601012
+xdut.x4.xxa1.xr1_14.rb                0.600901
+xdut.x4.xxa1.xr1_15.rb                0.602079
+xdut.x6.xxa1.int_0                    0.565025
+xdut.x6.xxa1.xr1_0.rb                 0.564922
+xdut.net2                             0.563863
+xdut.x6.xxa1.int_1                    0.566188
+xdut.x6.xxa1.xr1_1.rb                 0.566085
+xdut.x6.xxa1.int_2                    0.567353
+xdut.x6.xxa1.xr1_2.rb                  0.56725
+xdut.x6.xxa1.int_3                     0.56852
+xdut.x6.xxa1.xr1_3.rb                 0.568417
+xdut.x6.xxa1.int_4                    0.569689
+xdut.x6.xxa1.xr1_4.rb                 0.569586
+xdut.x6.xxa1.int_5                    0.570861
+xdut.x6.xxa1.xr1_5.rb                 0.570757
+xdut.x6.xxa1.int_6                    0.572034
+xdut.x6.xxa1.xr1_6.rb                  0.57193
+xdut.x6.xxa1.int_7                     0.57321
+xdut.x6.xxa1.xr1_7.rb                 0.573106
+xdut.x6.xxa1.int_8                    0.574388
+xdut.x6.xxa1.xr1_8.rb                 0.574283
+xdut.x6.xxa1.int_9                    0.575568
+xdut.x6.xxa1.xr1_9.rb                 0.575463
+xdut.x6.xxa1.int_10                    0.57675
+xdut.x6.xxa1.xr1_10.rb                0.576646
+xdut.x6.xxa1.int_11                   0.577936
+xdut.x6.xxa1.xr1_11.rb                0.577831
+xdut.x6.xxa1.int_12                   0.579123
+xdut.x6.xxa1.xr1_12.rb                0.579018
+xdut.x6.xxa1.int_13                   0.580313
+xdut.x6.xxa1.xr1_13.rb                0.580208
+xdut.x6.xxa1.int_14                   0.581506
+xdut.x6.xxa1.xr1_14.rb                0.581401
+xdut.x6.xxa1.xr1_15.rb                0.582596
+xdut.x7.xxa1.int_0                    0.546624
+xdut.x7.xxa1.xr1_0.rb                 0.546523
+xdut.x7.xxa1.int_1                    0.547765
+xdut.x7.xxa1.xr1_1.rb                 0.547664
+xdut.x7.xxa1.int_2                    0.548907
+xdut.x7.xxa1.xr1_2.rb                 0.548806
+xdut.x7.xxa1.int_3                    0.550049
+xdut.x7.xxa1.xr1_3.rb                 0.549948
+xdut.x7.xxa1.int_4                    0.551193
+xdut.x7.xxa1.xr1_4.rb                 0.551092
+xdut.x7.xxa1.int_5                    0.552338
+xdut.x7.xxa1.xr1_5.rb                 0.552237
+xdut.x7.xxa1.int_6                    0.553484
+xdut.x7.xxa1.xr1_6.rb                 0.553383
+xdut.x7.xxa1.int_7                    0.554632
+xdut.x7.xxa1.xr1_7.rb                  0.55453
+xdut.x7.xxa1.int_8                    0.555781
+xdut.x7.xxa1.xr1_8.rb                 0.555679
+xdut.x7.xxa1.int_9                    0.556931
+xdut.x7.xxa1.xr1_9.rb                 0.556829
+xdut.x7.xxa1.int_10                   0.558082
+xdut.x7.xxa1.xr1_10.rb                 0.55798
+xdut.x7.xxa1.int_11                   0.559235
+xdut.x7.xxa1.xr1_11.rb                0.559133
+xdut.x7.xxa1.int_12                    0.56039
+xdut.x7.xxa1.xr1_12.rb                0.560288
+xdut.x7.xxa1.int_13                   0.561546
+xdut.x7.xxa1.xr1_13.rb                0.561444
+xdut.x7.xxa1.int_14                   0.562704
+xdut.x7.xxa1.xr1_14.rb                0.562601
+xdut.x7.xxa1.xr1_15.rb                0.563761
+xdut.x1.ota_cm_gate                   0.470993
+xdut.x1.ota_vdd                        1.45258
+xdut.x1.ib_gate                       0.867986
+xdut.x1.x4.xxa1.int_0                0.0271247
+xdut.x1.x4.xxa1.xr1_0.rb             0.0247219
+xdut.x1.x4.xxa1.int_1                0.0542495
+xdut.x1.x4.xxa1.xr1_1.rb             0.0518466
+xdut.x1.x4.xxa1.int_2                0.0813742
+xdut.x1.x4.xxa1.xr1_2.rb             0.0789714
+xdut.x1.x4.xxa1.int_3                 0.108499
+xdut.x1.x4.xxa1.xr1_3.rb              0.106096
+xdut.x1.x4.xxa1.int_4                 0.135624
+xdut.x1.x4.xxa1.xr1_4.rb              0.133221
+xdut.x1.x4.xxa1.int_5                 0.162748
+xdut.x1.x4.xxa1.xr1_5.rb              0.160346
+xdut.x1.x4.xxa1.int_6                 0.189873
+xdut.x1.x4.xxa1.xr1_6.rb               0.18747
+xdut.x1.x4.xxa1.int_7                 0.216998
+xdut.x1.x4.xxa1.xr1_7.rb              0.214595
+xdut.x1.x4.xxa1.int_8                 0.244123
+xdut.x1.x4.xxa1.xr1_8.rb               0.24172
+xdut.x1.x4.xxa1.int_9                 0.271247
+xdut.x1.x4.xxa1.xr1_9.rb              0.268845
+xdut.x1.x4.xxa1.int_10                0.298372
+xdut.x1.x4.xxa1.xr1_10.rb             0.295969
+xdut.x1.x4.xxa1.int_11                0.325497
+xdut.x1.x4.xxa1.xr1_11.rb             0.323094
+xdut.x1.x4.xxa1.int_12                0.352622
+xdut.x1.x4.xxa1.xr1_12.rb             0.350219
+xdut.x1.x4.xxa1.int_13                0.379746
+xdut.x1.x4.xxa1.xr1_13.rb             0.377343
+xdut.x1.x4.xxa1.int_14                0.406871
+xdut.x1.x4.xxa1.xr1_14.rb             0.404468
+xdut.x1.net1                          0.433996
+xdut.x1.x4.xxa1.xr1_15.rb             0.431593
+xdut.x1.x1.xxa1.int_0                 0.461121
+xdut.x1.x1.xxa1.xr1_0.rb              0.458718
+xdut.x1.x1.xxa1.int_1                 0.488245
+xdut.x1.x1.xxa1.xr1_1.rb              0.485842
+xdut.x1.x1.xxa1.int_2                  0.51537
+xdut.x1.x1.xxa1.xr1_2.rb              0.512967
+xdut.x1.x1.xxa1.int_3                 0.542495
+xdut.x1.x1.xxa1.xr1_3.rb              0.540092
+xdut.x1.x1.xxa1.int_4                 0.569619
+xdut.x1.x1.xxa1.xr1_4.rb              0.567217
+xdut.x1.x1.xxa1.int_5                 0.596744
+xdut.x1.x1.xxa1.xr1_5.rb              0.594341
+xdut.x1.x1.xxa1.int_6                 0.623869
+xdut.x1.x1.xxa1.xr1_6.rb              0.621466
+xdut.x1.x1.xxa1.int_7                 0.650994
+xdut.x1.x1.xxa1.xr1_7.rb              0.648591
+xdut.x1.x1.xxa1.int_8                 0.678118
+xdut.x1.x1.xxa1.xr1_8.rb              0.675716
+xdut.x1.x1.xxa1.int_9                 0.705243
+xdut.x1.x1.xxa1.xr1_9.rb               0.70284
+xdut.x1.x1.xxa1.int_10                0.732368
+xdut.x1.x1.xxa1.xr1_10.rb             0.729965
+xdut.x1.x1.xxa1.int_11                0.759493
+xdut.x1.x1.xxa1.xr1_11.rb              0.75709
+xdut.x1.x1.xxa1.int_12                0.786617
+xdut.x1.x1.xxa1.xr1_12.rb             0.784215
+xdut.x1.x1.xxa1.int_13                0.813742
+xdut.x1.x1.xxa1.xr1_13.rb             0.811339
+xdut.x1.x1.xxa1.int_14                0.840867
+xdut.x1.x1.xxa1.xr1_14.rb             0.838464
+xdut.x1.x1.xxa1.xr1_15.rb             0.865584
+vclamp#branch                     -2.41252e-05
+vdd#branch                        -0.000135546
+
+ Reference value :  0.00000e+00 Reference value :  3.55056e-05Note: Transient op started
+Note: Transient op finished successfully
+
+No. of Data Rows : 2008
+ptat_39             =  1.644975e-07
+supply_39           =  -4.203073e-06
+volts_39            =  1.800000e+00
+early_39            =  1.644973e-07
+earlys_39           =  -4.203074e-06
+Doing analysis at TEMP = 40.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+out                                        0.5
+xdut.vinp                             0.600943
+xdut.vout                             0.903672
+xdut.vinn                              0.60469
+xdut.v_diode                          0.543453
+xdut.x2.xc1.a                         0.903656
+xdut.x2.xc1.b1                        0.903665
+xdut.x4.xxa1.int_0                    0.582395
+xdut.x4.xxa1.xr1_0.rb                 0.582287
+xdut.net1                             0.581179
+xdut.x4.xxa1.int_1                    0.583613
+xdut.x4.xxa1.xr1_1.rb                 0.583506
+xdut.x4.xxa1.int_2                    0.584835
+xdut.x4.xxa1.xr1_2.rb                 0.584727
+xdut.x4.xxa1.int_3                     0.58606
+xdut.x4.xxa1.xr1_3.rb                 0.585951
+xdut.x4.xxa1.int_4                    0.587287
+xdut.x4.xxa1.xr1_4.rb                 0.587179
+xdut.x4.xxa1.int_5                    0.588518
+xdut.x4.xxa1.xr1_5.rb                 0.588409
+xdut.x4.xxa1.int_6                    0.589753
+xdut.x4.xxa1.xr1_6.rb                 0.589643
+xdut.x4.xxa1.int_7                     0.59099
+xdut.x4.xxa1.xr1_7.rb                 0.590881
+xdut.x4.xxa1.int_8                    0.592231
+xdut.x4.xxa1.xr1_8.rb                 0.592122
+xdut.x4.xxa1.int_9                    0.593476
+xdut.x4.xxa1.xr1_9.rb                 0.593366
+xdut.x4.xxa1.int_10                   0.594724
+xdut.x4.xxa1.xr1_10.rb                0.594614
+xdut.x4.xxa1.int_11                   0.595976
+xdut.x4.xxa1.xr1_11.rb                0.595865
+xdut.x4.xxa1.int_12                   0.597231
+xdut.x4.xxa1.xr1_12.rb                 0.59712
+xdut.x4.xxa1.int_13                   0.598491
+xdut.x4.xxa1.xr1_13.rb                0.598379
+xdut.x4.xxa1.int_14                   0.599754
+xdut.x4.xxa1.xr1_14.rb                0.599642
+xdut.x4.xxa1.xr1_15.rb                0.600838
+xdut.x6.xxa1.int_0                    0.563255
+xdut.x6.xxa1.xr1_0.rb                  0.56315
+xdut.net2                             0.562077
+xdut.x6.xxa1.int_1                    0.564434
+xdut.x6.xxa1.xr1_1.rb                 0.564329
+xdut.x6.xxa1.int_2                    0.565615
+xdut.x6.xxa1.xr1_2.rb                  0.56551
+xdut.x6.xxa1.int_3                    0.566798
+xdut.x6.xxa1.xr1_3.rb                 0.566693
+xdut.x6.xxa1.int_4                    0.567984
+xdut.x6.xxa1.xr1_4.rb                 0.567879
+xdut.x6.xxa1.int_5                    0.569171
+xdut.x6.xxa1.xr1_5.rb                 0.569066
+xdut.x6.xxa1.int_6                    0.570361
+xdut.x6.xxa1.xr1_6.rb                 0.570255
+xdut.x6.xxa1.int_7                    0.571553
+xdut.x6.xxa1.xr1_7.rb                 0.571447
+xdut.x6.xxa1.int_8                    0.572747
+xdut.x6.xxa1.xr1_8.rb                 0.572641
+xdut.x6.xxa1.int_9                    0.573944
+xdut.x6.xxa1.xr1_9.rb                 0.573838
+xdut.x6.xxa1.int_10                   0.575143
+xdut.x6.xxa1.xr1_10.rb                0.575037
+xdut.x6.xxa1.int_11                   0.576345
+xdut.x6.xxa1.xr1_11.rb                0.576239
+xdut.x6.xxa1.int_12                    0.57755
+xdut.x6.xxa1.xr1_12.rb                0.577443
+xdut.x6.xxa1.int_13                   0.578757
+xdut.x6.xxa1.xr1_13.rb                 0.57865
+xdut.x6.xxa1.int_14                   0.579967
+xdut.x6.xxa1.xr1_14.rb                 0.57986
+xdut.x6.xxa1.xr1_15.rb                0.581072
+xdut.x7.xxa1.int_0                    0.544608
+xdut.x7.xxa1.xr1_0.rb                 0.544506
+xdut.x7.xxa1.int_1                    0.545764
+xdut.x7.xxa1.xr1_1.rb                 0.545661
+xdut.x7.xxa1.int_2                     0.54692
+xdut.x7.xxa1.xr1_2.rb                 0.546818
+xdut.x7.xxa1.int_3                    0.548078
+xdut.x7.xxa1.xr1_3.rb                 0.547976
+xdut.x7.xxa1.int_4                    0.549237
+xdut.x7.xxa1.xr1_4.rb                 0.549134
+xdut.x7.xxa1.int_5                    0.550397
+xdut.x7.xxa1.xr1_5.rb                 0.550294
+xdut.x7.xxa1.int_6                    0.551558
+xdut.x7.xxa1.xr1_6.rb                 0.551456
+xdut.x7.xxa1.int_7                    0.552721
+xdut.x7.xxa1.xr1_7.rb                 0.552618
+xdut.x7.xxa1.int_8                    0.553885
+xdut.x7.xxa1.xr1_8.rb                 0.553782
+xdut.x7.xxa1.int_9                    0.555051
+xdut.x7.xxa1.xr1_9.rb                 0.554948
+xdut.x7.xxa1.int_10                   0.556218
+xdut.x7.xxa1.xr1_10.rb                0.556114
+xdut.x7.xxa1.int_11                   0.557386
+xdut.x7.xxa1.xr1_11.rb                0.557283
+xdut.x7.xxa1.int_12                   0.558556
+xdut.x7.xxa1.xr1_12.rb                0.558453
+xdut.x7.xxa1.int_13                   0.559728
+xdut.x7.xxa1.xr1_13.rb                0.559625
+xdut.x7.xxa1.int_14                   0.560902
+xdut.x7.xxa1.xr1_14.rb                0.560798
+xdut.x7.xxa1.xr1_15.rb                0.561973
+xdut.x1.ota_cm_gate                   0.470072
+xdut.x1.ota_vdd                        1.44921
+xdut.x1.ib_gate                       0.869711
+xdut.x1.x4.xxa1.int_0                0.0271786
+xdut.x1.x4.xxa1.xr1_0.rb             0.0247727
+xdut.x1.x4.xxa1.int_1                0.0543573
+xdut.x1.x4.xxa1.xr1_1.rb             0.0519513
+xdut.x1.x4.xxa1.int_2                0.0815359
+xdut.x1.x4.xxa1.xr1_2.rb               0.07913
+xdut.x1.x4.xxa1.int_3                 0.108715
+xdut.x1.x4.xxa1.xr1_3.rb              0.106309
+xdut.x1.x4.xxa1.int_4                 0.135893
+xdut.x1.x4.xxa1.xr1_4.rb              0.133487
+xdut.x1.x4.xxa1.int_5                 0.163072
+xdut.x1.x4.xxa1.xr1_5.rb              0.160666
+xdut.x1.x4.xxa1.int_6                 0.190251
+xdut.x1.x4.xxa1.xr1_6.rb              0.187845
+xdut.x1.x4.xxa1.int_7                 0.217429
+xdut.x1.x4.xxa1.xr1_7.rb              0.215023
+xdut.x1.x4.xxa1.int_8                 0.244608
+xdut.x1.x4.xxa1.xr1_8.rb              0.242202
+xdut.x1.x4.xxa1.int_9                 0.271786
+xdut.x1.x4.xxa1.xr1_9.rb               0.26938
+xdut.x1.x4.xxa1.int_10                0.298965
+xdut.x1.x4.xxa1.xr1_10.rb             0.296559
+xdut.x1.x4.xxa1.int_11                0.326144
+xdut.x1.x4.xxa1.xr1_11.rb             0.323738
+xdut.x1.x4.xxa1.int_12                0.353322
+xdut.x1.x4.xxa1.xr1_12.rb             0.350916
+xdut.x1.x4.xxa1.int_13                0.380501
+xdut.x1.x4.xxa1.xr1_13.rb             0.378095
+xdut.x1.x4.xxa1.int_14                 0.40768
+xdut.x1.x4.xxa1.xr1_14.rb             0.405274
+xdut.x1.net1                          0.434858
+xdut.x1.x4.xxa1.xr1_15.rb             0.432452
+xdut.x1.x1.xxa1.int_0                 0.462037
+xdut.x1.x1.xxa1.xr1_0.rb              0.459631
+xdut.x1.x1.xxa1.int_1                 0.489216
+xdut.x1.x1.xxa1.xr1_1.rb               0.48681
+xdut.x1.x1.xxa1.int_2                 0.516394
+xdut.x1.x1.xxa1.xr1_2.rb              0.513988
+xdut.x1.x1.xxa1.int_3                 0.543573
+xdut.x1.x1.xxa1.xr1_3.rb              0.541167
+xdut.x1.x1.xxa1.int_4                 0.570752
+xdut.x1.x1.xxa1.xr1_4.rb              0.568346
+xdut.x1.x1.xxa1.int_5                  0.59793
+xdut.x1.x1.xxa1.xr1_5.rb              0.595524
+xdut.x1.x1.xxa1.int_6                 0.625109
+xdut.x1.x1.xxa1.xr1_6.rb              0.622703
+xdut.x1.x1.xxa1.int_7                 0.652287
+xdut.x1.x1.xxa1.xr1_7.rb              0.649881
+xdut.x1.x1.xxa1.int_8                 0.679466
+xdut.x1.x1.xxa1.xr1_8.rb               0.67706
+xdut.x1.x1.xxa1.int_9                 0.706645
+xdut.x1.x1.xxa1.xr1_9.rb              0.704239
+xdut.x1.x1.xxa1.int_10                0.733823
+xdut.x1.x1.xxa1.xr1_10.rb             0.731417
+xdut.x1.x1.xxa1.int_11                0.761002
+xdut.x1.x1.xxa1.xr1_11.rb             0.758596
+xdut.x1.x1.xxa1.int_12                0.788181
+xdut.x1.x1.xxa1.xr1_12.rb             0.785775
+xdut.x1.x1.xxa1.int_13                0.815359
+xdut.x1.x1.xxa1.xr1_13.rb             0.812953
+xdut.x1.x1.xxa1.int_14                0.842538
+xdut.x1.x1.xxa1.xr1_14.rb             0.840132
+xdut.x1.x1.xxa1.xr1_15.rb             0.867306
+vclamp#branch                      -2.4176e-05
+vdd#branch                        -0.000135792
+
+ Reference value :  1.86056e-05
+No. of Data Rows : 2008
+ptat_40             =  1.649914e-07
+supply_40           =  -4.210305e-06
+volts_40            =  1.800000e+00
+early_40            =  1.649913e-07
+earlys_40           =  -4.210306e-06
+ngspice-43+ done

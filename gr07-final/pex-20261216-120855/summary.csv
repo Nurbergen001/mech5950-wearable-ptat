@@ -1,0 +1,2 @@
+case,kind,corner,N,target_R_kohm,R27_kohm,L_um,points,monotonic,min_slope_mV_per_C,max_error_C,peak_power_uW,I_27C_uA,max_settling_delta_nA,targets_met
+pex_tt,transistor OTA,tt,8,15.0,14.99571079244,6.975,16,True,1.177500000000009,0.05716437897555693,27.399708,3.721471,0.0009999999998158455,True

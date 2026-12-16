@@ -1,0 +1,308 @@
+Netgen 1.5.287 compiled on Mon Dec  9 12:10:17 UTC 2024
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lvs/wearable_ptat_core.spi
+Call to undefined subcircuit sky130_fd_pr__pnp_05v5_W3p40L3p40
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__cap_mim_m3_1
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__res_high_po
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading netlist file cdl/wearable_ptat_core.spice
+Call to undefined subcircuit JNWATR_PCH_4C5F0
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pnp_05v5_W3p40L3p40
+Creating placeholder cell definition.
+Call to undefined subcircuit JNWTR_CAPX1
+Creating placeholder cell definition.
+Call to undefined subcircuit amplifier_rev2
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__res_high_po
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__cap_mim_m3_1
+Creating placeholder cell definition.
+Call to undefined subcircuit JNWATR_NCH_4C5F0
+Creating placeholder cell definition.
+Call to undefined subcircuit JNWTR_RPPO16
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit JNWTR_RES16
+Creating placeholder cell definition.
+
+Reading setup file /opt/pdk/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__res_high_po pin 1 == 2
+No property value found for device sky130_fd_pr__res_high_po
+No property mult found for device sky130_fd_pr__res_high_po
+Model sky130_fd_pr__res_high_po pin 1 == 2
+No property value found for device sky130_fd_pr__res_high_po
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8
+No property ad found for device sky130_fd_pr__nfet_01v8
+No property ps found for device sky130_fd_pr__nfet_01v8
+No property pd found for device sky130_fd_pr__nfet_01v8
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__pfet_01v8
+No property ad found for device sky130_fd_pr__pfet_01v8
+No property ps found for device sky130_fd_pr__pfet_01v8
+No property pd found for device sky130_fd_pr__pfet_01v8
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__cap_mim_m3_1
+No property value found for device sky130_fd_pr__cap_mim_m3_1
+No property mult found for device sky130_fd_pr__cap_mim_m3_1
+No property perim found for device sky130_fd_pr__cap_mim_m3_1
+No property mf found for device sky130_fd_pr__cap_mim_m3_1
+No property area found for device sky130_fd_pr__cap_mim_m3_1
+No property value found for device sky130_fd_pr__cap_mim_m3_1
+No property mult found for device sky130_fd_pr__cap_mim_m3_1
+No property perim found for device sky130_fd_pr__cap_mim_m3_1
+No property mf found for device sky130_fd_pr__cap_mim_m3_1
+No property mult found for device sky130_fd_pr__pnp_05v5_W3p40L3p40
+No property mult found for device sky130_fd_pr__pnp_05v5_W3p40L3p40
+No property mult found for device sky130_fd_pr__rf_pnp_05v5_W3p40L3p40
+Comparison output logged to file lvs/wearable_ptat_core_lvs.log
+Logging to file "lvs/wearable_ptat_core_lvs.log" enabled
+Circuit sky130_fd_pr__res_high_po contains no devices.
+
+Contents of circuit 1:  Circuit: 'JNWTR_RES16'
+Circuit JNWTR_RES16 contains 16 device instances.
+  Class: sky130_fd_pr__res_high_po instances:  16
+Circuit contains 18 nets.
+Contents of circuit 2:  Circuit: 'JNWTR_RES16'
+Circuit JNWTR_RES16 contains 16 device instances.
+  Class: sky130_fd_pr__res_high_po instances:  16
+Circuit contains 18 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'JNWTR_RES16'
+Circuit JNWTR_RES16 contains 1 device instances.
+  Class: sky130_fd_pr__res_high_po instances:   1
+Circuit contains 3 nets.
+Contents of circuit 2:  Circuit: 'JNWTR_RES16'
+Circuit JNWTR_RES16 contains 1 device instances.
+  Class: sky130_fd_pr__res_high_po instances:   1
+Circuit contains 3 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+Circuit sky130_fd_pr__pfet_01v8 contains no devices.
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+Circuit sky130_fd_pr__pnp_05v5_W3p40L3p40 contains no devices.
+Circuit sky130_fd_pr__cap_mim_m3_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'JNWTR_RPPO16'
+Circuit JNWTR_RPPO16 contains 1 device instances.
+  Class: JNWTR_RES16           instances:   1
+Circuit contains 3 nets.
+Contents of circuit 2:  Circuit: 'JNWTR_RPPO16'
+Circuit JNWTR_RPPO16 contains 1 device instances.
+  Class: JNWTR_RES16           instances:   1
+Circuit contains 3 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+
+Contents of circuit 1:  Circuit: 'JNWATR_PCH_4C5F0'
+Circuit JNWATR_PCH_4C5F0 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'JNWATR_PCH_4C5F0'
+Circuit JNWATR_PCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'JNWATR_PCH_4C5F0'
+Circuit JNWATR_PCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'JNWATR_PCH_4C5F0'
+Circuit JNWATR_PCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'JNWATR_NCH_4C5F0'
+Circuit JNWATR_NCH_4C5F0 contains 2 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 4 nets, and 1 disconnected pin.
+Contents of circuit 2:  Circuit: 'JNWATR_NCH_4C5F0'
+Circuit JNWATR_NCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'JNWATR_NCH_4C5F0'
+Circuit JNWATR_NCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 4 nets, and 1 disconnected pin.
+Contents of circuit 2:  Circuit: 'JNWATR_NCH_4C5F0'
+Circuit JNWATR_NCH_4C5F0 contains 1 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+  Flattening non-matched subcircuits JNWATR_NCH_4C5F0 JNWATR_NCH_4C5F0
+
+Flattening instances of JNWATR_NCH_4C5F0 in file lvs/wearable_ptat_core.spi
+Flattening instances of JNWATR_NCH_4C5F0 in file cdl/wearable_ptat_core.spice
+
+Contents of circuit 1:  Circuit: 'JNWTR_CAPX1'
+Circuit JNWTR_CAPX1 contains 1 device instances.
+  Class: sky130_fd_pr__cap_mim_m3_1 instances:   1
+Circuit contains 2 nets.
+Contents of circuit 2:  Circuit: 'JNWTR_CAPX1'
+Circuit JNWTR_CAPX1 contains 1 device instances.
+  Class: sky130_fd_pr__cap_mim_m3_1 instances:   1
+Circuit contains 2 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 2 nets,    Circuit 2 contains 2 nets.
+
+
+Contents of circuit 1:  Circuit: 'amplifier_rev2'
+Circuit amplifier_rev2 contains 23 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: JNWATR_PCH_4C5F0      instances:  17
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'amplifier_rev2'
+Circuit amplifier_rev2 contains 23 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: JNWATR_PCH_4C5F0      instances:  17
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 13 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'amplifier_rev2'
+Circuit amplifier_rev2 contains 21 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWATR_PCH_4C5F0      instances:  17
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'amplifier_rev2'
+Circuit amplifier_rev2 contains 21 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWATR_PCH_4C5F0      instances:  17
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 13 nets.
+
+Circuit 1 contains 21 devices, Circuit 2 contains 21 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+  Flattening non-matched subcircuits amplifier_rev2 amplifier_rev2
+
+Flattening instances of amplifier_rev2 in file lvs/wearable_ptat_core.spi
+Flattening instances of amplifier_rev2 in file cdl/wearable_ptat_core.spice
+
+Contents of circuit 1:  Circuit: 'wearable_ptat_core'
+Circuit wearable_ptat_core contains 36 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWTR_CAPX1           instances:   1
+  Class: sky130_fd_pr__pnp_05v5_W3p40L3p40 instances:   9
+  Class: JNWATR_PCH_4C5F0      instances:  20
+  Class: sky130_fd_pr__res_high_po instances:   2
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'wearable_ptat_core'
+Circuit wearable_ptat_core contains 29 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWTR_CAPX1           instances:   1
+  Class: sky130_fd_pr__pnp_05v5_W3p40L3p40 instances:   2
+  Class: JNWATR_PCH_4C5F0      instances:  20
+  Class: sky130_fd_pr__res_high_po instances:   2
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 17 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'wearable_ptat_core'
+Circuit wearable_ptat_core contains 28 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWTR_CAPX1           instances:   1
+  Class: sky130_fd_pr__pnp_05v5_W3p40L3p40 instances:   2
+  Class: JNWATR_PCH_4C5F0      instances:  20
+  Class: sky130_fd_pr__res_high_po instances:   1
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'wearable_ptat_core'
+Circuit wearable_ptat_core contains 28 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: JNWTR_CAPX1           instances:   1
+  Class: sky130_fd_pr__pnp_05v5_W3p40L3p40 instances:   2
+  Class: JNWATR_PCH_4C5F0      instances:  20
+  Class: sky130_fd_pr__res_high_po instances:   1
+  Class: JNWTR_RPPO16          instances:   2
+Circuit contains 16 nets.
+
+Circuit 1 contains 28 devices, Circuit 2 contains 28 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "lvs/wearable_ptat_core_lvs.log" disabled
+LVS Done.

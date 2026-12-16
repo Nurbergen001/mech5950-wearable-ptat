@@ -1,0 +1,144 @@
+Wearable PTAT rev2_n4_r10k
+.lib "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.include "/work/gr07-final/screen-20261216-115757/rev2_n4_r10k.spice"
+.option TNOM=27 GMIN=1e-15 reltol=1e-4
+VDD vdd 0 1.8
+VCLAMP out 0 0.5
+XDUT vdd out 0 temp_to_current_rev2
+.save i(vclamp) i(vdd) v(vdd)
+.control
+set noaskquit
+set measdgt=10
+set num_threads=1
+optran 0 0 0 1n 1u 0
+option temp=25
+tran 20n 40u 0 20n
+meas tran ptat_25 find i(vclamp) at=39.9u
+meas tran supply_25 find i(vdd) at=39.9u
+meas tran volts_25 find v(vdd) at=39.9u
+meas tran early_25 find i(vclamp) at=30u
+meas tran earlys_25 find i(vdd) at=30u
+destroy $curplot
+option temp=26
+tran 20n 40u 0 20n
+meas tran ptat_26 find i(vclamp) at=39.9u
+meas tran supply_26 find i(vdd) at=39.9u
+meas tran volts_26 find v(vdd) at=39.9u
+meas tran early_26 find i(vclamp) at=30u
+meas tran earlys_26 find i(vdd) at=30u
+destroy $curplot
+option temp=27
+tran 20n 40u 0 20n
+meas tran ptat_27 find i(vclamp) at=39.9u
+meas tran supply_27 find i(vdd) at=39.9u
+meas tran volts_27 find v(vdd) at=39.9u
+meas tran early_27 find i(vclamp) at=30u
+meas tran earlys_27 find i(vdd) at=30u
+destroy $curplot
+option temp=28
+tran 20n 40u 0 20n
+meas tran ptat_28 find i(vclamp) at=39.9u
+meas tran supply_28 find i(vdd) at=39.9u
+meas tran volts_28 find v(vdd) at=39.9u
+meas tran early_28 find i(vclamp) at=30u
+meas tran earlys_28 find i(vdd) at=30u
+destroy $curplot
+option temp=29
+tran 20n 40u 0 20n
+meas tran ptat_29 find i(vclamp) at=39.9u
+meas tran supply_29 find i(vdd) at=39.9u
+meas tran volts_29 find v(vdd) at=39.9u
+meas tran early_29 find i(vclamp) at=30u
+meas tran earlys_29 find i(vdd) at=30u
+destroy $curplot
+option temp=30
+tran 20n 40u 0 20n
+meas tran ptat_30 find i(vclamp) at=39.9u
+meas tran supply_30 find i(vdd) at=39.9u
+meas tran volts_30 find v(vdd) at=39.9u
+meas tran early_30 find i(vclamp) at=30u
+meas tran earlys_30 find i(vdd) at=30u
+destroy $curplot
+option temp=31
+tran 20n 40u 0 20n
+meas tran ptat_31 find i(vclamp) at=39.9u
+meas tran supply_31 find i(vdd) at=39.9u
+meas tran volts_31 find v(vdd) at=39.9u
+meas tran early_31 find i(vclamp) at=30u
+meas tran earlys_31 find i(vdd) at=30u
+destroy $curplot
+option temp=32
+tran 20n 40u 0 20n
+meas tran ptat_32 find i(vclamp) at=39.9u
+meas tran supply_32 find i(vdd) at=39.9u
+meas tran volts_32 find v(vdd) at=39.9u
+meas tran early_32 find i(vclamp) at=30u
+meas tran earlys_32 find i(vdd) at=30u
+destroy $curplot
+option temp=33
+tran 20n 40u 0 20n
+meas tran ptat_33 find i(vclamp) at=39.9u
+meas tran supply_33 find i(vdd) at=39.9u
+meas tran volts_33 find v(vdd) at=39.9u
+meas tran early_33 find i(vclamp) at=30u
+meas tran earlys_33 find i(vdd) at=30u
+destroy $curplot
+option temp=34
+tran 20n 40u 0 20n
+meas tran ptat_34 find i(vclamp) at=39.9u
+meas tran supply_34 find i(vdd) at=39.9u
+meas tran volts_34 find v(vdd) at=39.9u
+meas tran early_34 find i(vclamp) at=30u
+meas tran earlys_34 find i(vdd) at=30u
+destroy $curplot
+option temp=35
+tran 20n 40u 0 20n
+meas tran ptat_35 find i(vclamp) at=39.9u
+meas tran supply_35 find i(vdd) at=39.9u
+meas tran volts_35 find v(vdd) at=39.9u
+meas tran early_35 find i(vclamp) at=30u
+meas tran earlys_35 find i(vdd) at=30u
+destroy $curplot
+option temp=36
+tran 20n 40u 0 20n
+meas tran ptat_36 find i(vclamp) at=39.9u
+meas tran supply_36 find i(vdd) at=39.9u
+meas tran volts_36 find v(vdd) at=39.9u
+meas tran early_36 find i(vclamp) at=30u
+meas tran earlys_36 find i(vdd) at=30u
+destroy $curplot
+option temp=37
+tran 20n 40u 0 20n
+meas tran ptat_37 find i(vclamp) at=39.9u
+meas tran supply_37 find i(vdd) at=39.9u
+meas tran volts_37 find v(vdd) at=39.9u
+meas tran early_37 find i(vclamp) at=30u
+meas tran earlys_37 find i(vdd) at=30u
+destroy $curplot
+option temp=38
+tran 20n 40u 0 20n
+meas tran ptat_38 find i(vclamp) at=39.9u
+meas tran supply_38 find i(vdd) at=39.9u
+meas tran volts_38 find v(vdd) at=39.9u
+meas tran early_38 find i(vclamp) at=30u
+meas tran earlys_38 find i(vdd) at=30u
+destroy $curplot
+option temp=39
+tran 20n 40u 0 20n
+meas tran ptat_39 find i(vclamp) at=39.9u
+meas tran supply_39 find i(vdd) at=39.9u
+meas tran volts_39 find v(vdd) at=39.9u
+meas tran early_39 find i(vclamp) at=30u
+meas tran earlys_39 find i(vdd) at=30u
+destroy $curplot
+option temp=40
+tran 20n 40u 0 20n
+meas tran ptat_40 find i(vclamp) at=39.9u
+meas tran supply_40 find i(vdd) at=39.9u
+meas tran volts_40 find v(vdd) at=39.9u
+meas tran early_40 find i(vclamp) at=30u
+meas tran earlys_40 find i(vdd) at=30u
+destroy $curplot
+quit
+.endc
+.end

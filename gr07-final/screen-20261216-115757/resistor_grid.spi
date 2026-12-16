@@ -1,0 +1,93 @@
+GR07 two-segment resistor characterization
+.lib "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+Vprobe0 p0 0 0.05
+XR0_1 p0 mid0 0 sky130_fd_pr__res_high_po W=0.36 L=4.320 mult=1 m=1
+XR0_2 mid0 0 0 sky130_fd_pr__res_high_po W=0.36 L=4.320 mult=1 m=1
+
+Vprobe1 p1 0 0.05
+XR1_1 p1 mid1 0 sky130_fd_pr__res_high_po W=0.36 L=4.850 mult=1 m=1
+XR1_2 mid1 0 0 sky130_fd_pr__res_high_po W=0.36 L=4.850 mult=1 m=1
+
+Vprobe2 p2 0 0.05
+XR2_1 p2 mid2 0 sky130_fd_pr__res_high_po W=0.36 L=5.385 mult=1 m=1
+XR2_2 mid2 0 0 sky130_fd_pr__res_high_po W=0.36 L=5.385 mult=1 m=1
+
+Vprobe3 p3 0 0.05
+XR3_1 p3 mid3 0 sky130_fd_pr__res_high_po W=0.36 L=6.075 mult=1 m=1
+XR3_2 mid3 0 0 sky130_fd_pr__res_high_po W=0.36 L=6.075 mult=1 m=1
+
+Vprobe4 p4 0 0.05
+XR4_1 p4 mid4 0 sky130_fd_pr__res_high_po W=0.36 L=6.180 mult=1 m=1
+XR4_2 mid4 0 0 sky130_fd_pr__res_high_po W=0.36 L=6.180 mult=1 m=1
+
+Vprobe5 p5 0 0.05
+XR5_1 p5 mid5 0 sky130_fd_pr__res_high_po W=0.36 L=6.445 mult=1 m=1
+XR5_2 mid5 0 0 sky130_fd_pr__res_high_po W=0.36 L=6.445 mult=1 m=1
+
+Vprobe6 p6 0 0.05
+XR6_1 p6 mid6 0 sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+XR6_2 mid6 0 0 sky130_fd_pr__res_high_po W=0.36 L=6.975 mult=1 m=1
+
+Vprobe7 p7 0 0.05
+XR7_1 p7 mid7 0 sky130_fd_pr__res_high_po W=0.36 L=7.775 mult=1 m=1
+XR7_2 mid7 0 0 sky130_fd_pr__res_high_po W=0.36 L=7.775 mult=1 m=1
+
+Vprobe8 p8 0 0.05
+XR8_1 p8 mid8 0 sky130_fd_pr__res_high_po W=0.36 L=8.570 mult=1 m=1
+XR8_2 mid8 0 0 sky130_fd_pr__res_high_po W=0.36 L=8.570 mult=1 m=1
+
+Vprobe9 p9 0 0.05
+XR9_1 p9 mid9 0 sky130_fd_pr__res_high_po W=0.36 L=9.635 mult=1 m=1
+XR9_2 mid9 0 0 sky130_fd_pr__res_high_po W=0.36 L=9.635 mult=1 m=1
+
+Vprobe10 p10 0 0.05
+XR10_1 p10 mid10 0 sky130_fd_pr__res_high_po W=0.36 L=10.695 mult=1 m=1
+XR10_2 mid10 0 0 sky130_fd_pr__res_high_po W=0.36 L=10.695 mult=1 m=1
+
+Vprobe11 p11 0 0.05
+XR11_1 p11 mid11 0 sky130_fd_pr__res_high_po W=0.36 L=11.760 mult=1 m=1
+XR11_2 mid11 0 0 sky130_fd_pr__res_high_po W=0.36 L=11.760 mult=1 m=1
+
+Vprobe12 p12 0 0.05
+XR12_1 p12 mid12 0 sky130_fd_pr__res_high_po W=0.36 L=13.195 mult=1 m=1
+XR12_2 mid12 0 0 sky130_fd_pr__res_high_po W=0.36 L=13.195 mult=1 m=1
+
+Vprobe13 p13 0 0.05
+XR13_1 p13 mid13 0 sky130_fd_pr__res_high_po W=0.36 L=7.360 mult=1 m=1
+XR13_2 mid13 0 0 sky130_fd_pr__res_high_po W=0.36 L=7.360 mult=1 m=1
+
+.control
+set numdgt=12
+op
+let r0 = -0.05/i(vprobe0)
+print r0
+let r1 = -0.05/i(vprobe1)
+print r1
+let r2 = -0.05/i(vprobe2)
+print r2
+let r3 = -0.05/i(vprobe3)
+print r3
+let r4 = -0.05/i(vprobe4)
+print r4
+let r5 = -0.05/i(vprobe5)
+print r5
+let r6 = -0.05/i(vprobe6)
+print r6
+let r7 = -0.05/i(vprobe7)
+print r7
+let r8 = -0.05/i(vprobe8)
+print r8
+let r9 = -0.05/i(vprobe9)
+print r9
+let r10 = -0.05/i(vprobe10)
+print r10
+let r11 = -0.05/i(vprobe11)
+print r11
+let r12 = -0.05/i(vprobe12)
+print r12
+let r13 = -0.05/i(vprobe13)
+print r13
+quit
+.endc
+.end

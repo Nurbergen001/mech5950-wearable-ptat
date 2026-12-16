@@ -1,0 +1,400 @@
+* NGSPICE file created from wearable_ptat_core.ext - technology: sky130A
+
+* Replacing the lpe port list (../tech/scripts/fixlpe)
+.subckt wearable_ptat_core VDD I_OUT VSS
+*.subckt wearable_ptat_core I_OUT VSS VDD
+X0 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X1 a_796_n1400# a_1012_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X2 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X3 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X4 a_2092_n1400# a_1876_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X5 a_3388_n1400# a_3604_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X6 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X7 ptat_res_pair.P x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X8 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X9 VSS x2.A sky130_fd_pr__cap_mim_m3_1 l=5 w=5
+X10 a_2092_2200# a_2308_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X11 a_2092_n1400# a_2308_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X12 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X13 a_1228_2200# a_1012_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X14 a_3388_n1400# a_3172_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X15 ptat_res_pair.N a_3604_n6843# VSS sky130_fd_pr__res_high_po w=0.36 l=6.975
+X16 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X17 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X18 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X19 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X20 a_2524_n1400# a_2740_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X21 x2.A amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X22 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X23 amplifier_rev2_0.x4.P a_580_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X24 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X25 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X26 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X27 VDD x2.A I_OUT VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X28 a_3388_2200# a_3604_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X29 a_1228_n1400# a_1444_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X30 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X31 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X32 a_2524_2200# a_2308_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X33 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S ptat_res_pair.P amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X34 a_796_n1400# a_580_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X35 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X36 a_1228_2200# a_1444_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X37 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X38 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X39 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G ptat_res_pair.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X40 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X41 a_2956_n1400# a_3172_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X42 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X43 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X44 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X45 a_796_2200# a_580_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X46 a_2524_2200# a_2740_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X47 amplifier_rev2_0.x1.P a_3604_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X48 x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X49 x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X50 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G x2.A VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X51 VDD x2.A ptat_res_pair.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X52 a_1660_2200# a_1444_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X53 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X54 amplifier_rev2_0.x4.P a_580_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X55 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X56 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X57 VSS a_3604_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X58 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X59 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X60 a_1660_n1400# a_1876_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X61 a_2956_2200# a_3172_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X62 a_2092_2200# a_1876_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X63 a_2524_n1400# a_2308_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X64 ptat_res_pair.P a_3604_n6843# VSS sky130_fd_pr__res_high_po w=0.36 l=6.975
+X65 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X66 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X67 a_2956_2200# a_2740_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X68 VSS VSS ptat_res_pair.N sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X69 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X70 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X71 a_1660_2200# a_1876_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X72 VSS amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G x2.A VSS sky130_fd_pr__nfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X73 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X74 a_1228_n1400# a_1012_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X75 I_OUT x2.A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X76 VDD x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X77 a_1660_n1400# a_1444_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X78 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X79 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X80 a_3388_2200# a_3172_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X81 VSS VSS sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+X82 amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD VDD sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X83 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X84 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G ptat_res_pair.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X85 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X86 VDD amplifier_rev2_0.x1.P amplifier_rev2_0.x1.P VDD sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X87 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S ptat_res_pair.P amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X88 a_796_2200# a_1012_280# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+X89 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter x2.A amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S sky130_fd_pr__pfet_01v8 ad=0.848 pd=4.26 as=0.528 ps=2.26 w=1.6 l=0.94
+X90 x2.A amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS VSS sky130_fd_pr__nfet_01v8 ad=0.528 pd=2.26 as=0.848 ps=4.26 w=1.6 l=0.94
+X91 a_2956_n1400# a_2740_n3320# VSS sky130_fd_pr__res_high_po w=0.36 l=7.36
+C0 VDD I_OUT 0.66511f
+C1 I_OUT VSS 0.170998f
+C2 I_OUT a_8744_6706# 0.035406f
+C3 a_8744_7506# I_OUT 0.012996f
+C4 ptat_res_pair.P I_OUT 0.026799f
+C5 x2.A I_OUT 0.369378f
+C6 VDD VSS 94.871895f
+C7 VDD a_1544_3906# 0.599929f
+C8 VDD a_1544_4706# 0.512123f
+C9 VDD a_1544_5306# 0.512053f
+C10 VDD a_1544_6106# 0.512044f
+C11 VDD a_1544_6706# 0.512816f
+C12 VDD a_1544_7506# 0.552591f
+C13 VDD a_3344_3906# 0.599929f
+C14 VDD a_3344_4706# 0.512157f
+C15 VDD a_3344_5306# 0.512087f
+C16 VDD a_3344_6106# 0.512078f
+C17 VDD a_3344_6706# 0.512533f
+C18 VDD a_3344_7506# 0.552298f
+C19 VDD a_5144_3906# 0.598547f
+C20 VDD a_5144_4706# 0.510775f
+C21 VDD a_5144_5306# 0.512087f
+C22 VDD a_5144_6106# 0.512213f
+C23 VDD a_5144_6706# 0.511354f
+C24 VDD a_5144_7506# 0.550985f
+C25 VDD a_6944_5306# 0.599193f
+C26 VDD a_6944_6106# 0.589704f
+C27 VDD a_8744_3906# 0.597166f
+C28 VDD a_8744_4706# 0.512333f
+C29 VDD a_8744_5306# 0.509842f
+C30 VDD a_8744_6106# 0.512773f
+C31 VDD a_8744_6706# 0.509469f
+C32 VDD a_8744_7506# 0.545236f
+C33 VDD a_n256_3906# 0.598547f
+C34 VDD a_n256_4706# 0.510775f
+C35 VDD a_n256_5306# 0.510705f
+C36 VDD a_n256_6106# 0.509356f
+C37 VDD a_n256_6806# 0.510223f
+C38 VDD a_n256_7606# 0.601298f
+C39 VDD amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.931671f
+C40 VDD amplifier_rev2_0.x1.P 45.856f
+C41 VDD ptat_res_pair.P 1.4508f
+C42 VDD x2.A 7.72683f
+C43 a_1012_280# VSS 0.435946f
+C44 a_1012_n3320# VSS 0.435946f
+C45 a_1228_2200# VSS 0.633229f
+C46 a_1228_n1400# VSS 0.63171f
+C47 a_1444_280# VSS 0.435946f
+C48 a_1444_n3320# VSS 0.435946f
+C49 a_1544_3906# VSS 0.113669f $ **FLOATING
+C50 a_1544_4706# VSS 0.077967f $ **FLOATING
+C51 a_1544_5306# VSS 0.077967f $ **FLOATING
+C52 a_1544_6106# VSS 0.077967f $ **FLOATING
+C53 a_1544_6706# VSS 0.078423f $ **FLOATING
+C54 a_1544_7506# VSS 0.108641f $ **FLOATING
+C55 a_1660_2200# VSS 0.633229f
+C56 a_1660_n1400# VSS 0.63171f
+C57 a_1876_280# VSS 0.435946f
+C58 a_1876_n3320# VSS 0.435946f
+C59 a_2092_2200# VSS 0.633229f
+C60 a_2092_n1400# VSS 0.63171f
+C61 a_2308_280# VSS 0.435946f
+C62 a_2308_n3320# VSS 0.435946f
+C63 a_2524_2200# VSS 0.633229f
+C64 a_2524_n1400# VSS 0.63171f
+C65 a_2740_280# VSS 0.435946f
+C66 a_2740_n3320# VSS 0.435946f
+C67 a_2956_2200# VSS 0.633229f
+C68 a_2956_n1400# VSS 0.63171f
+C69 a_3172_280# VSS 0.435946f
+C70 a_3172_n3320# VSS 0.435946f
+C71 a_3344_3906# VSS 0.112696f $ **FLOATING
+C72 a_3344_4706# VSS 0.077967f $ **FLOATING
+C73 a_3344_5306# VSS 0.077967f $ **FLOATING
+C74 a_3344_6106# VSS 0.077967f $ **FLOATING
+C75 a_3344_6706# VSS 0.077967f $ **FLOATING
+C76 a_3344_7506# VSS 0.108185f $ **FLOATING
+C77 a_3388_2200# VSS 0.633229f
+C78 a_3388_n1400# VSS 0.845198f
+C79 a_3388_n6843# VSS 1.76792f $ **FLOATING
+C80 a_3604_280# VSS 0.52984f
+C81 a_3604_n3320# VSS 0.531091f
+C82 a_3604_n6843# VSS 0.621775f
+C83 a_364_280# VSS 1.8945f $ **FLOATING
+C84 a_364_n3320# VSS 1.89573f $ **FLOATING
+C85 a_4036_280# VSS 1.87371f $ **FLOATING
+C86 a_4036_n3320# VSS 1.94669f $ **FLOATING
+C87 a_4036_n6843# VSS 1.80652f $ **FLOATING
+C88 a_5144_1506# VSS 0.083913f $ **FLOATING
+C89 a_5144_2206# VSS 0.084368f $ **FLOATING
+C90 a_5144_3006# VSS 0.091612f $ **FLOATING
+C91 a_5144_3906# VSS 0.091046f $ **FLOATING
+C92 a_5144_4706# VSS 0.079127f $ **FLOATING
+C93 a_5144_5306# VSS 0.077967f $ **FLOATING
+C94 a_5144_6106# VSS 0.077967f $ **FLOATING
+C95 a_5144_6706# VSS 0.079127f $ **FLOATING
+C96 a_5144_706# VSS 0.095847f $ **FLOATING
+C97 a_5144_7506# VSS 0.109346f $ **FLOATING
+C98 a_5144_n1094# VSS 0.534198f $ **FLOATING
+C99 a_5144_n1894# VSS 0.76852f $ **FLOATING
+C100 a_5144_n894# VSS 0.534667f $ **FLOATING
+C101 a_5144_n94# VSS 0.605828f $ **FLOATING
+C102 a_580_280# VSS 0.52984f
+C103 a_580_n3320# VSS 0.52984f
+C104 a_6944_1506# VSS 0.079127f $ **FLOATING
+C105 a_6944_2106# VSS 0.079583f $ **FLOATING
+C106 a_6944_2906# VSS 0.109801f $ **FLOATING
+C107 a_6944_5306# VSS 0.108185f $ **FLOATING
+C108 a_6944_6106# VSS 0.108185f $ **FLOATING
+C109 a_6944_706# VSS 0.096763f $ **FLOATING
+C110 a_6944_n1094# VSS 0.533633f $ **FLOATING
+C111 a_6944_n1894# VSS 0.759328f $ **FLOATING
+C112 a_6944_n894# VSS 0.533397f $ **FLOATING
+C113 a_6944_n94# VSS 0.604677f $ **FLOATING
+C114 a_796_2200# VSS 0.633229f
+C115 a_796_n1400# VSS 0.63171f
+C116 a_8744_3906# VSS 0.110506f $ **FLOATING
+C117 a_8744_4706# VSS 0.080288f $ **FLOATING
+C118 a_8744_5306# VSS 0.079127f $ **FLOATING
+C119 a_8744_6106# VSS 0.079127f $ **FLOATING
+C120 a_8744_6706# VSS 0.080288f $ **FLOATING
+C121 a_8744_7506# VSS 0.110506f $ **FLOATING
+C122 a_n256_3906# VSS 0.11424f $ **FLOATING
+C123 a_n256_4706# VSS 0.079127f $ **FLOATING
+C124 a_n256_5306# VSS 0.079127f $ **FLOATING
+C125 a_n256_6106# VSS 0.084504f $ **FLOATING
+C126 a_n256_6806# VSS 0.08496f $ **FLOATING
+C127 a_n256_7606# VSS 0.109801f $ **FLOATING
+C128 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G VSS 13.8438f
+C129 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S VSS 23.3921f
+C130 amplifier_rev2_0.x1.P VSS 9.52553f
+C131 amplifier_rev2_0.x4.P VSS 5.03235f
+C132 ptat_res_pair.N VSS 27.1959f
+C133 ptat_res_pair.P VSS 10.8597f
+C134 x2.A VSS 8.898459f
+C135 a_1444_280# a_1012_280# 0.142326f
+C136 a_1012_280# a_580_280# 0.142326f
+C137 a_1012_n3320# a_1444_n3320# 0.142326f
+C138 a_1012_n3320# a_580_n3320# 0.142326f
+C139 a_1660_2200# a_1228_2200# 0.213488f
+C140 a_796_2200# a_1228_2200# 0.213488f
+C141 a_1228_n1400# a_1660_n1400# 0.213488f
+C142 a_796_n1400# a_1228_n1400# 0.213488f
+C143 a_1444_280# a_1876_280# 0.142326f
+C144 a_1876_n3320# a_1444_n3320# 0.142326f
+C145 a_1544_3906# amplifier_rev2_0.x1.P 0.130658f
+C146 a_1544_4706# a_1544_5306# 0.023942f
+C147 a_1544_4706# amplifier_rev2_0.x1.P 0.117312f
+C148 a_1544_5306# amplifier_rev2_0.x1.P 0.116857f
+C149 a_1544_6106# a_1544_6706# 0.023942f
+C150 a_1544_6106# amplifier_rev2_0.x1.P 0.116857f
+C151 a_1544_6706# amplifier_rev2_0.x1.P 0.116842f
+C152 a_1544_7506# amplifier_rev2_0.x1.P 0.08363f
+C153 a_2092_2200# a_1660_2200# 0.213488f
+C154 a_1660_n1400# a_2092_n1400# 0.213488f
+C155 a_2308_280# a_1876_280# 0.142326f
+C156 a_2308_n3320# a_1876_n3320# 0.142326f
+C157 a_2092_2200# a_2524_2200# 0.213488f
+C158 a_2524_n1400# a_2092_n1400# 0.213488f
+C159 a_2308_280# a_2740_280# 0.142326f
+C160 a_2308_n3320# a_2740_n3320# 0.142326f
+C161 a_2524_2200# a_2956_2200# 0.213488f
+C162 a_2956_n1400# a_2524_n1400# 0.213488f
+C163 a_2740_280# a_3172_280# 0.142326f
+C164 a_2740_n3320# a_3172_n3320# 0.142326f
+C165 a_3388_2200# a_2956_2200# 0.213488f
+C166 a_3388_n1400# a_2956_n1400# 0.213488f
+C167 a_3172_280# a_3604_280# 0.142326f
+C168 a_3604_n3320# a_3172_n3320# 0.142326f
+C169 a_3344_3906# amplifier_rev2_0.x1.P 0.132699f
+C170 a_3344_5306# a_3344_4706# 0.023942f
+C171 a_3344_4706# amplifier_rev2_0.x1.P 0.116849f
+C172 a_3344_5306# amplifier_rev2_0.x1.P 0.116346f
+C173 a_3344_6106# a_3344_6706# 0.023942f
+C174 a_3344_6106# amplifier_rev2_0.x1.P 0.116346f
+C175 a_3344_6706# amplifier_rev2_0.x1.P 0.116323f
+C176 a_3344_7506# amplifier_rev2_0.x1.P 0.08343f
+C177 amplifier_rev2_0.x1.P a_3388_2200# 0.235435f
+C178 a_3604_n6843# a_3388_n6843# 0.015149f
+C179 a_4036_n6843# a_3388_n6843# 0.064528f
+C180 a_3388_n6843# ptat_res_pair.N 0.259621f
+C181 a_4036_280# a_3604_280# 0.015149f
+C182 a_4036_n3320# a_3604_n3320# 0.015149f
+C183 a_4036_n6843# a_3604_n6843# 0.015149f
+C184 a_3604_n6843# ptat_res_pair.N 0.18055f
+C185 a_580_280# a_364_280# 0.015149f
+C186 amplifier_rev2_0.x4.P a_364_280# 0.197794f
+C187 a_580_n3320# a_364_n3320# 0.015149f
+C188 amplifier_rev2_0.x4.P a_364_n3320# 0.015229f
+C189 a_4036_280# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.027921f
+C190 a_4036_280# amplifier_rev2_0.x1.P 0.015704f
+C191 ptat_res_pair.P a_4036_280# 0.013448f
+C192 a_4036_n3320# ptat_res_pair.P 0.010673f
+C193 a_4036_n6843# ptat_res_pair.N 0.051075f
+C194 a_4036_n6843# ptat_res_pair.P 0.014946f
+C195 a_5144_1506# a_5144_2206# 0.020293f
+C196 a_5144_1506# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.039165f
+C197 a_5144_1506# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.509658f
+C198 ptat_res_pair.P a_5144_1506# 0.07821f
+C199 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G a_5144_2206# 0.03864f
+C200 a_5144_2206# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.51045f
+C201 ptat_res_pair.P a_5144_2206# 0.079083f
+C202 a_5144_3906# a_5144_3006# 0.015551f
+C203 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G a_5144_3006# 0.012996f
+C204 a_5144_3006# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.595633f
+C205 ptat_res_pair.P a_5144_3006# 0.083313f
+C206 a_5144_3906# amplifier_rev2_0.x1.P 0.130724f
+C207 a_5144_5306# a_5144_4706# 0.023942f
+C208 a_5144_4706# amplifier_rev2_0.x1.P 0.116939f
+C209 a_5144_5306# amplifier_rev2_0.x1.P 0.116404f
+C210 a_5144_6106# a_5144_6706# 0.023942f
+C211 a_5144_6106# amplifier_rev2_0.x1.P 0.116177f
+C212 a_5144_6706# amplifier_rev2_0.x1.P 0.116155f
+C213 a_5144_706# a_5144_n94# 0.017608f
+C214 a_5144_706# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.05322f
+C215 a_5144_706# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.598547f
+C216 ptat_res_pair.P a_5144_706# 0.070434f
+C217 a_5144_7506# amplifier_rev2_0.x1.P 0.08343f
+C218 a_5144_n1094# a_5144_n894# 0.085333f
+C219 a_5144_n1094# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.109219f
+C220 a_5144_n1894# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.08343f
+C221 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G a_5144_n894# 0.109344f
+C222 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G a_5144_n94# 0.128537f
+C223 a_580_280# amplifier_rev2_0.x4.P 0.01676f
+C224 a_6944_2106# a_6944_1506# 0.023942f
+C225 a_6944_1506# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.510968f
+C226 x2.A a_6944_1506# 0.039161f
+C227 a_6944_2106# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.511519f
+C228 x2.A a_6944_2106# 0.038989f
+C229 a_6944_2906# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.547253f
+C230 x2.A a_6944_2906# 0.014945f
+C231 a_6944_5306# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.036042f
+C232 a_6944_5306# amplifier_rev2_0.x1.P 0.082477f
+C233 a_6944_6106# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.012996f
+C234 a_6944_6106# amplifier_rev2_0.x1.P 0.070568f
+C235 a_6944_n94# a_6944_706# 0.017608f
+C236 a_6944_706# amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 0.598547f
+C237 x2.A a_6944_706# 0.036685f
+C238 a_6944_n894# a_6944_n1094# 0.085333f
+C239 a_6944_n1094# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.076408f
+C240 x2.A a_6944_n1094# 0.032514f
+C241 a_6944_n1894# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.070434f
+C242 x2.A a_6944_n1894# 0.013336f
+C243 a_6944_n894# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.076425f
+C244 x2.A a_6944_n894# 0.03343f
+C245 a_6944_n94# amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.083474f
+C246 x2.A a_6944_n94# 0.039088f
+C247 amplifier_rev2_0.x4.P a_796_2200# 0.231254f
+C248 a_796_n1400# amplifier_rev2_0.x4.P 0.226584f
+C249 a_8744_3906# x2.A 0.080693f
+C250 a_8744_5306# a_8744_4706# 0.023942f
+C251 ptat_res_pair.P a_8744_4706# 0.018235f
+C252 x2.A a_8744_4706# 0.078045f
+C253 ptat_res_pair.P a_8744_5306# 0.042411f
+C254 x2.A a_8744_5306# 0.078045f
+C255 a_8744_6706# a_8744_6106# 0.023942f
+C256 ptat_res_pair.P a_8744_6106# 0.013497f
+C257 x2.A a_8744_6106# 0.078045f
+C258 x2.A a_8744_6706# 0.078045f
+C259 a_8744_7506# x2.A 0.070434f
+C260 a_n256_3906# amplifier_rev2_0.x1.P 0.130635f
+C261 a_n256_4706# a_n256_5306# 0.023942f
+C262 a_n256_4706# amplifier_rev2_0.x1.P 0.116849f
+C263 a_n256_5306# amplifier_rev2_0.x1.P 0.116346f
+C264 a_n256_6806# a_n256_6106# 0.020293f
+C265 a_n256_6106# amplifier_rev2_0.x1.P 0.117034f
+C266 a_n256_6806# amplifier_rev2_0.x1.P 0.117056f
+C267 a_n256_7606# amplifier_rev2_0.x1.P 0.08343f
+C268 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 2.38155f
+C269 ptat_res_pair.P amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.888704f
+C270 x2.A amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G 0.811522f
+C271 amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S amplifier_rev2_0.x1.P 0.921663f
+C272 ptat_res_pair.P amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 6.09527f
+C273 x2.A amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 2.1466f
+C274 amplifier_rev2_0.x4.P amplifier_rev2_0.x1.P 0.064634f
+C275 ptat_res_pair.P amplifier_rev2_0.x1.P 0.300212f
+C276 ptat_res_pair.P ptat_res_pair.N 0.522559f
+C277 x2.A ptat_res_pair.N 0.044373f
+C278 ptat_res_pair.P x2.A 1.05082f
+C6 a_6944_1506# sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.08057f
+C8 a_6944_2906# sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.08952f
+C14 ptat_res_pair.P sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 3.6777f
+C47 x2.A sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 4.1318f
+C57 a_6944_2106# sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.081203f
+C69 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter amplifier_rev2_0.JNWATR_PCH_4C5F0_11.S 6.03035f
+C82 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter a_8744_4706# 0.014032f
+C89 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter ptat_res_pair.N 1.32921f
+C123 a_8744_3906# sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.044755f
+C157 amplifier_rev2_0.JNWATR_NCH_4C5F0_0.G sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.142813f
+C174 VDD sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.973489f
+C180 a_6944_706# sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter 0.07312f
+C256 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7.Emitter VSS 6.51011f
+.ends
+

@@ -1,0 +1,206 @@
+*cicsimgen tran
+
+.option SEED=1
+
+*Nothing here
+
+.param mc_mm_switch=0
+.param mc_pr_switch=0
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8__tt.pm3.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8_lvt__tt.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8_lvt__mismatch.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8_lvt__tt.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8_lvt__mismatch.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/corners/tt/nonfet.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__npn_05v5__t.corner.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/all.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+.include "/opt/pdk/share/pdk/sky130A/libs.tech/ngspice/corners/tt/specialized_cells.spice"
+
+.lib "/work/tech_sky130A/ngspice/temperature.spi" Tt
+
+.lib "/work/tech_sky130A/ngspice/supply.spi" Vt
+
+* TB_SUN_TR_SKY130NM/TB_NCM
+*----------------------------------------------------------------
+* Include
+*----------------------------------------------------------------
+.include "/work/gr07-power-sweep-expanded-25-40/netlist_r_1x.spice"
+
+*-----------------------------------------------------------------
+* OPTIONS
+*-----------------------------------------------------------------
+.option TNOM=27 GMIN=1e-15 reltol=1e-3
+
+*-----------------------------------------------------------------
+* PARAMETERS
+*-----------------------------------------------------------------
+.param TRF = 10p
+
+*
+* original code stops, self written code begins ...
+*
+
+* fix taken from jnw_gr05
+.param vdda = 1.8
+
+*
+* self written code stops, original code continues...
+*
+
+.param AVDD = {vdda}
+
+*-----------------------------------------------------------------
+* FORCE
+*-----------------------------------------------------------------
+VSS  VSS  0     dc 0
+*VDD  VDD_1V8  VSS  pwl 0 0 10n {AVDD}
+*IBP 0 IBPS_5U dc 5u
+*V0  IBNS_20U 0 dc 1
+
+*
+* original code stops, self written code begins ...
+*
+
+VDD VDD_1V8 VSS dc 1.8
+V_PTAT I_PTAT VSS dc 0.5
+
+*
+* V_PTAT value of 0.5 is some magic number that was given to us by Carsten
+*
+
+*
+* self written code stops, original code continues...
+*
+
+*-----------------------------------------------------------------
+* DUT
+*-----------------------------------------------------------------
+.include "/work/jnw_gr07_sky130a/sim/temperature_to_current_tord/xdut.spi"
+.include "/work/cpdk/ngspice/ideal_circuits.spi"
+
+*----------------------------------------------------------------
+* PROBE
+*----------------------------------------------------------------
+*.probe I(xdut.R1)
+*.probe alli
+*.option savecurrents
+*.save all
+*.save @r.xdut.r1[i]
+
+.save i(v_ptat) i(vdd)
+*.save v(v_d1)
+.save v(v_ref)
+
+*----------------------------------------------------------------
+* NGSPICE control
+*----------------------------------------------------------------
+.control
+set noaskquit
+set num_threads=4
+optran 0 0 0 1n 1u 0
+option temp=25
+tran 1n 10u 10n
+meas tran ptat_25 find i(v_ptat) at=9.9u
+meas tran supply_25 find i(vdd) at=9.9u
+meas tran vref_25 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=26
+tran 1n 10u 10n
+meas tran ptat_26 find i(v_ptat) at=9.9u
+meas tran supply_26 find i(vdd) at=9.9u
+meas tran vref_26 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=27
+tran 1n 10u 10n
+meas tran ptat_27 find i(v_ptat) at=9.9u
+meas tran supply_27 find i(vdd) at=9.9u
+meas tran vref_27 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=28
+tran 1n 10u 10n
+meas tran ptat_28 find i(v_ptat) at=9.9u
+meas tran supply_28 find i(vdd) at=9.9u
+meas tran vref_28 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=29
+tran 1n 10u 10n
+meas tran ptat_29 find i(v_ptat) at=9.9u
+meas tran supply_29 find i(vdd) at=9.9u
+meas tran vref_29 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=30
+tran 1n 10u 10n
+meas tran ptat_30 find i(v_ptat) at=9.9u
+meas tran supply_30 find i(vdd) at=9.9u
+meas tran vref_30 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=31
+tran 1n 10u 10n
+meas tran ptat_31 find i(v_ptat) at=9.9u
+meas tran supply_31 find i(vdd) at=9.9u
+meas tran vref_31 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=32
+tran 1n 10u 10n
+meas tran ptat_32 find i(v_ptat) at=9.9u
+meas tran supply_32 find i(vdd) at=9.9u
+meas tran vref_32 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=33
+tran 1n 10u 10n
+meas tran ptat_33 find i(v_ptat) at=9.9u
+meas tran supply_33 find i(vdd) at=9.9u
+meas tran vref_33 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=34
+tran 1n 10u 10n
+meas tran ptat_34 find i(v_ptat) at=9.9u
+meas tran supply_34 find i(vdd) at=9.9u
+meas tran vref_34 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=35
+tran 1n 10u 10n
+meas tran ptat_35 find i(v_ptat) at=9.9u
+meas tran supply_35 find i(vdd) at=9.9u
+meas tran vref_35 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=36
+tran 1n 10u 10n
+meas tran ptat_36 find i(v_ptat) at=9.9u
+meas tran supply_36 find i(vdd) at=9.9u
+meas tran vref_36 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=37
+tran 1n 10u 10n
+meas tran ptat_37 find i(v_ptat) at=9.9u
+meas tran supply_37 find i(vdd) at=9.9u
+meas tran vref_37 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=38
+tran 1n 10u 10n
+meas tran ptat_38 find i(v_ptat) at=9.9u
+meas tran supply_38 find i(vdd) at=9.9u
+meas tran vref_38 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=39
+tran 1n 10u 10n
+meas tran ptat_39 find i(v_ptat) at=9.9u
+meas tran supply_39 find i(vdd) at=9.9u
+meas tran vref_39 find v(v_ref) at=9.9u
+destroy $curplot
+option temp=40
+tran 1n 10u 10n
+meas tran ptat_40 find i(v_ptat) at=9.9u
+meas tran supply_40 find i(vdd) at=9.9u
+meas tran vref_40 find v(v_ref) at=9.9u
+destroy $curplot
+quit
+.endc
+
+.end
+
