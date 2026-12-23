@@ -4,6 +4,7 @@ This project adapts the SKY130 GR07 current-output core for a wearable die-tempe
 
 ## Browse the results
 
+- [Final presentation (PDF)](deliverables/MECH5950_FinalSlides_Wearable_PTAT.pdf)
 - [Full results and verification](gr07-final/RESULTS.md)
 - [Schematic figure](gr07-final/plots/wearable_ptat_core.svg) and [editable Xschem source](jnw_gr07_wearable/design/JNW_GR07_SKY130A/wearable_ptat_core.sch)
 - [Sweep CSV](gr07-final/sweep.csv), [score table](gr07-final/summary.csv), and [calibration check](gr07-final/AI_VERIFICATION_LOG.md)
