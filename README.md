@@ -1,6 +1,6 @@
 # MECH5950 wearable PTAT temperature sensor
 
-This project adapts the SKY130 GR07 current-output core for a wearable die-temperature study. The selected core uses an 8:1 PNP area ratio and a measured 14.996 kΩ high-poly resistor pair. At 1.8 V, the extracted design achieved 1.178 mV/°C minimum sensitivity and 27.40 µW peak core power from 25–40 °C. Its 0.057 °C error uses a two-point calibration of the extracted response.
+This project adapts the SKY130 GR07 current-output core for a wearable die-temperature study. The selected core uses an 8:1 PNP area ratio and a simulated 14.996 kΩ high-poly resistor pair. At 1.8 V, the extracted design achieved 1.178 mV/°C minimum sensitivity and 27.40 µW peak core power from 25–40 °C. Its 0.057 °C error uses a two-point calibration of the extracted response.
 
 ## Browse the results
 
@@ -15,7 +15,7 @@ This project adapts the SKY130 GR07 current-output core for a wearable die-tempe
 To load the editable design and run the same EDA flow, use Linux or WSL Ubuntu with Git, Python 3 and a working Docker Linux engine.
 
 ```sh
-git clone https://github.com/Nurbergen001/mech5950-wearable-ptat.git
+git clone --branch mech5950-submission https://github.com/Nurbergen001/mech5950-wearable-ptat.git
 cd mech5950-wearable-ptat
 bash setup.sh
 ```
