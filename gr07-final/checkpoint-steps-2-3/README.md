@@ -1,11 +1,13 @@
 # GR07 wearable PTAT workspace
 
-Start with [RESULTS.md](RESULTS.md). The isolated design lives in `../jnw_gr07_wearable` on branch `wearable-ptat`, based on `3e51957e43f1c15b002705a20bd43e0b349a7075`. The original detached checkout had two locally edited plot files. The cached `wulffern/aicex:24.04_0.1.6` Docker image serves the existing `/work` mount. Xschem 3.4.6, ngspice 43+ and Magic 8.3.505 were observed in that image. [Toolchain and PDK identity](../toolchain.txt)
+Start with [RESULTS.md](RESULTS.md). The wearable design in `../../jnw_gr07_wearable` uses upstream revision `3e51957e43f1c15b002705a20bd43e0b349a7075`. The Docker helper mounts the repository at `/work` in `wulffern/aicex:24.04_0.1.6`. Xschem 3.4.6, ngspice 43+ and Magic 8.3.505 were observed in that image. [Toolchain and PDK identity](../toolchain.txt)
 
-## Reproduce from WSL
+## Reproduce from Linux or WSL
+
+Run `bash setup.sh` as described in the [main README](../../README.md#load-and-rerun), then continue from the repository root.
 
 ```sh
-cd ~/mech5950/gr07-final
+cd gr07-final
 ./run-in-docker.sh bash -c 'cd /work/jnw_gr07_wearable/work && make xsch CELL=wearable_ptat_core'
 ./run-in-docker.sh /work/.gr07-venv/bin/python /work/gr07-final/sweep_ptat.py screen /work/gr07-final/screen-replay
 ./run-in-docker.sh /work/.gr07-venv/bin/python /work/gr07-final/sweep_ptat.py schematic /work/gr07-final/schematic-replay \
