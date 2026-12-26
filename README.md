@@ -2,11 +2,13 @@
 
 **HKUST MAE · MECH5950 · Fall 2026 · Wearable PTAT team**
 
-[Final presentation (PDF)](deliverables/MECH5950_FinalSlides_Wearable_PTAT.pdf) · [Detailed results](gr07-final/RESULTS.md) · [Physical verification](gr07-final/physical/verify-20261216-120450/VERIFICATION.md) · [Load and rerun](#load-and-rerun)
+[Final presentation (PDF)](deliverables/MECH5950_FinalSlides_Wearable_PTAT.pdf) · [Arduino benchmark](#arduino-benchmark) · [Detailed results](gr07-final/RESULTS.md) · [Physical verification](gr07-final/physical/verify-20261216-120450/VERIFICATION.md) · [Load and rerun](#load-and-rerun)
 
 How much power can a temperature-sensing core save while maintaining at least 1 mV/°C of sensitivity across 25–40 °C? We adapted NTNU’s JNW_GR07 current-output circuit for a wearable that tracks local skin-temperature trends. We compared candidate designs in ngspice, laid out the selected core in Magic, then repeated the temperature sweep with the extracted wiring resistance and capacitance.
 
 **The post-layout simulation reached 1.178 mV/°C at 27.40 µW.** The core met the sensitivity requirement and stayed below the 500 µW ceiling, but drew about twice our 13 µW design goal. The simulations assume a uniform die temperature. Skin contact, packaging and ambient heat loss introduce additional uncertainty in a wearable.
+
+We also built an [Arduino Mega 2560 thermistor benchmark](arduino/) to compare the two-point calibration method with physical readings across the same temperature range.
 
 ## Performance at a glance
 
@@ -65,6 +67,16 @@ Applying the schematic calibration directly to the extracted circuit produced up
 
 [Editable layout](jnw_gr07_wearable/design/JNW_GR07_SKY130A/wearable_ptat_core.mag) · [GDSII](gr07-final/physical/verify-20261216-120450/gds/wearable_ptat_core.gds) · [Verification logs and RC diagnostic](gr07-final/physical/verify-20261216-120450/VERIFICATION.md)
 
+## Arduino benchmark
+
+A 5 V NTC thermistor divider feeds the Mega 2560’s A0 input. The sketch averages 16 readings and drives an LED on D52 when the rounded count leaves the 55–81 interval. Across 16 plate setpoints, the reading rose from 55 counts at 25 °C to 81 at 40 °C.
+
+![Thermistor response and residuals relative to the plate setpoints](arduino/benchmark.png)
+
+With the same endpoint calibration method used for the simulated PTAT core, the largest interior difference from the plate setpoint was **0.269 °C**. The nominal divider power ranged from **134.4 to 197.9 µW**, excluding the board and LED. This experiment characterizes the thermistor circuit. The SKY130 results above describe simulated die temperature, so the residuals alone cannot establish which sensor is more accurate.
+
+[Wiring and measurement procedure](arduino/README.md) · [Arduino sketch](arduino/Arduino_Thermistor_Benchmark/Arduino_Thermistor_Benchmark.ino) · [Measurement CSV](arduino/Thermistor_Benchmark_Measurements.csv) · [Rebuild the graph](arduino/plot_benchmark.py)
+
 ## Load and rerun
 
 The saved plots, CSVs and verification logs are browsable directly on GitHub. To run the simulations, use Linux or WSL Ubuntu with Git, Python 3 and a running Docker Linux engine. The recorded environment used Ubuntu 24.04, SKY130A, Xschem 3.4.6, ngspice 43+, Magic 8.3.505 and Netgen 1.5.287.
@@ -97,6 +109,7 @@ Compare the output with the [archived summary](gr07-final/pex-20261216-120855/su
 
 | Directory | Contents |
 | --- | --- |
+| [arduino](arduino/) | Mega 2560 sketch, NTC measurements and calibration graph |
 | [deliverables](deliverables/) | Final presentation |
 | [jnw_gr07_wearable](jnw_gr07_wearable/design/JNW_GR07_SKY130A/) | Editable design cells for Xschem and Magic |
 | [gr07-final](gr07-final/) | Simulation scripts, final data, plots and verification evidence |
