@@ -2,7 +2,7 @@
 
 **HKUST MAE · MECH5950 · Fall 2026 · Wearable PTAT team**
 
-[Final presentation (PDF)](deliverables/MECH5950_FinalSlides_Wearable_PTAT.pdf) · [Arduino benchmark](#arduino-benchmark) · [Detailed results](gr07-final/RESULTS.md) · [Physical verification](gr07-final/physical/verify-20261216-120450/VERIFICATION.md) · [Load and rerun](#load-and-rerun)
+[Final report (PDF)](deliverables/MECH5950_FinalReport_Wearable_PTAT.pdf) · [Final presentation (PDF)](deliverables/MECH5950_FinalSlides_Wearable_PTAT.pdf) · [Arduino benchmark](#arduino-benchmark) · [Detailed results](gr07-final/RESULTS.md) · [Physical verification](gr07-final/physical/verify-20261216-120450/VERIFICATION.md) · [Load and rerun](#load-and-rerun)
 
 How much power can a temperature-sensing core save while maintaining at least 1 mV/°C of sensitivity across 25–40 °C? We adapted NTNU’s JNW_GR07 current-output circuit for a wearable that tracks local skin-temperature trends. We compared candidate designs in ngspice, laid out the selected core in Magic, then repeated the temperature sweep with the extracted wiring resistance and capacitance.
 
@@ -110,7 +110,7 @@ Compare the output with the [archived summary](gr07-final/pex-20261216-120855/su
 | Directory | Contents |
 | --- | --- |
 | [arduino](arduino/) | Mega 2560 sketch, NTC measurements and calibration graph |
-| [deliverables](deliverables/) | Final presentation |
+| [deliverables](deliverables/) | Final report and presentation |
 | [jnw_gr07_wearable](jnw_gr07_wearable/design/JNW_GR07_SKY130A/) | Editable design cells for Xschem and Magic |
 | [gr07-final](gr07-final/) | Simulation scripts, final data, plots and verification evidence |
 | [checkpoint-steps-2-3](gr07-final/checkpoint-steps-2-3/) | Earlier design checkpoint for comparison |
